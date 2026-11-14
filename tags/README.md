@@ -29,11 +29,11 @@
 | Tag | Solved | Rating Range | Current Sprint |
 | :--- | :---: | :---: | :--- |
 | [greedy](./greedy/) | 17 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
-| [math](./math/) | 13 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
-| [implementation](./implementation/) | 10 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
+| [math](./math/) | 14 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
+| [implementation](./implementation/) | 11 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
 | [dp](./dp/) | 7 | 800–1500 | [Linear States & Decision Boundaries](./dp/) (**3/4**) |
+| [sortings](./sortings/) | 7 | 800–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |
 | [constructive algorithms](./constructive-algorithms/) | 6 | 800–1200 | [Permutations, Interleaving & Parity Checks](./constructive-algorithms/) (0/4) |
-| [sortings](./sortings/) | 5 | 1100–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |
 | [two pointers](./two-pointers/) | 5 | 1000–1300 | [Sliding Window & Monotonic Subarray Validity](./two-pointers/) (0/4) |
 | [binary search](./binary-search/) | 4 | 1100–1300 | [Monotonic Predicate (Search on the Answer)](./binary-search/) (0/4) |
 | [bitmasks](./bitmasks/) | 3 | 1200–1300 | [Bitwise Column Independence (`AND` / `OR` / `XOR`)](./bitmasks/) (**2/4**) |

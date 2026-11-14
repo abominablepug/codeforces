@@ -2,10 +2,11 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**10** solved · rating **800–1300**
+**11** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
+| 800 | [2254A - Riptide](https://codeforces.com/contest/2254/problem/A) | [riptide.cpp](../../ratings/0800/riptide.cpp) |
 | 800 | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) |
 | 800 | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) |
 | 800 | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) |

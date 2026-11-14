@@ -1,12 +1,12 @@
 # Codeforces Solutions
 
-**35** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**37** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
 | Rating | Solved |
 | :--- | :---: |
-| [800](./ratings/0800/) | 10 |
+| [800](./ratings/0800/) | 12 |
 | [900](./ratings/0900/) | 2 |
 | [1000](./ratings/1000/) | 1 |
 | [1100](./ratings/1100/) | 5 |
@@ -71,11 +71,11 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 | Tag | Solved |
 | :--- | :---: |
 | [greedy](./tags/greedy/) | 17 |
-| [math](./tags/math/) | 13 |
-| [implementation](./tags/implementation/) | 10 |
+| [math](./tags/math/) | 14 |
+| [implementation](./tags/implementation/) | 11 |
 | [dp](./tags/dp/) | 7 |
+| [sortings](./tags/sortings/) | 7 |
 | [constructive algorithms](./tags/constructive-algorithms/) | 6 |
-| [sortings](./tags/sortings/) | 5 |
 | [two pointers](./tags/two-pointers/) | 5 |
 | [binary search](./tags/binary-search/) | 4 |
 | [bitmasks](./tags/bitmasks/) | 3 |

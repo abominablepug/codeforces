@@ -2,11 +2,12 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**13** solved · rating **800–1300**
+**14** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
 | 800 | [2145A - Candies for Nephews](https://codeforces.com/contest/2145/problem/A) | [candiesForNephews.cpp](../../ratings/0800/candiesForNephews.cpp) |
+| 800 | [2256A - Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | [threeNumbersOnTheBlackboard.cpp](../../ratings/0800/threeNumbersOnTheBlackboard.cpp) |
 | 800 | [2266B - Three Piles](https://codeforces.com/contest/2266/problem/B) | [threePiles.cpp](../../ratings/0800/threePiles.cpp) |
 | 800 | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) |
 | 800 | [2271A - Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | [robotOddMoves.cpp](../../ratings/0800/robotOddMoves.cpp) |

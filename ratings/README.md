@@ -5,6 +5,8 @@
 | Rating | Problem | Solution | Completed |
 | :---: | :--- | :--- | :---: |
 | [800](./0800/) | [2145A - Candies for Nephews](https://codeforces.com/contest/2145/problem/A) | [candiesForNephews.cpp](./0800/candiesForNephews.cpp) | 2025-11-01 |
+| [800](./0800/) | [2254A - Riptide](https://codeforces.com/contest/2254/problem/A) | [riptide.cpp](./0800/riptide.cpp) | 2026-11-14 |
+| [800](./0800/) | [2256A - Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | [threeNumbersOnTheBlackboard.cpp](./0800/threeNumbersOnTheBlackboard.cpp) | 2026-11-14 |
 | [800](./0800/) | [2266A - Good Contest](https://codeforces.com/contest/2266/problem/A) | [goodContest.cpp](./0800/goodContest.cpp) | 2026-11-09 |
 | [800](./0800/) | [2266B - Three Piles](https://codeforces.com/contest/2266/problem/B) | [threePiles.cpp](./0800/threePiles.cpp) | 2026-11-14 |
 | [800](./0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](./0800/turnIntoAPalindrome.cpp) | 2026-11-14 |

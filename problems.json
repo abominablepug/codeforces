@@ -12,6 +12,32 @@
     "completed": "2025-11-01"
   },
   {
+    "id": "2254A",
+    "contestId": 2254,
+    "index": "A",
+    "name": "Riptide",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "file": "riptide.cpp",
+    "completed": "2026-11-14"
+  },
+  {
+    "id": "2256A",
+    "contestId": 2256,
+    "index": "A",
+    "name": "Three Numbers on the Blackboard",
+    "rating": 800,
+    "tags": [
+      "math",
+      "sortings"
+    ],
+    "file": "threeNumbersOnTheBlackboard.cpp",
+    "completed": "2026-11-14"
+  },
+  {
     "id": "2266A",
     "contestId": 2266,
     "index": "A",

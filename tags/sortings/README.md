@@ -2,10 +2,12 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**5** solved · rating **1100–1300**
+**7** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
+| 800 | [2254A - Riptide](https://codeforces.com/contest/2254/problem/A) | [riptide.cpp](../../ratings/0800/riptide.cpp) |
+| 800 | [2256A - Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | [threeNumbersOnTheBlackboard.cpp](../../ratings/0800/threeNumbersOnTheBlackboard.cpp) |
 | 1100 | [2193D - Monster Game](https://codeforces.com/contest/2193/problem/D) | [monsterGame.cpp](../../ratings/1100/monsterGame.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
 | 1200 | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) |
