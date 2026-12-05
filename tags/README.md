@@ -29,7 +29,7 @@
 | Tag | Solved | Rating Range | Current Sprint |
 | :--- | :---: | :---: | :--- |
 | [greedy](./greedy/) | 17 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
-| [math](./math/) | 14 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
+| [math](./math/) | 15 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
 | [implementation](./implementation/) | 11 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
 | [dp](./dp/) | 7 | 800–1500 | [Linear States & Decision Boundaries](./dp/) (**3/4**) |
 | [sortings](./sortings/) | 7 | 800–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |

@@ -16,6 +16,7 @@
 | [800](./0800/) | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](./0800/inSearchOfConvenience.cpp) | 2026-11-10 |
 | [800](./0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](./0800/didNotGoToPrint.cpp) | 2026-11-10 |
 | [800](./0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](./0800/perfectSandwiches.cpp) | 2026-11-10 |
+| [900](./0900/) | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](./0900/brrBrrrPatapim.cpp) | 2026-12-04 |
 | [900](./0900/) | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](./0900/weBeFlippingEasyVersion.cpp) | 2026-11-09 |
 | [900](./0900/) | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](./0900/minMatrices.cpp) | 2026-11-10 |
 | [1000](./1000/) | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](./1000/skiResort.cpp) | 2026-11-14 |

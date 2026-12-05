@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**14** solved · rating **800–1300**
+**15** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -13,6 +13,7 @@
 | 800 | [2271A - Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | [robotOddMoves.cpp](../../ratings/0800/robotOddMoves.cpp) |
 | 800 | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) |
 | 800 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) |
+| 900 | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](../../ratings/0900/brrBrrrPatapim.cpp) |
 | 1000 | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](../../ratings/1000/skiResort.cpp) |
 | 1200 | [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) | [rockAndLever.cpp](../../ratings/1200/rockAndLever.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |

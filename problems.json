@@ -158,6 +158,18 @@
     "completed": "2026-11-10"
   },
   {
+    "id": "2094C",
+    "contestId": 2094,
+    "index": "C",
+    "name": "Brr Brrr Patapim",
+    "rating": 900,
+    "tags": [
+      "math"
+    ],
+    "file": "brrBrrrPatapim.cpp",
+    "completed": "2026-12-04"
+  },
+  {
     "id": "2229C1",
     "contestId": 2229,
     "index": "C1",
