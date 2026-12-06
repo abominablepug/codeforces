@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**18** solved · rating **800–1300**
+**19** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -11,6 +11,7 @@
 | 800 | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) |
 | 800 | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) |
 | 800 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) |
+| 900 | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) |
 | 900 | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) |
 | 1000 | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](../../ratings/1000/mathAndPhysics.cpp) |
 | 1100 | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) |

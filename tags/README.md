@@ -28,9 +28,9 @@
 
 | Tag | Solved | Rating Range | Current Sprint |
 | :--- | :---: | :---: | :--- |
-| [greedy](./greedy/) | 18 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
-| [math](./math/) | 15 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
-| [implementation](./implementation/) | 11 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
+| [greedy](./greedy/) | 19 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
+| [math](./math/) | 17 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
+| [implementation](./implementation/) | 12 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
 | [dp](./dp/) | 7 | 800–1500 | [Linear States & Decision Boundaries](./dp/) (**3/4**) |
 | [sortings](./sortings/) | 7 | 800–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |
 | [constructive algorithms](./constructive-algorithms/) | 6 | 800–1200 | [Permutations, Interleaving & Parity Checks](./constructive-algorithms/) (0/4) |

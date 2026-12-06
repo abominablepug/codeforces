@@ -158,6 +158,32 @@
     "completed": "2026-11-10"
   },
   {
+    "id": "1921C",
+    "contestId": 1921,
+    "index": "C",
+    "name": "Sending Messages",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "file": "sendingMessages.cpp",
+    "completed": "2026-12-06"
+  },
+  {
+    "id": "1985D",
+    "contestId": 1985,
+    "index": "D",
+    "name": "Manhattan Circle",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "file": "manhattanCircle.cpp",
+    "completed": "2026-12-06"
+  },
+  {
     "id": "2094C",
     "contestId": 2094,
     "index": "C",
