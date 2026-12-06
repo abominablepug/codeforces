@@ -1,6 +1,6 @@
 # Codeforces Solutions
 
-**38** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**39** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
@@ -8,7 +8,7 @@
 | :--- | :---: |
 | [800](./ratings/0800/) | 12 |
 | [900](./ratings/0900/) | 3 |
-| [1000](./ratings/1000/) | 1 |
+| [1000](./ratings/1000/) | 2 |
 | [1100](./ratings/1100/) | 5 |
 | [1200](./ratings/1200/) | 7 |
 | [1300](./ratings/1300/) | 5 |
@@ -70,7 +70,7 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 
 | Tag | Solved |
 | :--- | :---: |
-| [greedy](./tags/greedy/) | 17 |
+| [greedy](./tags/greedy/) | 18 |
 | [math](./tags/math/) | 15 |
 | [implementation](./tags/implementation/) | 11 |
 | [dp](./tags/dp/) | 7 |

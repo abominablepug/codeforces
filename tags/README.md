@@ -8,7 +8,7 @@
 
 | Tag | CF Problems <= 1500 | Current Sprint |
 | :--- | :---: | :--- |
-| [trees](./trees/) | 50 | [Subtree Sizes, Depths & Post-Order DFS](./trees/) (0/4) |
+| [trees](./trees/) | 52 | [Subtree Sizes, Depths & Post-Order DFS](./trees/) (0/4) |
 
 ## Lightly Practiced Topics (1–2 Solved)
 
@@ -28,7 +28,7 @@
 
 | Tag | Solved | Rating Range | Current Sprint |
 | :--- | :---: | :---: | :--- |
-| [greedy](./greedy/) | 17 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
+| [greedy](./greedy/) | 18 | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
 | [math](./math/) | 15 | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
 | [implementation](./implementation/) | 11 | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
 | [dp](./dp/) | 7 | 800–1500 | [Linear States & Decision Boundaries](./dp/) (**3/4**) |

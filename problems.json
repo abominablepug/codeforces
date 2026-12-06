@@ -209,6 +209,18 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "2278C",
+    "contestId": 2278,
+    "index": "C",
+    "name": "Math and Physics",
+    "rating": 1000,
+    "tags": [
+      "greedy"
+    ],
+    "file": "mathAndPhysics.cpp",
+    "completed": "2026-12-06"
+  },
+  {
     "id": "1829E",
     "contestId": 1829,
     "index": "E",
