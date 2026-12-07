@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**19** solved · rating **800–1300**
+**22** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -11,7 +11,10 @@
 | 800 | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) |
 | 800 | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) |
 | 800 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) |
+| 900 | [1806B - Mex Master](https://codeforces.com/contest/1806/problem/B) | [mexMaster.cpp](../../ratings/0900/mexMaster.cpp) |
 | 900 | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) |
+| 900 | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) |
+| 900 | [2093B - Expensive Number](https://codeforces.com/contest/2093/problem/B) | [expensiveNumber.cpp](../../ratings/0900/expensiveNumber.cpp) |
 | 900 | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) |
 | 1000 | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](../../ratings/1000/mathAndPhysics.cpp) |
 | 1100 | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) |

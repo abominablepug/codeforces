@@ -158,6 +158,19 @@
     "completed": "2026-11-10"
   },
   {
+    "id": "1806B",
+    "contestId": 1806,
+    "index": "B",
+    "name": "Mex Master",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "greedy"
+    ],
+    "file": "mexMaster.cpp",
+    "completed": "2026-12-07"
+  },
+  {
     "id": "1921C",
     "contestId": 1921,
     "index": "C",
@@ -169,6 +182,20 @@
     ],
     "file": "sendingMessages.cpp",
     "completed": "2026-12-06"
+  },
+  {
+    "id": "1951A",
+    "contestId": 1951,
+    "index": "A",
+    "name": "Dual Trigger",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "math"
+    ],
+    "file": "dualTrigger.cpp",
+    "completed": "2026-12-07"
   },
   {
     "id": "1985D",
@@ -184,6 +211,19 @@
     "completed": "2026-12-06"
   },
   {
+    "id": "2093B",
+    "contestId": 2093,
+    "index": "B",
+    "name": "Expensive Number",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "file": "expensiveNumber.cpp",
+    "completed": "2026-12-06"
+  },
+  {
     "id": "2094C",
     "contestId": 2094,
     "index": "C",
@@ -194,6 +234,19 @@
     ],
     "file": "brrBrrrPatapim.cpp",
     "completed": "2026-12-04"
+  },
+  {
+    "id": "2157B",
+    "contestId": 2157,
+    "index": "B",
+    "name": "Expansion Plan 2",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "file": "expansionPlan2.cpp",
+    "completed": "2026-12-06"
   },
   {
     "id": "2229C1",
