@@ -211,6 +211,19 @@
     "completed": "2026-12-06"
   },
   {
+    "id": "2085A",
+    "contestId": 2085,
+    "index": "A",
+    "name": "Serval and String Theory",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ],
+    "file": "servalAndStringTheory.cpp",
+    "completed": "2026-12-08"
+  },
+  {
     "id": "2093B",
     "contestId": 2093,
     "index": "B",
@@ -286,6 +299,19 @@
     ],
     "file": "skiResort.cpp",
     "completed": "2026-11-14"
+  },
+  {
+    "id": "2261C",
+    "contestId": 2261,
+    "index": "C",
+    "name": "I Know About a Million Things",
+    "rating": 1000,
+    "tags": [
+      "games",
+      "math"
+    ],
+    "file": "iKnowAboutAMillionThings.cpp",
+    "completed": "2026-12-08"
   },
   {
     "id": "2278C",

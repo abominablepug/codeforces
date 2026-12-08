@@ -1,14 +1,14 @@
 # Codeforces Solutions
 
-**45** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**47** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
 | Rating | Solved |
 | :--- | :---: |
 | [800](./ratings/0800/) | 12 |
-| [900](./ratings/0900/) | 9 |
-| [1000](./ratings/1000/) | 2 |
+| [900](./ratings/0900/) | 10 |
+| [1000](./ratings/1000/) | 3 |
 | [1100](./ratings/1100/) | 5 |
 | [1200](./ratings/1200/) | 7 |
 | [1300](./ratings/1300/) | 5 |
@@ -71,9 +71,9 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 | Tag | Solved |
 | :--- | :---: |
 | [greedy](./tags/greedy/) | 22 |
-| [math](./tags/math/) | 20 |
-| [implementation](./tags/implementation/) | 13 |
-| [constructive algorithms](./tags/constructive-algorithms/) | 8 |
+| [math](./tags/math/) | 21 |
+| [implementation](./tags/implementation/) | 14 |
+| [constructive algorithms](./tags/constructive-algorithms/) | 9 |
 | [dp](./tags/dp/) | 7 |
 | [sortings](./tags/sortings/) | 7 |
 | [two pointers](./tags/two-pointers/) | 5 |
@@ -83,10 +83,10 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 | [strings](./tags/strings/) | 3 |
 | [data structures](./tags/data-structures/) | 2 |
 | [dfs and similar](./tags/dfs-and-similar/) | 2 |
+| [games](./tags/games/) | 2 |
 | [number theory](./tags/number-theory/) | 2 |
 | [combinatorics](./tags/combinatorics/) | 1 |
 | [dsu](./tags/dsu/) | 1 |
-| [games](./tags/games/) | 1 |
 | [geometry](./tags/geometry/) | 1 |
 | [graphs](./tags/graphs/) | 1 |
 | [hashing](./tags/hashing/) | 1 |

@@ -2,13 +2,14 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**8** solved · rating **800–1200**
+**9** solved · rating **800–1200**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
 | 800 | [2271A - Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | [robotOddMoves.cpp](../../ratings/0800/robotOddMoves.cpp) |
 | 900 | [1806B - Mex Master](https://codeforces.com/contest/1806/problem/B) | [mexMaster.cpp](../../ratings/0900/mexMaster.cpp) |
 | 900 | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) |
+| 900 | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](../../ratings/0900/servalAndStringTheory.cpp) |
 | 900 | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) |
 | 900 | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](../../ratings/0900/minMatrices.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |

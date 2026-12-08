@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**20** solved · rating **800–1300**
+**21** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -20,6 +20,7 @@
 | 900 | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](../../ratings/0900/brrBrrrPatapim.cpp) |
 | 900 | [2157B - Expansion Plan 2](https://codeforces.com/contest/2157/problem/B) | [expansionPlan2.cpp](../../ratings/0900/expansionPlan2.cpp) |
 | 1000 | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](../../ratings/1000/skiResort.cpp) |
+| 1000 | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) |
 | 1200 | [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) | [rockAndLever.cpp](../../ratings/1200/rockAndLever.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
 | 1200 | [2020B - Brightness Begins](https://codeforces.com/contest/2020/problem/B) | [brightnessBegins.cpp](../../ratings/1200/brightnessBegins.cpp) |
