@@ -17,9 +17,11 @@
 | [800](./0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](./0800/didNotGoToPrint.cpp) | 2026-11-10 |
 | [800](./0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](./0800/perfectSandwiches.cpp) | 2026-11-10 |
 | [900](./0900/) | [1806B - Mex Master](https://codeforces.com/contest/1806/problem/B) | [mexMaster.cpp](./0900/mexMaster.cpp) | 2026-12-07 |
+| [900](./0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](./0900/unnaturalLanguageProcessing.cpp) | 2026-12-09 |
 | [900](./0900/) | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](./0900/sendingMessages.cpp) | 2026-12-06 |
 | [900](./0900/) | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](./0900/dualTrigger.cpp) | 2026-12-07 |
 | [900](./0900/) | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](./0900/manhattanCircle.cpp) | 2026-12-06 |
+| [900](./0900/) | [1992C - Gorilla and Permutation](https://codeforces.com/contest/1992/problem/C) | [gorillaAndPermutation.cpp](./0900/gorillaAndPermutation.cpp) | 2026-12-09 |
 | [900](./0900/) | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](./0900/servalAndStringTheory.cpp) | 2026-12-08 |
 | [900](./0900/) | [2093B - Expensive Number](https://codeforces.com/contest/2093/problem/B) | [expensiveNumber.cpp](./0900/expensiveNumber.cpp) | 2026-12-06 |
 | [900](./0900/) | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](./0900/brrBrrrPatapim.cpp) | 2026-12-04 |

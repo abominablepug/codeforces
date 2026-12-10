@@ -1,13 +1,13 @@
 # Codeforces Solutions
 
-**47** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**49** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
 | Rating | Solved |
 | :--- | :---: |
 | [800](./ratings/0800/) | 12 |
-| [900](./ratings/0900/) | 10 |
+| [900](./ratings/0900/) | 12 |
 | [1000](./ratings/1000/) | 3 |
 | [1100](./ratings/1100/) | 5 |
 | [1200](./ratings/1200/) | 7 |
@@ -21,8 +21,8 @@
 
 | Problem | Rating |
 | :--- | :---: |
+| [1843C - Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 |
 | [1676G - White-Black Balanced Subtrees](https://codeforces.com/contest/1676/problem/G) | 1300 |
-| [1857D - Strong Vertices](https://codeforces.com/contest/1857/problem/D) | 1300 |
 | [1915F - Greetings](https://codeforces.com/contest/1915/problem/F) | 1500 |
 | [1920C - Partitioning the Array](https://codeforces.com/contest/1920/problem/C) | 1600 |
 
@@ -48,14 +48,14 @@ Since bitwise operations never carry across positions, analyze the 30 bit column
 3. [ ] **1400** · [1918C - XOR-distance](https://codeforces.com/contest/1918/problem/C)
 4. [ ] **1500** · [2203C - Test Generator](https://codeforces.com/contest/2203/problem/C)
 
-### [strings](./tags/strings/) — Run-Length Blocks, Palindromes & 26-Way Scans *(Sprint 1 · 0/4)*
+### [binary search](./tags/binary-search/) — Monotonic Predicate (Search on the Answer) *(Sprint 1 · 0/4)*
 
-Compress consecutive identical letters into run-length blocks and leverage the tiny 26-letter alphabet—iterating all 26 target characters often turns a hard string problem into `O(26 · n)`.
+Reframe 'find the optimal `X`' into a yes/no threshold check `can(X)` with a single true-to-false cutoff. Start with direct `O(n)` arithmetic checks, then build greedy sweep simulations inside `can(X)` as constraints tighten.
 
-1. [ ] **1100** · [1820B - JoJo's Incredible Adventures](https://codeforces.com/contest/1820/problem/B)
-2. [ ] **1200** · [2174A - Needle in a Haystack](https://codeforces.com/contest/2174/problem/A)
-3. [ ] **1300** · [1821C - Tear It Apart](https://codeforces.com/contest/1821/problem/C)
-4. [ ] **1400** · [1748B - Diverse Substrings](https://codeforces.com/contest/1748/problem/B)
+1. [ ] **1300** · [2022B - Kar Salesman](https://codeforces.com/contest/2022/problem/B)
+2. [ ] **1400** · [2132C2 - The Cunning Seller (hard version)](https://codeforces.com/contest/2132/problem/C2)
+3. [ ] **1500** · [2183C - War Strategy](https://codeforces.com/contest/2183/problem/C)
+4. [ ] **1600** · [2232C2 - Seating Arrangement (Hard Version)](https://codeforces.com/contest/2232/problem/C2)
 
 ### [graphs](./tags/graphs/) — Connected Components, Degrees & Traversal *(Sprint 1 · 0/4)*
 
@@ -70,17 +70,17 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 
 | Tag | Solved |
 | :--- | :---: |
-| [greedy](./tags/greedy/) | 22 |
-| [math](./tags/math/) | 21 |
-| [implementation](./tags/implementation/) | 14 |
-| [constructive algorithms](./tags/constructive-algorithms/) | 9 |
+| [greedy](./tags/greedy/) | 23 |
+| [math](./tags/math/) | 22 |
+| [implementation](./tags/implementation/) | 15 |
+| [constructive algorithms](./tags/constructive-algorithms/) | 10 |
 | [dp](./tags/dp/) | 7 |
 | [sortings](./tags/sortings/) | 7 |
 | [two pointers](./tags/two-pointers/) | 5 |
 | [binary search](./tags/binary-search/) | 4 |
+| [strings](./tags/strings/) | 4 |
 | [bitmasks](./tags/bitmasks/) | 3 |
 | [brute force](./tags/brute-force/) | 3 |
-| [strings](./tags/strings/) | 3 |
 | [data structures](./tags/data-structures/) | 2 |
 | [dfs and similar](./tags/dfs-and-similar/) | 2 |
 | [games](./tags/games/) | 2 |

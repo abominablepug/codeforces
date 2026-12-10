@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**21** solved · rating **800–1300**
+**22** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -16,6 +16,7 @@
 | 900 | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) |
 | 900 | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) |
 | 900 | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) |
+| 900 | [1992C - Gorilla and Permutation](https://codeforces.com/contest/1992/problem/C) | [gorillaAndPermutation.cpp](../../ratings/0900/gorillaAndPermutation.cpp) |
 | 900 | [2093B - Expensive Number](https://codeforces.com/contest/2093/problem/B) | [expensiveNumber.cpp](../../ratings/0900/expensiveNumber.cpp) |
 | 900 | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](../../ratings/0900/brrBrrrPatapim.cpp) |
 | 900 | [2157B - Expansion Plan 2](https://codeforces.com/contest/2157/problem/B) | [expansionPlan2.cpp](../../ratings/0900/expansionPlan2.cpp) |

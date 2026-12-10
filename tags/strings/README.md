@@ -2,11 +2,12 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**3** solved · rating **800–1100**
+**4** solved · rating **800–1100**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
 | 800 | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) |
+| 900 | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) |
 | 1100 | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) |
 | unrated | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/unrated/stubbornPen.cpp) |
 

@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**14** solved · rating **800–1300**
+**15** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -10,6 +10,7 @@
 | 800 | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) |
 | 800 | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) |
 | 800 | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) |
+| 900 | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) |
 | 900 | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) |
 | 900 | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](../../ratings/0900/servalAndStringTheory.cpp) |
 | 900 | [2157B - Expansion Plan 2](https://codeforces.com/contest/2157/problem/B) | [expansionPlan2.cpp](../../ratings/0900/expansionPlan2.cpp) |

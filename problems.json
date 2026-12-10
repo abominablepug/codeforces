@@ -171,6 +171,20 @@
     "completed": "2026-12-07"
   },
   {
+    "id": "1915D",
+    "contestId": 1915,
+    "index": "D",
+    "name": "Unnatural Language Processing",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "implementation",
+      "strings"
+    ],
+    "file": "unnaturalLanguageProcessing.cpp",
+    "completed": "2026-12-09"
+  },
+  {
     "id": "1921C",
     "contestId": 1921,
     "index": "C",
@@ -209,6 +223,19 @@
     ],
     "file": "manhattanCircle.cpp",
     "completed": "2026-12-06"
+  },
+  {
+    "id": "1992C",
+    "contestId": 1992,
+    "index": "C",
+    "name": "Gorilla and Permutation",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "math"
+    ],
+    "file": "gorillaAndPermutation.cpp",
+    "completed": "2026-12-09"
   },
   {
     "id": "2085A",
