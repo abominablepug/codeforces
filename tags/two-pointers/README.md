@@ -2,11 +2,12 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**5** solved · rating **1000–1300**
+**6** solved · rating **1000–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
 | 1000 | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](../../ratings/1000/skiResort.cpp) |
+| 1000 | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](../../ratings/1000/hamonOdyssey.cpp) |
 | 1100 | [2193D - Monster Game](https://codeforces.com/contest/2193/problem/D) | [monsterGame.cpp](../../ratings/1100/monsterGame.cpp) |
 | 1200 | [1982C - Boring Day](https://codeforces.com/contest/1982/problem/C) | [boringDay.cpp](../../ratings/1200/boringDay.cpp) |
 | 1200 | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) |

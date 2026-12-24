@@ -2,10 +2,11 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**3** solved · rating **1100–1300**
+**4** solved · rating **1000–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
+| 1000 | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) |
 | 1100 | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) |
 | 1200 | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) |
 | 1300 | [189A - Cut Ribbon](https://codeforces.com/contest/189/problem/A) | [cutRibbon.cpp](../../ratings/1300/cutRibbon.cpp) |

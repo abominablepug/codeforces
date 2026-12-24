@@ -328,6 +328,48 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "1847B",
+    "contestId": 1847,
+    "index": "B",
+    "name": "Hamon Odyssey",
+    "rating": 1000,
+    "tags": [
+      "bitmasks",
+      "greedy",
+      "two pointers"
+    ],
+    "file": "hamonOdyssey.cpp",
+    "completed": "2026-12-22"
+  },
+  {
+    "id": "1941B",
+    "contestId": 1941,
+    "index": "B",
+    "name": "Rudolf and 121",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "dp",
+      "greedy",
+      "math"
+    ],
+    "file": "rudolfAnd121.cpp",
+    "completed": "2026-12-21"
+  },
+  {
+    "id": "2204C",
+    "contestId": 2204,
+    "index": "C",
+    "name": "Spring",
+    "rating": 1000,
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "file": "spring.cpp",
+    "completed": "2026-12-22"
+  },
+  {
     "id": "2261C",
     "contestId": 2261,
     "index": "C",
@@ -339,6 +381,19 @@
     ],
     "file": "iKnowAboutAMillionThings.cpp",
     "completed": "2026-12-08"
+  },
+  {
+    "id": "2272B",
+    "contestId": 2272,
+    "index": "B",
+    "name": "Frogs Jump",
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "greedy"
+    ],
+    "file": "frogsJump.cpp",
+    "completed": "2026-12-23"
   },
   {
     "id": "2278C",
@@ -408,6 +463,18 @@
     ],
     "file": "driftingAway.cpp",
     "completed": "2026-04-16"
+  },
+  {
+    "id": "2184B",
+    "contestId": 2184,
+    "index": "B",
+    "name": "Hourglass",
+    "rating": 1100,
+    "tags": [
+      "math"
+    ],
+    "file": "hourglass.cpp",
+    "completed": "2026-12-23"
   },
   {
     "id": "2193D",

@@ -2,10 +2,11 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**2** solved · rating **1200**
+**3** solved · rating **1000–1200**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
+| 1000 | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
 | 1200 | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) |
 

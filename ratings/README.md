@@ -29,12 +29,17 @@
 | [900](./0900/) | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](./0900/weBeFlippingEasyVersion.cpp) | 2026-11-09 |
 | [900](./0900/) | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](./0900/minMatrices.cpp) | 2026-11-10 |
 | [1000](./1000/) | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](./1000/skiResort.cpp) | 2026-11-14 |
+| [1000](./1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](./1000/hamonOdyssey.cpp) | 2026-12-22 |
+| [1000](./1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](./1000/rudolfAnd121.cpp) | 2026-12-21 |
+| [1000](./1000/) | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](./1000/spring.cpp) | 2026-12-22 |
 | [1000](./1000/) | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](./1000/iKnowAboutAMillionThings.cpp) | 2026-12-08 |
+| [1000](./1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](./1000/frogsJump.cpp) | 2026-12-23 |
 | [1000](./1000/) | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](./1000/mathAndPhysics.cpp) | 2026-12-06 |
 | [1100](./1100/) | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](./1100/theLakes.cpp) | 2026-11-07 |
 | [1100](./1100/) | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](./1100/arrayFix.cpp) | 2025-11-01 |
 | [1100](./1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](./1100/slavicsExam.cpp) | 2026-11-07 |
 | [1100](./1100/) | [2169B - Drifting Away](https://codeforces.com/contest/2169/problem/B) | [driftingAway.cpp](./1100/driftingAway.cpp) | 2026-04-16 |
+| [1100](./1100/) | [2184B - Hourglass](https://codeforces.com/contest/2184/problem/B) | [hourglass.cpp](./1100/hourglass.cpp) | 2026-12-23 |
 | [1100](./1100/) | [2193D - Monster Game](https://codeforces.com/contest/2193/problem/D) | [monsterGame.cpp](./1100/monsterGame.cpp) | 2026-11-07 |
 | [1200](./1200/) | [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) | [rockAndLever.cpp](./1200/rockAndLever.cpp) | 2026-11-14 |
 | [1200](./1200/) | [1832C - Contrast Value](https://codeforces.com/contest/1832/problem/C) | [contrastValue.cpp](./1200/contrastValue.cpp) | 2025-11-02 |

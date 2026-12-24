@@ -1,6 +1,6 @@
 # Codeforces Solutions
 
-**49** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**54** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
@@ -8,8 +8,8 @@
 | :--- | :---: |
 | [800](./ratings/0800/) | 12 |
 | [900](./ratings/0900/) | 12 |
-| [1000](./ratings/1000/) | 3 |
-| [1100](./ratings/1100/) | 5 |
+| [1000](./ratings/1000/) | 7 |
+| [1100](./ratings/1100/) | 6 |
 | [1200](./ratings/1200/) | 7 |
 | [1300](./ratings/1300/) | 5 |
 | [1400](./ratings/1400/) | 1 |
@@ -21,8 +21,8 @@
 
 | Problem | Rating |
 | :--- | :---: |
-| [1843C - Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 |
 | [1676G - White-Black Balanced Subtrees](https://codeforces.com/contest/1676/problem/G) | 1300 |
+| [1857D - Strong Vertices](https://codeforces.com/contest/1857/problem/D) | 1300 |
 | [1915F - Greetings](https://codeforces.com/contest/1915/problem/F) | 1500 |
 | [1920C - Partitioning the Array](https://codeforces.com/contest/1920/problem/C) | 1600 |
 
@@ -48,14 +48,14 @@ Since bitwise operations never carry across positions, analyze the 30 bit column
 3. [ ] **1400** · [1918C - XOR-distance](https://codeforces.com/contest/1918/problem/C)
 4. [ ] **1500** · [2203C - Test Generator](https://codeforces.com/contest/2203/problem/C)
 
-### [binary search](./tags/binary-search/) — Monotonic Predicate (Search on the Answer) *(Sprint 1 · 0/4)*
+### [number theory](./tags/number-theory/) — GCD, LCM & Difference Invariance *(Sprint 1 · 0/4)*
 
-Reframe 'find the optimal `X`' into a yes/no threshold check `can(X)` with a single true-to-false cutoff. Start with direct `O(n)` arithmetic checks, then build greedy sweep simulations inside `can(X)` as constraints tighten.
+Use `gcd(a, b) = gcd(a, |a - b|)` whenever constants shift an array, and remember prefix GCDs can change at most `log2(V)` times because each drop divides by at least `2`.
 
-1. [ ] **1300** · [2022B - Kar Salesman](https://codeforces.com/contest/2022/problem/B)
-2. [ ] **1400** · [2132C2 - The Cunning Seller (hard version)](https://codeforces.com/contest/2132/problem/C2)
-3. [ ] **1500** · [2183C - War Strategy](https://codeforces.com/contest/2183/problem/C)
-4. [ ] **1600** · [2232C2 - Seating Arrangement (Hard Version)](https://codeforces.com/contest/2232/problem/C2)
+1. [ ] **1200** · [1736B - Playing with GCD](https://codeforces.com/contest/1736/problem/B)
+2. [ ] **1300** · [1881D - Divide and Equalize](https://codeforces.com/contest/1881/problem/D)
+3. [ ] **1400** · [762A - k-th divisor](https://codeforces.com/contest/762/problem/A)
+4. [ ] **1500** · [2007C - Dora and C++](https://codeforces.com/contest/2007/problem/C)
 
 ### [graphs](./tags/graphs/) — Connected Components, Degrees & Traversal *(Sprint 1 · 0/4)*
 
@@ -70,21 +70,21 @@ Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component
 
 | Tag | Solved |
 | :--- | :---: |
-| [greedy](./tags/greedy/) | 23 |
-| [math](./tags/math/) | 22 |
+| [greedy](./tags/greedy/) | 26 |
+| [math](./tags/math/) | 25 |
 | [implementation](./tags/implementation/) | 15 |
-| [constructive algorithms](./tags/constructive-algorithms/) | 10 |
-| [dp](./tags/dp/) | 7 |
+| [constructive algorithms](./tags/constructive-algorithms/) | 11 |
+| [dp](./tags/dp/) | 8 |
 | [sortings](./tags/sortings/) | 7 |
-| [two pointers](./tags/two-pointers/) | 5 |
+| [two pointers](./tags/two-pointers/) | 6 |
 | [binary search](./tags/binary-search/) | 4 |
+| [bitmasks](./tags/bitmasks/) | 4 |
+| [brute force](./tags/brute-force/) | 4 |
 | [strings](./tags/strings/) | 4 |
-| [bitmasks](./tags/bitmasks/) | 3 |
-| [brute force](./tags/brute-force/) | 3 |
+| [number theory](./tags/number-theory/) | 3 |
 | [data structures](./tags/data-structures/) | 2 |
 | [dfs and similar](./tags/dfs-and-similar/) | 2 |
 | [games](./tags/games/) | 2 |
-| [number theory](./tags/number-theory/) | 2 |
 | [combinatorics](./tags/combinatorics/) | 1 |
 | [dsu](./tags/dsu/) | 1 |
 | [geometry](./tags/geometry/) | 1 |
