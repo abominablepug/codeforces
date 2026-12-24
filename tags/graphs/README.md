@@ -2,11 +2,12 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**1** solved · rating **1100**
+**2** solved · rating **1100**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
 | 1100 | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](../../ratings/1100/theLakes.cpp) |
+| 1100 | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) |
 
 ## Suggested Sprint — Connected Components, Degrees & Traversal *(Sprint 1 · 0/4)*
 

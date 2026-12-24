@@ -1,0 +1,1 @@
+../../ratings/1100/viciousLabyrinth.cpp

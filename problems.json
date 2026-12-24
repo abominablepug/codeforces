@@ -357,6 +357,20 @@
     "completed": "2026-12-21"
   },
   {
+    "id": "1999B",
+    "contestId": 1999,
+    "index": "B",
+    "name": "Card Game",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "implementation"
+    ],
+    "file": "cardGame.cpp",
+    "completed": "2026-12-24"
+  },
+  {
     "id": "2204C",
     "contestId": 2204,
     "index": "C",
@@ -450,6 +464,22 @@
     ],
     "file": "slavicsExam.cpp",
     "completed": "2026-11-07"
+  },
+  {
+    "id": "2078B",
+    "contestId": 2078,
+    "index": "B",
+    "name": "Vicious Labyrinth",
+    "rating": 1100,
+    "tags": [
+      "constructive algorithms",
+      "graphs",
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "file": "viciousLabyrinth.cpp",
+    "completed": "2026-12-24"
   },
   {
     "id": "2169B",

@@ -1,6 +1,6 @@
 # Codeforces Solutions
 
-**54** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+**56** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
 
 ## [By Difficulty](./ratings/README.md)
 
@@ -8,8 +8,8 @@
 | :--- | :---: |
 | [800](./ratings/0800/) | 12 |
 | [900](./ratings/0900/) | 12 |
-| [1000](./ratings/1000/) | 7 |
-| [1100](./ratings/1100/) | 6 |
+| [1000](./ratings/1000/) | 8 |
+| [1100](./ratings/1100/) | 7 |
 | [1200](./ratings/1200/) | 7 |
 | [1300](./ratings/1300/) | 5 |
 | [1400](./ratings/1400/) | 1 |
@@ -21,7 +21,7 @@
 
 | Problem | Rating |
 | :--- | :---: |
-| [1676G - White-Black Balanced Subtrees](https://codeforces.com/contest/1676/problem/G) | 1300 |
+| [1917B - Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 |
 | [1857D - Strong Vertices](https://codeforces.com/contest/1857/problem/D) | 1300 |
 | [1915F - Greetings](https://codeforces.com/contest/1915/problem/F) | 1500 |
 | [1920C - Partitioning the Array](https://codeforces.com/contest/1920/problem/C) | 1600 |
@@ -57,38 +57,38 @@ Use `gcd(a, b) = gcd(a, |a - b|)` whenever constants shift an array, and remembe
 3. [ ] **1400** · [762A - k-th divisor](https://codeforces.com/contest/762/problem/A)
 4. [ ] **1500** · [2007C - Dora and C++](https://codeforces.com/contest/2007/problem/C)
 
-### [graphs](./tags/graphs/) — Connected Components, Degrees & Traversal *(Sprint 1 · 0/4)*
+### [combinatorics](./tags/combinatorics/) — Rule of Product, Complements & Pair Contributions *(Sprint 1 · 0/4)*
 
-Inspect vertex degrees (`deg = 1` leaves, `deg = 2` chains/cycles) and component summaries first—many graph problems resolve directly from component sizes and edge counts.
+Count invalid cases via the complement or sum how many valid configurations each individual element/pair contributes to. Later problems sort first so valid partner counts reduce to clean index arithmetic.
 
-1. [ ] **1200** · [129B - Students and Shoelaces](https://codeforces.com/contest/129/problem/B)
-2. [ ] **1300** · [1829F - Forever Winter](https://codeforces.com/contest/1829/problem/F)
-3. [ ] **1400** · [1761C - Set Construction](https://codeforces.com/contest/1761/problem/C)
-4. [ ] **1500** · [2060E - Graph Composition](https://codeforces.com/contest/2060/problem/E)
+1. [ ] **1100** · [1827A - Counting Orders](https://codeforces.com/contest/1827/problem/A)
+2. [ ] **1200** · [1922B - Forming Triangles](https://codeforces.com/contest/1922/problem/B)
+3. [ ] **1300** · [1931D - Divisible Pairs](https://codeforces.com/contest/1931/problem/D)
+4. [ ] **1400** · [2264C - Madamant's Skating Dynasty](https://codeforces.com/contest/2264/problem/C)
 
 ## [All Tags](./tags/README.md)
 
 | Tag | Solved |
 | :--- | :---: |
-| [greedy](./tags/greedy/) | 26 |
-| [math](./tags/math/) | 25 |
-| [implementation](./tags/implementation/) | 15 |
-| [constructive algorithms](./tags/constructive-algorithms/) | 11 |
+| [greedy](./tags/greedy/) | 27 |
+| [math](./tags/math/) | 26 |
+| [implementation](./tags/implementation/) | 17 |
+| [constructive algorithms](./tags/constructive-algorithms/) | 13 |
 | [dp](./tags/dp/) | 8 |
 | [sortings](./tags/sortings/) | 7 |
 | [two pointers](./tags/two-pointers/) | 6 |
+| [brute force](./tags/brute-force/) | 5 |
 | [binary search](./tags/binary-search/) | 4 |
 | [bitmasks](./tags/bitmasks/) | 4 |
-| [brute force](./tags/brute-force/) | 4 |
 | [strings](./tags/strings/) | 4 |
 | [number theory](./tags/number-theory/) | 3 |
 | [data structures](./tags/data-structures/) | 2 |
 | [dfs and similar](./tags/dfs-and-similar/) | 2 |
 | [games](./tags/games/) | 2 |
+| [graphs](./tags/graphs/) | 2 |
 | [combinatorics](./tags/combinatorics/) | 1 |
 | [dsu](./tags/dsu/) | 1 |
 | [geometry](./tags/geometry/) | 1 |
-| [graphs](./tags/graphs/) | 1 |
 | [hashing](./tags/hashing/) | 1 |
 | [2-sat](./tags/2-sat/) | 0 |
 | [chinese remainder theorem](./tags/chinese-remainder-theorem/) | 0 |

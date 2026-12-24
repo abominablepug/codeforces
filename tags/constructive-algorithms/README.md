@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**11** solved · rating **800–1200**
+**13** solved · rating **800–1200**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -13,7 +13,9 @@
 | 900 | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](../../ratings/0900/servalAndStringTheory.cpp) |
 | 900 | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) |
 | 900 | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](../../ratings/0900/minMatrices.cpp) |
+| 1000 | [1999B - Card Game](https://codeforces.com/contest/1999/problem/B) | [cardGame.cpp](../../ratings/1000/cardGame.cpp) |
 | 1000 | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) |
+| 1100 | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
 | 1200 | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) |
 | unrated | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) |

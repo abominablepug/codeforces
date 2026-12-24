@@ -2,7 +2,7 @@
 
 [← All Tags](../README.md) · [← Dashboard](../../README.md)
 
-**25** solved · rating **800–1300**
+**26** solved · rating **800–1300**
 
 | Rating | Problem | Solution |
 | :---: | :--- | :--- |
@@ -24,6 +24,7 @@
 | 1000 | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) |
 | 1000 | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) |
 | 1000 | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) |
+| 1100 | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) |
 | 1100 | [2184B - Hourglass](https://codeforces.com/contest/2184/problem/B) | [hourglass.cpp](../../ratings/1100/hourglass.cpp) |
 | 1200 | [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) | [rockAndLever.cpp](../../ratings/1200/rockAndLever.cpp) |
 | 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
