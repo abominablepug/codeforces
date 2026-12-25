@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
 """
-Codeforces Repository Organizer & Challenge Tracker.
+Codeforces Repository Organizer, Analytics Generator & Challenge Tracker.
 
 Automatically:
   1. Matches new solution files (.cpp, .cc, .rs) to official Codeforces metadata
-     (difficulty rating, tags, contest ID, problem link).
-  2. Moves source files into canonical difficulty folders under `ratings/<rating>/`.
+     (difficulty rating, tags, contest ID, problem link), using comments, filenames,
+     and Git commit history to disambiguate duplicate problem titles.
+  2. Moves source files into canonical difficulty folders under `ratings/<rating>/`,
+     automatically disambiguating filenames if two distinct problems share a name.
   3. Builds `tags/<tag-slug>/` folders across all 37 official Codeforces tags with
      difficulty-prefixed symlinks so problems are sorted by difficulty inside each tag.
-  4. Generates `README.md` dashboards (root, `ratings/`, `tags/`, and per-tag) highlighting
-     skill gaps, unpracticed tags, difficulty progression, next-step challenges, and
-     auto-renewing progressive topic sprints (`sprints.json`).
+  4. Stores structured data and generates visual analytics dashboards under `data/`,
+     `ratings/` (including per-rating folders), and `tags/` (including per-tag folders),
+     while keeping the root `README.md` focused as a clean repository guide.
 
 Usage:
-  python3 organize.py                        # Organize new solutions & update READMEs
+  python3 organize.py                        # Organize new solutions & update dashboards
   python3 organize.py --refresh              # Force refresh Codeforces problemset cache
-  python3 organize.py --set file.cpp=2193D   # Explicitly map a filename to a CF problem ID
+  python3 organize.py --set file.cpp=2104C   # Explicitly map a filename/path to a CF ID
+  python3 organize.py --reverify             # Re-verify existing problem matches via git/comments
   python3 organize.py --challenge            # Print personalized challenge suggestions in CLI
   python3 organize.py --challenge --tag dp   # Print challenge suggestions for a specific tag
   python3 organize.py --sprint               # Print active topic sprints in CLI
@@ -42,15 +45,40 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent
+DATA_DIR = REPO_ROOT / "data"
 RATINGS_DIR = REPO_ROOT / "ratings"
 TAGS_DIR = REPO_ROOT / "tags"
-MANIFEST_PATH = REPO_ROOT / "problems.json"
-SPRINTS_PATH = REPO_ROOT / "sprints.json"
+MANIFEST_PATH = DATA_DIR / "problems.json"
+LEGACY_MANIFEST_PATH = REPO_ROOT / "problems.json"
+SPRINTS_PATH = DATA_DIR / "sprints.json"
+LEGACY_SPRINTS_PATH = REPO_ROOT / "sprints.json"
 CACHE_PATH = REPO_ROOT / ".cache" / "cf_problemset.json"
 CF_API_URL = "https://codeforces.com/api/problemset.problems"
 CACHE_TTL_SECONDS = 24 * 60 * 60  # 24 hours
 
 SOLUTION_EXTENSIONS = {".cpp", ".cc", ".rs"}
+
+SHORT_TAG_LABELS: dict[str, str] = {
+    "binary search": "bin search",
+    "brute force": "brute force",
+    "chinese remainder theorem": "CRT",
+    "combinatorics": "combinatorics",
+    "communication": "comm",
+    "constructive algorithms": "constructive",
+    "data structures": "data struct",
+    "dfs and similar": "dfs/similar",
+    "divide and conquer": "div & conq",
+    "expression parsing": "expr parse",
+    "graph matchings": "matchings",
+    "implementation": "impl",
+    "meet-in-the-middle": "MITM",
+    "number theory": "num theory",
+    "probabilities": "probability",
+    "shortest paths": "short paths",
+    "string suffix structures": "suffix struct",
+    "ternary search": "ternary srch",
+    "two pointers": "2 pointers",
+}
 
 # All 37 standard Codeforces topic tags (excluding '*special').
 ALL_CF_TAGS = [
@@ -1621,6 +1649,105 @@ def load_cf_dataset(force_refresh: bool = False) -> dict[str, Any] | None:
     return None
 
 
+def extract_git_commit_hints(file_path: Path) -> tuple[list[str], list[str]]:
+    """Extract problem ID tokens from Git commits that touched `file_path` (following renames).
+
+    Returns:
+      (all_commit_ids, single_file_commit_ids)
+    """
+    try:
+        rel = file_path.resolve().relative_to(REPO_ROOT.resolve())
+    except ValueError:
+        rel = file_path
+
+    # Untracked files have no commits of their own (avoid matching historical deleted/moved files at the same path).
+    try:
+        tracked = subprocess.run(
+            ["git", "ls-files", "--error-unmatch", "--", str(rel)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if tracked.returncode != 0:
+            return ([], [])
+    except OSError:
+        return ([], [])
+
+    try:
+        res = subprocess.run(
+            ["git", "log", "--follow", "-n", "10", "--format=%H%x1f%s%x1f%b%x1e", "--", str(rel)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+    except OSError:
+        return ([], [])
+
+    if res.returncode != 0 or not res.stdout.strip():
+        return ([], [])
+
+    all_ids: list[str] = []
+    single_file_ids: list[str] = []
+
+    for raw_entry in res.stdout.split("\x1e"):
+        entry = raw_entry.strip()
+        if not entry:
+            continue
+        parts = entry.split("\x1f")
+        if len(parts) < 2:
+            continue
+        sha = parts[0].strip()
+        subject = parts[1].strip()
+        body = parts[2].strip() if len(parts) > 2 else ""
+        full_msg = f"{subject}\n{body}"
+
+        added_here = False
+        sol_files: list[str] = []
+        if sha:
+            try:
+                tree_res = subprocess.run(
+                    ["git", "diff-tree", "--no-commit-id", "--name-status", "-r", "-M", sha],
+                    cwd=REPO_ROOT,
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+                for raw_ln in tree_res.stdout.splitlines():
+                    cols = raw_ln.strip().split("\t")
+                    if len(cols) >= 2:
+                        st = cols[0]
+                        target_p = cols[-1]
+                        if Path(target_p).suffix in SOLUTION_EXTENSIONS:
+                            sol_files.append(target_p)
+                        if st == "A" and (target_p == rel.as_posix() or Path(target_p).name == file_path.name):
+                            added_here = True
+            except OSError:
+                pass
+
+        lower_msg = full_msg.lower()
+        if "[skip ci]" not in lower_msg and not subject.lower().startswith("chore: auto-organize"):
+            found_in_commit: list[str] = []
+            for m in re.finditer(r"\b(\d{1,4}[A-Za-z]\d?)\b", full_msg):
+                pid = m.group(1).upper()
+                if pid not in found_in_commit:
+                    found_in_commit.append(pid)
+                if pid not in all_ids:
+                    all_ids.append(pid)
+
+            if len(found_in_commit) == 1 and len(sol_files) == 1:
+                if found_in_commit[0] not in single_file_ids:
+                    single_file_ids.append(found_in_commit[0])
+
+        # Stop once we reach the commit where this file was originally added, so we never bleed into
+        # an older unrelated file that previously lived at the same root filename.
+        if added_here:
+            break
+
+    return (all_ids, single_file_ids)
+
+
 class ProblemIndex:
     """Fast lookup and recommendation engine over Codeforces problemset."""
 
@@ -1717,6 +1844,7 @@ class ProblemIndex:
         self,
         file_path: Path,
         override_id: str | None = None,
+        claimed_ids: set[str] | None = None,
         interactive: bool = True,
     ) -> dict[str, Any] | None:
         if not self.available:
@@ -1747,8 +1875,18 @@ class ProblemIndex:
                 if pid in self.by_id:
                     return self.by_id[pid]
 
+            explicit_kw = re.search(
+                r"(?:://|//|#|\*).*?\b(?:CF|Problem|ID)\s*[:#=-]\s*(\d{1,4}[A-Za-z]\d?)\b",
+                line,
+                flags=re.IGNORECASE,
+            )
+            if explicit_kw:
+                pid = explicit_kw.group(1).upper()
+                if pid in self.by_id:
+                    return self.by_id[pid]
+
             tag_match = re.search(
-                r"(?:://|//|#|\*)\s*(?:CF|Problem|ID)?\s*:?\s*\b(\d{1,4}[A-Za-z]\d?)\b",
+                r"^\s*(?://|/\*+|\*|#)\s*(?:CF|Problem|ID)?\s*:?\s*(\d{1,4}[A-Za-z]\d?)\b",
                 line,
                 flags=re.IGNORECASE,
             )
@@ -1771,18 +1909,36 @@ class ProblemIndex:
                 if pid in self.by_id:
                     return self.by_id[pid]
 
-        # 4. Normalized title match (including leading 'The '/'A '/'An ' fallback)
+        # 4. Normalized title match + Git commit message disambiguation
         spaced = split_camel_or_snake(clean_stem)
         norm = normalize_title(spaced)
         stripped = strip_leading_article(spaced)
 
-        candidates = list(self.by_norm_name.get(norm, []))
-        if not candidates and stripped:
-            candidates = list(self.by_article_stripped.get(stripped, []))
-        if not candidates and norm:
-            candidates = list(self.by_article_stripped.get(norm, []))
+        raw_candidates = list(self.by_norm_name.get(norm, []))
+        if not raw_candidates and stripped:
+            raw_candidates = list(self.by_article_stripped.get(stripped, []))
+        if not raw_candidates and norm:
+            raw_candidates = list(self.by_article_stripped.get(norm, []))
 
-        candidates = self._dedupe_candidates(candidates)
+        commit_ids, single_commit_ids = extract_git_commit_hints(file_path)
+        valid_commit_ids = [cid for cid in commit_ids if cid in self.by_id]
+
+        if raw_candidates and valid_commit_ids:
+            cand_by_id = {c["id"]: c for c in raw_candidates}
+            commit_matched = [cand_by_id[cid] for cid in valid_commit_ids if cid in cand_by_id]
+            if commit_matched:
+                raw_candidates = commit_matched
+        elif not raw_candidates and single_commit_ids:
+            for cid in single_commit_ids:
+                if cid in self.by_id and (not claimed_ids or cid not in claimed_ids):
+                    return self.by_id[cid]
+
+        candidates = self._dedupe_candidates(raw_candidates)
+        if len(candidates) > 1 and claimed_ids:
+            unclaimed = [c for c in candidates if c["id"] not in claimed_ids]
+            if unclaimed:
+                candidates = unclaimed
+
         if not candidates:
             return None
         if len(candidates) == 1:
@@ -1895,34 +2051,38 @@ def extract_completion_date(file_path: Path, fallback: str | None = None) -> str
     return dt.date.today().isoformat()
 
 
-def discover_solution_files() -> list[Path]:
-    """Find all real solution files in repo root and `ratings/`."""
-    found: list[Path] = []
-    for child in sorted(REPO_ROOT.iterdir()):
-        if child.is_file() and not child.is_symlink() and child.suffix in SOLUTION_EXTENSIONS:
-            found.append(child)
-
+def discover_solution_files() -> tuple[list[Path], list[Path]]:
+    """Find real solution files split into (ratings_files, root_files)."""
+    ratings_files: list[Path] = []
     if RATINGS_DIR.exists():
         for path in sorted(RATINGS_DIR.rglob("*")):
             if path.is_file() and not path.is_symlink() and path.suffix in SOLUTION_EXTENSIONS:
-                found.append(path)
-    return found
+                ratings_files.append(path)
+
+    root_files: list[Path] = []
+    for child in sorted(REPO_ROOT.iterdir()):
+        if child.is_file() and not child.is_symlink() and child.suffix in SOLUTION_EXTENSIONS:
+            root_files.append(child)
+
+    return ratings_files, root_files
 
 
-def load_manifest() -> dict[str, dict[str, Any]]:
-    """Load existing problems.json keyed by filename."""
-    if not MANIFEST_PATH.exists():
-        return {}
+def load_manifest_records() -> list[dict[str, Any]]:
+    """Load existing problems.json records list from `data/` (or legacy root fallback)."""
+    source = MANIFEST_PATH if MANIFEST_PATH.exists() else (LEGACY_MANIFEST_PATH if LEGACY_MANIFEST_PATH.exists() else None)
+    if source is None:
+        return []
     try:
-        items = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        items = json.loads(source.read_text(encoding="utf-8"))
         if isinstance(items, list):
-            return {item["file"]: item for item in items if "file" in item}
+            return [item for item in items if isinstance(item, dict) and "file" in item and "id" in item]
     except Exception as exc:
-        print(f"[warn] Failed to parse problems.json ({exc}); rebuilding.")
-    return {}
+        print(f"[warn] Failed to parse {source.name} ({exc}); rebuilding.")
+    return []
 
 
 def save_manifest(records: list[dict[str, Any]]) -> None:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
     ordered = sorted(
         records,
         key=lambda r: (
@@ -1932,6 +2092,78 @@ def save_manifest(records: list[dict[str, Any]]) -> None:
         ),
     )
     MANIFEST_PATH.write_text(json.dumps(ordered, indent=2) + "\n", encoding="utf-8")
+    if LEGACY_MANIFEST_PATH.exists():
+        LEGACY_MANIFEST_PATH.unlink()
+
+
+def strip_problem_id_prefix(filename: str) -> str:
+    """Strip a leading `<problemId>_` prefix from a filename if present."""
+    p = Path(filename)
+    cleaned = re.sub(r"^\d{1,4}[A-Za-z]\d?[_-]", "", p.stem)
+    return f"{cleaned}{p.suffix}" if cleaned else filename
+
+
+def proportional_bar(count: int, max_count: int, width: int = 10) -> str:
+    if count <= 0 or max_count <= 0:
+        return "░" * width
+    filled = max(1, min(width, int(round((count / max_count) * width))))
+    return "█" * filled + "░" * (width - filled)
+
+
+def short_tag_label(tag: str) -> str:
+    return SHORT_TAG_LABELS.get(tag, tag)
+
+
+def render_mermaid_pie(title: str, slices: list[tuple[str, int]]) -> list[str]:
+    non_zero = [(lbl, val) for lbl, val in slices if val > 0]
+    if not non_zero:
+        return []
+    safe_title = title.replace('"', "'").replace(":", " -")
+    out = [
+        "```mermaid",
+        "pie showData",
+        f"    title {safe_title}",
+    ]
+    for lbl, val in non_zero:
+        safe_lbl = lbl.replace('"', "'").replace(":", " -")
+        out.append(f'    "{safe_lbl}" : {val}')
+    out.append("```")
+    return out
+
+
+def render_mermaid_xychart(
+    title: str,
+    x_labels: list[str],
+    y_title: str,
+    bars: list[int],
+    *,
+    line: list[int] | None = None,
+    horizontal: bool = False,
+) -> list[str]:
+    if len(x_labels) < 2 or len(bars) != len(x_labels):
+        return []
+    max_val = max(bars)
+    if line and len(line) == len(x_labels):
+        max_val = max(max_val, max(line))
+    y_max = max(2, int(math.ceil(max_val * 1.15)))
+    safe_title = title.replace('"', "'")
+    safe_y = y_title.replace('"', "'")
+    x_str = "[" + ", ".join(f'"{lbl.replace(chr(34), chr(39))}"' for lbl in x_labels) + "]"
+    b_str = "[" + ", ".join(str(v) for v in bars) + "]"
+    header = "xychart-beta horizontal" if horizontal else "xychart-beta"
+    out = [
+        "```mermaid",
+        header,
+        f'    title "{safe_title}"',
+        f"    x-axis {x_str}",
+        f'    y-axis "{safe_y}" 0 --> {y_max}',
+        f"    bar {b_str}",
+    ]
+    if line and len(line) == len(x_labels):
+        l_str = "[" + ", ".join(str(v) for v in line) + "]"
+        out.append(f"    line {l_str}")
+    out.append("```")
+    return out
 
 
 def progress_bar(count: int, scale: int = 8) -> str:
@@ -2211,21 +2443,25 @@ def build_tag_sprint(
 
 
 def load_sprints_state() -> dict[str, Any]:
-    if not SPRINTS_PATH.exists():
+    source = SPRINTS_PATH if SPRINTS_PATH.exists() else (LEGACY_SPRINTS_PATH if LEGACY_SPRINTS_PATH.exists() else None)
+    if source is None:
         return {"seq": 0, "tags": {}}
     try:
-        raw = json.loads(SPRINTS_PATH.read_text(encoding="utf-8"))
+        raw = json.loads(source.read_text(encoding="utf-8"))
         if isinstance(raw, dict) and isinstance(raw.get("tags"), dict):
             return {"seq": int(raw.get("seq", 0)), "tags": raw["tags"]}
     except Exception as exc:
-        print(f"[warn] Failed to parse sprints.json ({exc}); rebuilding.")
+        print(f"[warn] Failed to parse {source.name} ({exc}); rebuilding.")
     return {"seq": 0, "tags": {}}
 
 
 def save_sprints_state(state: dict[str, Any]) -> None:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
     ordered_tags = {k: state["tags"][k] for k in sorted(state["tags"])}
     payload = {"seq": int(state.get("seq", 0)), "tags": ordered_tags}
     SPRINTS_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    if LEGACY_SPRINTS_PATH.exists():
+        LEGACY_SPRINTS_PATH.unlink()
 
 
 def sync_sprints(
@@ -2347,7 +2583,7 @@ def select_featured_sprint_tags(
     *,
     limit: int = 4,
 ) -> list[str]:
-    """Choose featured tag sprints for the root README (pinning in-progress & newly unlocked sprints)."""
+    """Choose featured tag sprints for the analytics hub (pinning in-progress & newly unlocked sprints)."""
     tags_map = sprints_state.get("tags", {})
     extra_tags = {t for r in records for t in r["tags"]} - set(ALL_CF_TAGS)
     all_tags = sorted(set(ALL_CF_TAGS) | extra_tags)
@@ -2372,7 +2608,7 @@ def select_featured_sprint_tags(
         if tag in available_tags and tag not in featured and len(featured) < limit:
             featured.append(tag)
 
-    # 1. Always pin sprints currently in progress (1..N-1 solved) so progress shows right on main README.
+    # 1. Always pin sprints currently in progress (1..N-1 solved).
     in_progress: list[tuple[float, int, str]] = []
     for t in available_tags:
         done, total, _ = sprint_progress(tags_map[t]["active"], records, by_id)
@@ -2428,7 +2664,7 @@ def rebuild_tags_directory(
     index: ProblemIndex,
     sprints_state: dict[str, Any],
 ) -> None:
-    """Create all 37 tag folders, populate difficulty-sorted symlinks, and write per-tag READMEs."""
+    """Create all 37 tag folders, populate difficulty-sorted symlinks, and write visual per-tag READMEs."""
     TAGS_DIR.mkdir(parents=True, exist_ok=True)
     by_id = {r["id"].upper(): r for r in records}
     tags_map = sprints_state.get("tags", {})
@@ -2474,7 +2710,7 @@ def rebuild_tags_directory(
         lines = [
             f"# {tag}",
             "",
-            "[← All Tags](../README.md) · [← Dashboard](../../README.md)",
+            "[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)",
             "",
         ]
 
@@ -2491,20 +2727,62 @@ def rebuild_tags_directory(
                 if len(set(r_vals)) > 1
                 else (str(r_vals[0]) if r_vals else "unrated")
             )
+            companion_counts: collections.Counter[str] = collections.Counter()
+            for rec in tag_records:
+                for other_t in rec["tags"]:
+                    if other_t != tag:
+                        companion_counts[other_t] += 1
+
+            lines.append(f"**{len(tag_records)}** solved · rating **{r_span}**{sprint_badge}")
+            if companion_counts:
+                top_companions = ", ".join(
+                    f"[{ct}](../{tag_to_slug(ct)}/) ({cnt})"
+                    for ct, cnt in companion_counts.most_common(5)
+                )
+                lines.extend(["", f"**Frequently paired with:** {top_companions}"])
+            lines.append("")
+
+            if r_vals:
+                lo_r = min(r_vals)
+                hi_r = max(r_vals)
+                if lo_r == hi_r:
+                    lo_r = max(800, lo_r - 100)
+                    hi_r = lo_r + 200
+                elif hi_r - lo_r == 100:
+                    hi_r = hi_r + 100
+                buckets = list(range(lo_r, hi_r + 100, 100))
+                cnt_by_r = collections.Counter(r_vals)
+                chart_lines = render_mermaid_xychart(
+                    f"{tag} — Solutions by Difficulty",
+                    [str(b) for b in buckets],
+                    "Solved",
+                    [cnt_by_r[b] for b in buckets],
+                )
+                if chart_lines:
+                    lines.extend(chart_lines)
+                    lines.append("")
+
             lines.extend(
                 [
-                    f"**{len(tag_records)}** solved · rating **{r_span}**{sprint_badge}",
+                    "## Solved Problems",
                     "",
-                    "| Rating | Problem | Solution |",
-                    "| :---: | :--- | :--- |",
+                    "| Rating | Problem | Solution | Companion Tags | Completed |",
+                    "| :---: | :--- | :--- | :--- | :---: |",
                 ]
             )
             for rec in tag_records:
-                r_disp = str(rec["rating"]) if rec["rating"] is not None else "unrated"
-                p_link = f"[{rec['id']} - {rec['name']}]({problem_url(rec['contestId'], rec['index'])})"
                 r_dir = format_rating_dir(rec["rating"])
+                r_disp = str(rec["rating"]) if rec["rating"] is not None else "unrated"
+                r_link = f"[{r_disp}](../../ratings/{r_dir}/)"
+                p_link = f"[{rec['id']} - {rec['name']}]({problem_url(rec['contestId'], rec['index'])})"
                 s_link = f"[{rec['file']}](../../ratings/{r_dir}/{rec['file']})"
-                lines.append(f"| {r_disp} | {p_link} | {s_link} |")
+                others = [t for t in rec["tags"] if t != tag]
+                other_links = (
+                    ", ".join(f"[{ot}](../{tag_to_slug(ot)}/)" for ot in others)
+                    if others
+                    else "—"
+                )
+                lines.append(f"| {r_link} | {p_link} | {s_link} | {other_links} | {rec['completed']} |")
             lines.append("")
         else:
             lines.extend([f"*0 solved so far.*{sprint_badge}", ""])
@@ -2544,29 +2822,196 @@ def rebuild_tags_directory(
         (tag_dir / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def write_ratings_readme(records: list[dict[str, Any]]) -> None:
+def write_ratings_readmes(records: list[dict[str, Any]]) -> None:
+    """Write `ratings/README.md` overview and per-rating `ratings/<rating>/README.md` dashboards."""
     RATINGS_DIR.mkdir(parents=True, exist_ok=True)
-    lines = [
-        "# By Difficulty",
-        "",
-        "[← Dashboard](../README.md) · [By Tag →](../tags/README.md)",
-        "",
-        "| Rating | Problem | Solution | Completed |",
-        "| :---: | :--- | :--- | :---: |",
-    ]
+    comfort, stretch_low, stretch_high = compute_comfort_and_target(records)
+
+    by_rating: dict[int, list[dict[str, Any]]] = collections.defaultdict(list)
+    unrated_recs: list[dict[str, Any]] = []
     for rec in sorted(
         records,
         key=lambda r: (r["rating"] if r["rating"] is not None else 9999, r["id"], r["file"]),
     ):
-        r_dir = format_rating_dir(rec["rating"])
-        r_label = str(rec["rating"]) if rec["rating"] is not None else "unrated"
-        r_link = f"[{r_label}](./{r_dir}/)"
-        p_link = f"[{rec['id']} - {rec['name']}]({problem_url(rec['contestId'], rec['index'])})"
-        s_link = f"[{rec['file']}](./{r_dir}/{rec['file']})"
-        lines.append(f"| {r_link} | {p_link} | {s_link} | {rec['completed']} |")
+        if rec["rating"] is None:
+            unrated_recs.append(rec)
+        else:
+            by_rating[int(rec["rating"])].append(rec)
+
+    rated_values = [r["rating"] for r in records if r["rating"] is not None]
+    rated_total = len(rated_values)
+    mean_str = f"{statistics.mean(rated_values):.0f}" if rated_values else "—"
+    min_r = min(by_rating.keys()) if by_rating else 800
+    max_r = max(by_rating.keys()) if by_rating else 800
+
+    lines = [
+        "# Solutions by Difficulty",
+        "",
+        "[← Main Guide](../README.md) · [Analytics Hub](../data/README.md) · [By Topic Tag →](../tags/README.md)",
+        "",
+        (
+            f"**{len(records)}** solved (**{rated_total}** rated · **{len(unrated_recs)}** unrated) · "
+            f"span **{min_r}–{max_r}** · median **{comfort}** · mean **{mean_str}** · "
+            f"target **{stretch_low}–{stretch_high}**"
+        ),
+        "",
+    ]
+
+    chart_hi = max(max_r, stretch_high)
+    chart_buckets = list(range(min(800, min_r), chart_hi + 100, 100))
+    if len(chart_buckets) >= 2:
+        lines.extend(
+            render_mermaid_xychart(
+                "Solved Problems by Difficulty Rating",
+                [str(b) for b in chart_buckets],
+                "Problems Solved",
+                [len(by_rating.get(b, [])) for b in chart_buckets],
+            )
+        )
+        lines.append("")
+
+    max_bucket_cnt = max(
+        [len(v) for v in by_rating.values()] + ([len(unrated_recs)] if unrated_recs else [1])
+    )
+    lines.extend(
+        [
+            "## Difficulty Folders",
+            "",
+            "| Rating | Solved | Share | Distribution | Dominant Topics | Latest Solve |",
+            "| :--- | :---: | :---: | :--- | :--- | :---: |",
+        ]
+    )
+
+    display_ratings = sorted(set(by_rating.keys()) | {stretch_high})
+    for r in display_ratings:
+        bucket_recs = by_rating.get(r, [])
+        cnt = len(bucket_recs)
+        r_dir = format_rating_dir(r)
+        share = f"{(cnt / len(records) * 100):.1f}%" if records and cnt > 0 else "0.0%"
+        bar = proportional_bar(cnt, max_bucket_cnt, width=10)
+        if cnt > 0:
+            label = f"[{r}](./{r_dir}/)"
+            t_counts = collections.Counter(t for rec in bucket_recs for t in rec["tags"])
+            top_t = ", ".join(
+                f"[{t}](../tags/{tag_to_slug(t)}/)" for t, _ in t_counts.most_common(3)
+            ) or "—"
+            latest = max(rec["completed"] for rec in bucket_recs)
+        else:
+            label = f"**{r}** *(goal)*"
+            top_t = "*next milestone*"
+            latest = "—"
+        lines.append(f"| {label} | {cnt} | {share} | `{bar}` | {top_t} | {latest} |")
+
+    if unrated_recs:
+        cnt = len(unrated_recs)
+        share = f"{(cnt / len(records) * 100):.1f}%" if records else "0.0%"
+        bar = proportional_bar(cnt, max_bucket_cnt, width=10)
+        t_counts = collections.Counter(t for rec in unrated_recs for t in rec["tags"])
+        top_t = ", ".join(
+            f"[{t}](../tags/{tag_to_slug(t)}/)" for t, _ in t_counts.most_common(3)
+        ) or "—"
+        latest = max(rec["completed"] for rec in unrated_recs)
+        lines.append(f"| [unrated](./unrated/) | {cnt} | {share} | `{bar}` | {top_t} | {latest} |")
+
+    if records:
+        lines.extend(
+            [
+                "",
+                "<details>",
+                f"<summary>Full Problem Index by Difficulty ({len(records)} solved)</summary>",
+                "",
+                "| Rating | Problem | Solution | Topics | Completed |",
+                "| :---: | :--- | :--- | :--- | :---: |",
+            ]
+        )
+        for rec in sorted(
+            records,
+            key=lambda r: (r["rating"] if r["rating"] is not None else 9999, r["id"], r["file"]),
+        ):
+            r_dir = format_rating_dir(rec["rating"])
+            r_label = str(rec["rating"]) if rec["rating"] is not None else "unrated"
+            r_link = f"[{r_label}](./{r_dir}/)"
+            p_link = f"[{rec['id']} - {rec['name']}]({problem_url(rec['contestId'], rec['index'])})"
+            s_link = f"[{rec['file']}](./{r_dir}/{rec['file']})"
+            t_links = ", ".join(f"[{t}](../tags/{tag_to_slug(t)}/)" for t in rec["tags"]) or "—"
+            lines.append(f"| {r_link} | {p_link} | {s_link} | {t_links} | {rec['completed']} |")
+        lines.extend(["", "</details>"])
 
     lines.append("")
     (RATINGS_DIR / "README.md").write_text("\n".join(lines), encoding="utf-8")
+
+    # Write per-rating folder READMEs
+    active_tiers: list[tuple[str, str, list[dict[str, Any]]]] = [
+        (format_rating_dir(r), f"Rating {r}", by_rating[r]) for r in sorted(by_rating.keys())
+    ]
+    if unrated_recs:
+        active_tiers.append(("unrated", "Unrated Problems", unrated_recs))
+
+    for idx, (r_dir, title, tier_recs) in enumerate(active_tiers):
+        tier_path = RATINGS_DIR / r_dir
+        tier_path.mkdir(parents=True, exist_ok=True)
+
+        nav_parts = []
+        if idx > 0:
+            prev_dir, prev_title, _ = active_tiers[idx - 1]
+            prev_short = prev_title.replace("Rating ", "").replace(" Problems", "")
+            nav_parts.append(f"[← {prev_short}](../{prev_dir}/)")
+        nav_parts.append(f"**{title}**")
+        if idx + 1 < len(active_tiers):
+            next_dir, next_title, _ = active_tiers[idx + 1]
+            next_short = next_title.replace("Rating ", "").replace(" Problems", "")
+            nav_parts.append(f"[{next_short} →](../{next_dir}/)")
+        tier_nav = " · ".join(nav_parts)
+
+        share_pct = (len(tier_recs) / len(records) * 100) if records else 0.0
+        tag_counter = collections.Counter(t for rec in tier_recs for t in rec["tags"])
+        dates = sorted(rec["completed"] for rec in tier_recs if rec.get("completed"))
+        date_span = (
+            f"{dates[0]} to {dates[-1]}"
+            if len(set(dates)) > 1
+            else (dates[0] if dates else "—")
+        )
+
+        t_lines = [
+            f"# {title}",
+            "",
+            "[← All Ratings](../README.md) · [Analytics Hub](../../data/README.md) · [By Topic Tag](../../tags/README.md) · [Main Guide](../../README.md)",
+            "",
+            tier_nav,
+            "",
+            f"**{len(tier_recs)}** solved (**{share_pct:.1f}%** of archive) · **{len(tag_counter)}** distinct topics · active **{date_span}**",
+            "",
+        ]
+
+        if tag_counter:
+            most_common = tag_counter.most_common()
+            if len(most_common) > 8:
+                pie_slices = most_common[:7] + [("other topics", sum(c for _, c in most_common[7:]))]
+            else:
+                pie_slices = most_common
+            t_lines.extend(render_mermaid_pie(f"Topic Mix — {title}", pie_slices))
+            t_lines.append("")
+
+        t_lines.extend(
+            [
+                "## Solved Problems",
+                "",
+                "| Problem | Solution | Topics | Completed |",
+                "| :--- | :--- | :--- | :---: |",
+            ]
+        )
+        for rec in tier_recs:
+            p_link = f"[{rec['id']} - {rec['name']}]({problem_url(rec['contestId'], rec['index'])})"
+            s_link = f"[{rec['file']}](./{rec['file']})"
+            topic_links = (
+                ", ".join(f"[{t}](../../tags/{tag_to_slug(t)}/)" for t in rec["tags"])
+                if rec["tags"]
+                else "—"
+            )
+            t_lines.append(f"| {p_link} | {s_link} | {topic_links} | {rec['completed']} |")
+
+        t_lines.append("")
+        (tier_path / "README.md").write_text("\n".join(t_lines), encoding="utf-8")
 
 
 def format_tag_sprint_cell(
@@ -2627,17 +3072,42 @@ def write_tags_readme(
     )
 
     lines = [
-        "# By Topic Tag",
+        "# Solutions by Topic Tag",
         "",
-        "[← Dashboard](../README.md) · [By Difficulty →](../ratings/README.md)",
+        "[← Main Guide](../README.md) · [Analytics Hub](../data/README.md) · [By Difficulty →](../ratings/README.md)",
         "",
-        f"**{practiced_total} / {len(all_tags)}** practiced · **{len(lightly_practiced)}** lightly practiced · **{len(unpracticed_core)}** core blind spots{sprint_stat}",
+        f"**{practiced_total} / {len(all_tags)}** practiced · **{len(solid)}** solid (3+) · **{len(lightly_practiced)}** lightly practiced (1–2) · **{len(unpracticed_core)}** core blind spots{sprint_stat}",
+        "",
     ]
+
+    pie_lines = render_mermaid_pie(
+        f"Topic Mastery Breakdown ({len(all_tags)} Official CF Tags)",
+        [
+            ("Practiced (3+ solved)", len(solid)),
+            ("Lightly Practiced (1-2)", len(lightly_practiced)),
+            ("Core Blind Spots (0)", len(unpracticed_core)),
+            ("Advanced Unpracticed (1600+)", len(unpracticed_adv)),
+        ],
+    )
+    if pie_lines:
+        lines.extend(pie_lines)
+        lines.append("")
+
+    chart_tags = (solid + lightly_practiced)[:14]
+    if len(chart_tags) >= 2:
+        lines.extend(
+            render_mermaid_xychart(
+                "Top Topics by Problems Solved",
+                [short_tag_label(t) for t in chart_tags],
+                "Problems Solved",
+                [len(by_tag[t]) for t in chart_tags],
+            )
+        )
+        lines.append("")
 
     if unpracticed_core:
         lines.extend(
             [
-                "",
                 "## Core Topic Blind Spots (0 Solved)",
                 "",
                 f"| Tag | CF Problems <= {cap} | Current Sprint |",
@@ -2649,11 +3119,11 @@ def write_tags_readme(
             cnt = cf_counts[t] if index.available else "—"
             s_cell = format_tag_sprint_cell(t, slug, tags_map, records, by_id)
             lines.append(f"| [{t}](./{slug}/) | {cnt} | {s_cell} |")
+        lines.append("")
 
     if lightly_practiced:
         lines.extend(
             [
-                "",
                 "## Lightly Practiced Topics (1–2 Solved)",
                 "",
                 "| Tag | Solved | Highest Rating | Current Sprint |",
@@ -2666,15 +3136,16 @@ def write_tags_readme(
             max_r = str(max(r_vals)) if r_vals else "unrated"
             s_cell = format_tag_sprint_cell(t, slug, tags_map, records, by_id)
             lines.append(f"| [{t}](./{slug}/) | {len(by_tag[t])} | {max_r} | {s_cell} |")
+        lines.append("")
 
     if solid:
+        max_tag_cnt = max(len(by_tag[t]) for t in solid)
         lines.extend(
             [
-                "",
                 "## Practiced Topics (3+ Solved)",
                 "",
-                "| Tag | Solved | Rating Range | Current Sprint |",
-                "| :--- | :---: | :---: | :--- |",
+                "| Tag | Solved | Volume | Rating Range | Current Sprint |",
+                "| :--- | :---: | :--- | :---: | :--- |",
             ]
         )
         for t in solid:
@@ -2685,24 +3156,25 @@ def write_tags_readme(
                 if len(set(r_vals)) > 1
                 else (str(r_vals[0]) if r_vals else "unrated")
             )
+            vol_bar = proportional_bar(len(by_tag[t]), max_tag_cnt, width=8)
             s_cell = format_tag_sprint_cell(t, slug, tags_map, records, by_id)
-            lines.append(f"| [{t}](./{slug}/) | {len(by_tag[t])} | {r_span} | {s_cell} |")
+            lines.append(f"| [{t}](./{slug}/) | {len(by_tag[t])} | `{vol_bar}` | {r_span} | {s_cell} |")
+        lines.append("")
 
     if unpracticed_adv:
         adv_links = " · ".join(f"[{t}](./{tag_to_slug(t)}/)" for t in unpracticed_adv)
         lines.extend(
             [
-                "",
                 "<details>",
                 f"<summary>Advanced / 1600+ Topics ({len(unpracticed_adv)} unpracticed — each has a starter sprint inside)</summary>",
                 "",
                 adv_links,
                 "",
                 "</details>",
+                "",
             ]
         )
 
-    lines.append("")
     (TAGS_DIR / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -2792,12 +3264,14 @@ def select_blind_challenges(
     return picks_out
 
 
-def write_root_readme(
+def write_data_readme(
     records: list[dict[str, Any]],
     index: ProblemIndex,
     sprints_state: dict[str, Any],
 ) -> None:
-    _, stretch_low, stretch_high = compute_comfort_and_target(records)
+    """Write `data/README.md` with diversified visualizations, analytics, challenges, and active sprints."""
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    comfort, stretch_low, stretch_high = compute_comfort_and_target(records)
     extra_tags = {t for r in records for t in r["tags"]} - set(ALL_CF_TAGS)
     all_tags = sorted(set(ALL_CF_TAGS) | extra_tags)
     by_id = {r["id"].upper(): r for r in records}
@@ -2814,38 +3288,143 @@ def write_root_readme(
         if rec["rating"] is None:
             unrated_recs.append(rec)
         else:
-            by_rating[rec["rating"]].append(rec)
+            by_rating[int(rec["rating"])].append(rec)
 
     ratings_only = sorted(by_rating.keys())
     min_r = min(ratings_only) if ratings_only else 800
     max_r = max(ratings_only) if ratings_only else 800
     practiced_count = sum(1 for t in all_tags if by_tag[t])
     total_completed_sprints = sum(len(tags_map.get(t, {}).get("completed", [])) for t in all_tags)
-    sprint_stat = (
-        f" · **{total_completed_sprints}** sprint{'s' if total_completed_sprints != 1 else ''} done"
-        if total_completed_sprints
-        else ""
+    in_progress_sprints = sum(
+        1
+        for t in all_tags
+        if 0 < sprint_progress(tags_map.get(t, {}).get("active"), records, by_id)[0]
     )
 
     lines = [
-        "# Codeforces Solutions",
+        "# Progress Data & Analytics Hub",
         "",
-        f"**{len(records)}** solved · **{min_r}–{max_r}** rating · target **{stretch_low}–{stretch_high}** · **{practiced_count} / {len(all_tags)}** tags{sprint_stat}",
+        "[← Main Guide](../README.md) · [By Difficulty →](../ratings/README.md) · [By Topic Tag →](../tags/README.md)",
         "",
-        "## [By Difficulty](./ratings/README.md)",
+        "| Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |",
+        "| :---: | :---: | :---: | :---: | :---: | :---: |",
+        (
+            f"| **{len(records)}** | **{min_r}–{max_r}** | **{comfort}** | "
+            f"**{stretch_low}–{stretch_high}** | **{practiced_count} / {len(all_tags)}** | "
+            f"**{in_progress_sprints} / {total_completed_sprints}** |"
+        ),
         "",
-        "| Rating | Solved |",
-        "| :--- | :---: |",
+        "## Difficulty Progression & Tier Mix",
+        "",
     ]
 
-    for r in sorted(set(ratings_only) | {stretch_high}):
-        cnt = len(by_rating.get(r, []))
-        r_dir = format_rating_dir(r)
-        label = f"[{r}](./ratings/{r_dir}/)" if cnt > 0 else f"**{r}** *(goal)*"
-        lines.append(f"| {label} | {cnt} |")
+    chart_hi = max(max_r, stretch_high)
+    rating_buckets = list(range(min(800, min_r), chart_hi + 100, 100))
+    if len(rating_buckets) >= 2:
+        lines.extend(
+            render_mermaid_xychart(
+                "Difficulty Distribution (800 to Target)",
+                [str(b) for b in rating_buckets],
+                "Problems Solved",
+                [len(by_rating.get(b, [])) for b in rating_buckets],
+            )
+        )
+        lines.append("")
 
-    if unrated_recs:
-        lines.append(f"| [unrated](./ratings/unrated/) | {len(unrated_recs)} |")
+    tier_slices = [
+        ("800-900 Introductory", sum(len(by_rating.get(r, [])) for r in (800, 900))),
+        ("1000-1100 Foundation", sum(len(by_rating.get(r, [])) for r in (1000, 1100))),
+        ("1200-1300 Intermediate", sum(len(by_rating.get(r, [])) for r in (1200, 1300))),
+        ("1400-1500 Upper-Int", sum(len(by_rating.get(r, [])) for r in (1400, 1500))),
+        ("1600+ Advanced", sum(len(v) for r, v in by_rating.items() if r >= 1600)),
+        ("Unrated", len(unrated_recs)),
+    ]
+    tier_pie = render_mermaid_pie("Archive Share by Difficulty Tier", tier_slices)
+    if tier_pie:
+        lines.extend(tier_pie)
+        lines.append("")
+
+    lines.append("See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `0900/`, …) and topic breakdowns at each rating.")
+    lines.append("")
+
+    # Solve Velocity & Cumulative Growth by Month
+    by_month: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
+    for rec in records:
+        comp = rec.get("completed", "")
+        if len(comp) >= 7:
+            by_month[comp[:7]].append(rec)
+
+    if by_month:
+        months_sorted = sorted(by_month.keys())
+        month_counts = [len(by_month[m]) for m in months_sorted]
+        cumulative: list[int] = []
+        running = 0
+        for cnt in month_counts:
+            running += cnt
+            cumulative.append(running)
+
+        chart_months = list(months_sorted)
+        chart_bars = list(month_counts)
+        chart_cum = list(cumulative)
+        if len(chart_months) == 1:
+            chart_months = ["start"] + chart_months
+            chart_bars = [0] + chart_bars
+            chart_cum = [0] + chart_cum
+
+        lines.extend(
+            [
+                "## Solve Velocity & Cumulative Timeline",
+                "",
+            ]
+        )
+        lines.extend(
+            render_mermaid_xychart(
+                "Monthly Solves (Bar) & Cumulative Archive (Line)",
+                chart_months,
+                "Problems",
+                chart_bars,
+                line=chart_cum,
+            )
+        )
+        lines.extend(
+            [
+                "",
+                "| Month | Solved | Cumulative | Avg Rating | Peak Rating |",
+                "| :---: | :---: | :---: | :---: | :---: |",
+            ]
+        )
+        for m, cnt, cum in zip(months_sorted, month_counts, cumulative):
+            m_ratings = [r["rating"] for r in by_month[m] if r["rating"] is not None]
+            avg_r = f"{statistics.mean(m_ratings):.0f}" if m_ratings else "—"
+            peak_r = str(max(m_ratings)) if m_ratings else "unrated"
+            lines.append(f"| `{m}` | {cnt} | {cum} | {avg_r} | {peak_r} |")
+        lines.append("")
+
+    # Top Topic Distribution Snapshot
+    practiced_tags = sorted([t for t in all_tags if by_tag[t]], key=lambda t: (-len(by_tag[t]), t))
+    if len(practiced_tags) >= 2:
+        top_tags = practiced_tags[:10]
+        lines.extend(
+            [
+                "## Topic Coverage Snapshot",
+                "",
+            ]
+        )
+        lines.extend(
+            render_mermaid_xychart(
+                "Top 10 Practiced Topics",
+                [short_tag_label(t) for t in top_tags],
+                "Problems Solved",
+                [len(by_tag[t]) for t in top_tags],
+            )
+        )
+        lines.extend(
+            [
+                "",
+                f"Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).",
+                "",
+            ]
+        )
 
     featured_sprint_tags = select_featured_sprint_tags(records, index, sprints_state, limit=4)
     featured_problem_ids = {
@@ -2858,8 +3437,7 @@ def write_root_readme(
     if challenges:
         lines.extend(
             [
-                "",
-                "## Suggested Challenges",
+                "## Suggested Challenges (Spoiler-Free)",
                 "",
                 "| Problem | Rating |",
                 "| :--- | :---: |",
@@ -2868,14 +3446,14 @@ def write_root_readme(
         for p in challenges:
             p_link = f"[{p['id']} - {p['name']}]({problem_url(p['contestId'], p['index'])})"
             lines.append(f"| {p_link} | {p['rating']} |")
+        lines.append("")
 
     if featured_sprint_tags:
         lines.extend(
             [
+                "## Featured Learning Sprints",
                 "",
-                "## Suggested Sprints",
-                "",
-                "Ordered progressions focusing on a specific subtopic or algorithm. Submitting solutions checks off steps automatically; finishing a sprint unlocks a new one in that tag. *(All 37 tag sprints in [All Tags](./tags/README.md).)*",
+                "Ordered 4-problem progressions targeting a specific algorithmic pattern. Solving problems checks off steps automatically; completing all steps unlocks the next track. *(Browse all 37 topic sprints in [`tags/README.md`](../tags/README.md).)*",
             ]
         )
         for t in featured_sprint_tags:
@@ -2883,7 +3461,7 @@ def write_root_readme(
             active = tags_map[t]["active"]
             done_cnt, total_cnt, _ = sprint_progress(active, records, by_id)
             s_num = active.get("sprint", len(tags_map[t].get("completed", [])) + 1)
-            heading = f"### [{t}](./tags/{slug}/) — {active['title']} *(Sprint {s_num} · {done_cnt}/{total_cnt})*"
+            heading = f"### [{t}](../tags/{slug}/) — {active['title']} *(Sprint {s_num} · {done_cnt}/{total_cnt})*"
             lines.append("")
             lines.extend(
                 format_sprint_markdown(
@@ -2891,34 +3469,103 @@ def write_root_readme(
                     records,
                     by_id,
                     heading=heading,
-                    ratings_rel_prefix="./ratings",
+                    ratings_rel_prefix="../ratings",
                 )
             )
-
-    ordered_tags = sorted(all_tags, key=lambda t: (-len(by_tag[t]), t))
-    lines.extend(
-        [
-            "",
-            "## [All Tags](./tags/README.md)",
-            "",
-            "| Tag | Solved |",
-            "| :--- | :---: |",
-        ]
-    )
-    for t in ordered_tags:
-        slug = tag_to_slug(t)
-        lines.append(f"| [{t}](./tags/{slug}/) | {len(by_tag[t])} |")
+        lines.append("")
 
     lines.extend(
         [
+            "## Machine-Readable Data Files",
             "",
-            "---",
-            "",
-            "Add new solutions to the repo root and run `python3 organize.py` (or push to `main`). Run `python3 organize.py --challenge` for spoiler-free picks or `python3 organize.py --sprint` for active topic sprints.",
+            "| File | Description |",
+            "| :--- | :--- |",
+            "| [`problems.json`](./problems.json) | Canonical manifest of every solved problem (ID, contest, title, rating, tags, filename, completion date). |",
+            "| [`sprints.json`](./sprints.json) | Active and completed progressive learning sprints across all 37 official Codeforces topic tags. |",
             "",
         ]
     )
 
+    (DATA_DIR / "README.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_root_readme() -> None:
+    """Write a clean, bloat-free root `README.md` explaining the repository architecture and usage guide."""
+    lines = [
+        "# Codeforces Solutions & Study System",
+        "",
+        "An automated competitive programming archive, analytics tracker, and progressive learning-sprint coach for Codeforces solutions in C++ and Rust.",
+        "",
+        "To keep this front page clean, **all progress data, charts, problem indexes, and topic sprints live in dedicated folders**:",
+        "",
+        "| Folder | What You'll Find Inside |",
+        "| :--- | :--- |",
+        "| **[`data/`](./data/README.md)** | **Analytics & Training Hub** — Rating histograms, tier pie charts, monthly velocity graphs, spoiler-free challenge picks, featured sprints, plus [`problems.json`](./data/problems.json) and [`sprints.json`](./data/sprints.json). |",
+        "| **[`ratings/`](./ratings/README.md)** | **Solutions by Difficulty** — Canonical source files sorted into difficulty tiers (`0800/`, `0900/`, …), each with its own `README.md` and topic-mix chart. |",
+        "| **[`tags/`](./tags/README.md)** | **Solutions by Topic Tag** — All 37 official Codeforces tags with mastery charts, difficulty-sorted symlinks, and progressive 4-problem sprints per topic. |",
+        "",
+        "## How It Works",
+        "",
+        "```mermaid",
+        "flowchart LR",
+        '    A["Drop solution in root<br/>(.cpp / .cc / .rs)"] --> B["organize.py<br/>(Local CLI or GitHub Actions)"]',
+        '    B --> C["ratings/&lt;rating&gt;/<br/>Canonical source + tier charts"]',
+        '    B --> D["tags/&lt;topic&gt;/<br/>Sorted symlinks + topic sprints"]',
+        '    B --> E["data/<br/>Analytics hub + JSON manifests"]',
+        "```",
+        "",
+        "```text",
+        "codeforces/",
+        "├── README.md          # Repository overview & usage guide (you are here)",
+        "├── organize.py        # Organizer, matcher, sprint engine & dashboard generator",
+        "├── data/              # Overall progress charts, challenges, sprints & JSON state",
+        "│   ├── README.md",
+        "│   ├── problems.json",
+        "│   └── sprints.json",
+        "├── ratings/           # Canonical solution files & per-rating breakdowns",
+        "│   ├── README.md",
+        "│   └── <rating>/      # e.g. 0800/, 1100/, 1500/, unrated/",
+        "└── tags/              # All 37 official CF tags with symlinks & per-tag sprints",
+        "    ├── README.md",
+        "    └── <tag-slug>/    # e.g. dp/, greedy/, binary-search/, trees/",
+        "```",
+        "",
+        "## Usage Guide",
+        "",
+        "### 1. Adding New Solutions",
+        "",
+        "1. Save your accepted solution (`.cpp`, `.cc`, or `.rs`) in the repository root (for example, `cardGame.cpp` or `2104C_cardGame.cpp`).",
+        "2. *(Optional)* Add a completion date comment near the top of the file (otherwise Git commit date or today's date is used):",
+        "   ```cpp",
+        "   // Completed 12/24/26",
+        "   // CF: 2104C",
+        "   ```",
+        "3. Run `python3 organize.py` locally **or** simply commit and push to `main` — the [Auto-Organize GitHub Action](./.github/workflows/organize.yml) automatically files the solution and updates every folder dashboard.",
+        "",
+        "### 2. Problem Matching & Duplicate-Title Protection",
+        "",
+        "Multiple Codeforces problems sometimes share the exact same title (for example, `2104C` and `1999B` are both titled *Card Game*). `organize.py` resolves problem identity in strict priority order:",
+        "",
+        "1. **CLI Override:** `python3 organize.py --set cardGame.cpp=2104C` (also accepts paths like `ratings/1000/cardGame.cpp=2104C` or existing IDs like `1999B=2104C`).",
+        "2. **Top-of-File Comment:** Problem URL (`https://codeforces.com/contest/2104/problem/C`) or ID tag (`// CF: 2104C`, `// Problem: 2104C`, or `// 2104C`).",
+        "3. **Filename Prefix or Suffix:** `2104C.cpp`, `2104C_cardGame.cpp`, or `cardGame_2104C.cpp`.",
+        "4. **Git Commit Message:** Commit subjects/bodies mentioning the problem ID (such as `git commit -m \"completed 2104C: Card Game\"`).",
+        "5. **Normalized Title Match:** Matches camelCase or snake_case filenames against Codeforces titles, automatically skipping already-solved IDs and renaming colliding filenames to `<ID>_<name>.cpp` so two same-named problems never overwrite each other.",
+        "",
+        "### 3. CLI Commands",
+        "",
+        "| Command | Description |",
+        "| :--- | :--- |",
+        "| `python3 organize.py` | Organize new solutions, sync sprints, and regenerate `data/`, `ratings/`, and `tags/` dashboards. |",
+        "| `python3 organize.py --set FILE=ID` | Explicitly assign or remap a solution file to a Codeforces problem ID (e.g. `--set cardGame.cpp=2104C`). |",
+        "| `python3 organize.py --reverify` | Re-verify all existing cataloged files against file comments, filenames, and Git commit history. |",
+        "| `python3 organize.py --challenge` | Print 5 personalized, spoiler-free next-step challenge problems in the terminal. |",
+        "| `python3 organize.py --challenge --tag dp --rating 1400` | Filter challenge recommendations by topic tag and/or difficulty rating. |",
+        "| `python3 organize.py --sprint` | Display your active featured learning sprints and step checklists in the terminal. |",
+        "| `python3 organize.py --sprint --tag trees` | Display the active progressive sprint for a specific topic tag. |",
+        "| `python3 organize.py --refresh` | Force refresh the local 24-hour Codeforces problemset cache (`.cache/cf_problemset.json`). |",
+        "",
+    ]
     (REPO_ROOT / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -3004,8 +3651,16 @@ def parse_overrides(raw_overrides: list[str]) -> dict[str, str]:
         if "=" not in item:
             print(f"[warn] Ignoring invalid --set '{item}' (expected filename=1234A).")
             continue
-        fname, pid = item.split("=", 1)
-        mapping[Path(fname.strip()).name] = pid.strip().upper()
+        raw_key, pid = item.split("=", 1)
+        clean_key = raw_key.strip()
+        clean_pid = pid.strip().upper()
+        if "/" in clean_key or "\\" in clean_key:
+            norm_path = Path(clean_key).as_posix().lstrip("./")
+            mapping[norm_path] = clean_pid
+        else:
+            mapping[clean_key] = clean_pid
+            if "." not in clean_key:
+                mapping[clean_key.upper()] = clean_pid
     return mapping
 
 
@@ -3018,7 +3673,12 @@ def main() -> int:
         action="append",
         default=[],
         metavar="FILE=ID",
-        help="Explicitly map a solution filename to a Codeforces ID (e.g. sol.cpp=2193D).",
+        help="Explicitly map a solution filename, relative path, or existing ID to a Codeforces ID.",
+    )
+    parser.add_argument(
+        "--reverify",
+        action="store_true",
+        help="Re-verify existing cataloged solutions using file comments, filenames, and Git commit history.",
     )
     parser.add_argument(
         "--non-interactive",
@@ -3041,37 +3701,93 @@ def main() -> int:
 
     raw_cf = load_cf_dataset(force_refresh=args.refresh)
     index = ProblemIndex(raw_cf)
-    manifest = load_manifest()
+    manifest_records = load_manifest_records()
 
     if args.sprint:
-        print_sprint_cli(list(manifest.values()), index, args.tag)
+        print_sprint_cli(manifest_records, index, args.tag)
         return 0
 
     if args.challenge:
-        print_challenge_cli(list(manifest.values()), index, args.tag, args.rating)
+        print_challenge_cli(manifest_records, index, args.tag, args.rating)
         return 0
 
     overrides = parse_overrides(args.overrides)
-    files = discover_solution_files()
+    ratings_files, root_files = discover_solution_files()
+    root_basenames = {p.name for p in root_files}
+    ratings_rel_set = {(p.parent.name, p.name) for p in ratings_files}
+
+    manifest_by_rel: dict[tuple[str, str], dict[str, Any]] = {}
+    manifest_by_fname: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
+    for item in manifest_records:
+        r_dir = format_rating_dir(item.get("rating"))
+        manifest_by_rel[(r_dir, item["file"])] = item
+        manifest_by_fname[item["file"]].append(item)
+
+    consumed_manifest_ids: set[str] = set()
+    claimed_problem_ids: set[str] = set()
+    claimed_by_file: dict[str, str] = {}
+    used_filenames: dict[str, str] = {}
 
     records: list[dict[str, Any]] = []
     moved_summary: list[str] = []
     unresolved: list[Path] = []
 
-    for fpath in files:
-        fname = fpath.name
-        override_id = overrides.get(fname)
-        existing = manifest.get(fname)
+    def resolve_override(fpath: Path, existing: dict[str, Any] | None) -> str | None:
+        try:
+            rel_posix = fpath.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
+        except ValueError:
+            rel_posix = fpath.as_posix()
+        if rel_posix in overrides:
+            return overrides[rel_posix]
+        if existing and existing["id"].upper() in overrides:
+            return overrides[existing["id"].upper()]
+        if fpath.name in overrides:
+            if fpath.parent == REPO_ROOT or fpath.name not in root_basenames:
+                return overrides[fpath.name]
+        return None
 
+    # Process already-organized files under ratings/ first, then newly dropped files in repo root.
+    ordered_files: list[tuple[Path, bool]] = [(p, False) for p in ratings_files] + [(p, True) for p in root_files]
+
+    for fpath, is_root_file in ordered_files:
+        fname = fpath.name
+        existing: dict[str, Any] | None = None
+
+        if not is_root_file:
+            rel_key = (fpath.parent.name, fname)
+            if rel_key in manifest_by_rel:
+                cand = manifest_by_rel[rel_key]
+                if cand["id"].upper() not in consumed_manifest_ids:
+                    existing = cand
+            elif len(manifest_by_fname.get(fname, [])) == 1:
+                cand = manifest_by_fname[fname][0]
+                if cand["id"].upper() not in consumed_manifest_ids:
+                    existing = cand
+        else:
+            # Only link a root file to an existing manifest record if its ratings/ file is missing
+            for cand in manifest_by_fname.get(fname, []):
+                cand_rel = (format_rating_dir(cand.get("rating")), cand["file"])
+                if cand["id"].upper() not in consumed_manifest_ids and cand_rel not in ratings_rel_set:
+                    existing = cand
+                    break
+
+        if existing:
+            consumed_manifest_ids.add(existing["id"].upper())
+
+        override_id = resolve_override(fpath, existing)
         matched: dict[str, Any] | None = None
+
         if override_id:
-            matched = index.match_file(fpath, override_id=override_id, interactive=not args.non_interactive)
-        elif existing:
-            # Refresh rating/tags from API if previously unrated or --refresh requested
+            matched = index.match_file(
+                fpath,
+                override_id=override_id,
+                claimed_ids=claimed_problem_ids,
+                interactive=not args.non_interactive,
+            )
+        elif existing and not args.reverify:
             pid = existing["id"].upper()
             if index.available and pid in index.by_id:
-                api_entry = index.by_id[pid]
-                matched = api_entry
+                matched = index.by_id[pid]
             else:
                 matched = {
                     "id": existing["id"],
@@ -3082,23 +3798,60 @@ def main() -> int:
                     "tags": existing.get("tags", []),
                 }
         else:
-            matched = index.match_file(fpath, interactive=not args.non_interactive)
+            matched = index.match_file(
+                fpath,
+                claimed_ids=claimed_problem_ids,
+                interactive=not args.non_interactive,
+            )
+            if not matched and existing:
+                pid = existing["id"].upper()
+                matched = index.by_id.get(pid) if index.available else existing
 
         if not matched:
             unresolved.append(fpath)
             continue
 
+        pid = matched["id"].upper()
+        if pid in claimed_problem_ids:
+            print(
+                f"[warn] Problem {pid} ({matched['name']}) is already cataloged via "
+                f"'{claimed_by_file[pid]}'; leaving '{fpath.relative_to(REPO_ROOT)}' untouched."
+            )
+            unresolved.append(fpath)
+            continue
+
         completed = extract_completion_date(fpath, fallback=existing.get("completed") if existing else None)
-        dest_dir = RATINGS_DIR / format_rating_dir(matched["rating"])
+        dest_r_dir = format_rating_dir(matched["rating"])
+        dest_dir = RATINGS_DIR / dest_r_dir
         dest_dir.mkdir(parents=True, exist_ok=True)
-        dest_path = dest_dir / fname
+
+        dest_fname = fname
+        dest_path = dest_dir / dest_fname
+        needs_disambig = (dest_fname in used_filenames and used_filenames[dest_fname] != pid) or (
+            dest_path.exists() and fpath.resolve() != dest_path.resolve()
+        )
+        if needs_disambig:
+            base_clean = strip_problem_id_prefix(fname)
+            dest_fname = f"{matched['id']}_{base_clean}"
+            dest_path = dest_dir / dest_fname
+            suffix_n = 2
+            while dest_path.exists() and fpath.resolve() != dest_path.resolve():
+                stem_p = Path(base_clean)
+                dest_fname = f"{matched['id']}_{stem_p.stem}_{suffix_n}{stem_p.suffix}"
+                dest_path = dest_dir / dest_fname
+                suffix_n += 1
 
         if fpath.resolve() != dest_path.resolve():
+            old_rel = fpath.relative_to(REPO_ROOT).as_posix()
             shutil.move(str(fpath), str(dest_path))
             moved_summary.append(
-                f"  • {fname} -> ratings/{format_rating_dir(matched['rating'])}/{fname} "
+                f"  • {old_rel} -> ratings/{dest_r_dir}/{dest_fname} "
                 f"({matched['id']}: {matched['name']}, rating={matched['rating']})"
             )
+
+        claimed_problem_ids.add(pid)
+        claimed_by_file[pid] = f"ratings/{dest_r_dir}/{dest_fname}"
+        used_filenames[dest_fname] = pid
 
         records.append(
             {
@@ -3108,32 +3861,42 @@ def main() -> int:
                 "name": matched["name"],
                 "rating": matched["rating"],
                 "tags": matched["tags"],
-                "file": fname,
+                "file": dest_fname,
                 "completed": completed,
             }
         )
 
-    # Clean up any empty subdirectories inside ratings/
+    # Clean up any rating subdirectories that no longer contain solution files
     if RATINGS_DIR.exists():
         for sub in sorted(RATINGS_DIR.iterdir()):
-            if sub.is_dir() and not any(sub.iterdir()):
-                sub.rmdir()
+            if sub.is_dir():
+                has_solutions = any(
+                    child.is_file() and not child.is_symlink() and child.suffix in SOLUTION_EXTENSIONS
+                    for child in sub.iterdir()
+                )
+                if not has_solutions:
+                    stale_readme = sub / "README.md"
+                    if stale_readme.exists():
+                        stale_readme.unlink()
+                    if not any(sub.iterdir()):
+                        sub.rmdir()
 
     save_manifest(records)
     sprints_state = sync_sprints(records, index, persist=True)
     rebuild_tags_directory(records, index, sprints_state)
-    write_ratings_readme(records)
+    write_ratings_readmes(records)
     write_tags_readme(records, index, sprints_state)
-    write_root_readme(records, index, sprints_state)
+    write_data_readme(records, index, sprints_state)
+    write_root_readme()
 
-    print(f"Organized {len(records)} solution(s) across ratings/ and 37 tags/ folders.")
+    print(f"Organized {len(records)} solution(s) across data/, ratings/, and 37 tags/ folders.")
     if moved_summary:
         print("\nMoved files:")
         for line in moved_summary:
             print(line)
 
     if unresolved:
-        print("\n[warn] Could not match the following file(s) to a Codeforces problem:")
+        print("\n[warn] Could not organize the following file(s):")
         for u in unresolved:
             print(
                 f"  • {u.relative_to(REPO_ROOT)} "

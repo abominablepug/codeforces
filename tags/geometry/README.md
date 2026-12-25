@@ -1,12 +1,24 @@
 # geometry
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **1** solved · rating **800**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 800 | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) |
+**Frequently paired with:** [implementation](../implementation/) (1)
+
+```mermaid
+xychart-beta
+    title "geometry — Solutions by Difficulty"
+    x-axis ["800", "900", "1000"]
+    y-axis "Solved" 0 --> 2
+    bar [1, 0, 0]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [800](../../ratings/0800/) | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) | [implementation](../implementation/) | 2026-11-10 |
 
 ## Suggested Sprint — Bounding Boxes, Exact Slopes & Squared Distances *(Sprint 1 · 0/4)*
 

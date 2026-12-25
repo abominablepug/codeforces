@@ -1,12 +1,24 @@
 # hashing
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **1** solved · rating **800**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 800 | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) |
+**Frequently paired with:** [dfs and similar](../dfs-and-similar/) (1), [dp](../dp/) (1), [implementation](../implementation/) (1), [math](../math/) (1)
+
+```mermaid
+xychart-beta
+    title "hashing — Solutions by Difficulty"
+    x-axis ["800", "900", "1000"]
+    y-axis "Solved" 0 --> 2
+    bar [1, 0, 0]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [800](../../ratings/0800/) | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) | [dfs and similar](../dfs-and-similar/), [dp](../dp/), [implementation](../implementation/), [math](../math/) | 2026-11-10 |
 
 ## Suggested Sprint — Polynomial Rolling Hashes & Substring Equality *(Sprint 1 · 0/4)*
 

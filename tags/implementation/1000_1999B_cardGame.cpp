@@ -1,1 +1,0 @@
-../../ratings/1000/cardGame.cpp

@@ -1,13 +1,25 @@
 # dfs and similar
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **2** solved · rating **800–1100**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 800 | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) |
-| 1100 | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](../../ratings/1100/theLakes.cpp) |
+**Frequently paired with:** [implementation](../implementation/) (2), [dp](../dp/) (1), [hashing](../hashing/) (1), [math](../math/) (1), [dsu](../dsu/) (1)
+
+```mermaid
+xychart-beta
+    title "dfs and similar — Solutions by Difficulty"
+    x-axis ["800", "900", "1000", "1100"]
+    y-axis "Solved" 0 --> 2
+    bar [1, 0, 0, 1]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [800](../../ratings/0800/) | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) | [dp](../dp/), [hashing](../hashing/), [implementation](../implementation/), [math](../math/) | 2026-11-10 |
+| [1100](../../ratings/1100/) | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](../../ratings/1100/theLakes.cpp) | [dsu](../dsu/), [graphs](../graphs/), [implementation](../implementation/) | 2026-11-07 |
 
 ## Suggested Sprint — Connected Components & Implicit Flood Fill *(Sprint 1 · 0/4)*
 

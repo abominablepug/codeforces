@@ -9,6 +9,7 @@ on:
       - "*.cc"
       - "*.rs"
       - "ratings/**"
+      - "data/**"
       - "problems.json"
       - "sprints.json"
       - "organize.py"
@@ -23,6 +24,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5

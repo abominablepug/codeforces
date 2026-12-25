@@ -1,13 +1,25 @@
 # data structures
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **2** solved · rating **800–1200**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 800 | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) |
-| 1200 | [1982C - Boring Day](https://codeforces.com/contest/1982/problem/C) | [boringDay.cpp](../../ratings/1200/boringDay.cpp) |
+**Frequently paired with:** [implementation](../implementation/) (1), [binary search](../binary-search/) (1), [dp](../dp/) (1), [greedy](../greedy/) (1), [two pointers](../two-pointers/) (1)
+
+```mermaid
+xychart-beta
+    title "data structures — Solutions by Difficulty"
+    x-axis ["800", "900", "1000", "1100", "1200"]
+    y-axis "Solved" 0 --> 2
+    bar [1, 0, 0, 0, 1]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [800](../../ratings/0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) | [implementation](../implementation/) | 2026-11-10 |
+| [1200](../../ratings/1200/) | [1982C - Boring Day](https://codeforces.com/contest/1982/problem/C) | [boringDay.cpp](../../ratings/1200/boringDay.cpp) | [binary search](../binary-search/), [dp](../dp/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2026-04-15 |
 
 ## Suggested Sprint — Ordered Sets, Frequency Maps & Heaps *(Sprint 1 · 0/4)*
 

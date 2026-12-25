@@ -15,8 +15,7 @@
 !*.md
 !*.yml
 !*.yaml
-!problems.json
-!sprints.json
+!*.json
 !.gitignore
 
 # Always ignore local caches, build directories, and object files

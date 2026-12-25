@@ -1,113 +1,72 @@
-# Codeforces Solutions
+# Codeforces Solutions & Study System
 
-**56** solved · **800–1500** rating · target **1500–1600** · **20 / 37** tags
+An automated competitive programming archive, analytics tracker, and progressive learning-sprint coach for Codeforces solutions in C++ and Rust.
 
-## [By Difficulty](./ratings/README.md)
+To keep this front page clean, **all progress data, charts, problem indexes, and topic sprints live in dedicated folders**:
 
-| Rating | Solved |
-| :--- | :---: |
-| [800](./ratings/0800/) | 12 |
-| [900](./ratings/0900/) | 12 |
-| [1000](./ratings/1000/) | 8 |
-| [1100](./ratings/1100/) | 7 |
-| [1200](./ratings/1200/) | 7 |
-| [1300](./ratings/1300/) | 5 |
-| [1400](./ratings/1400/) | 1 |
-| [1500](./ratings/1500/) | 2 |
-| **1600** *(goal)* | 0 |
-| [unrated](./ratings/unrated/) | 2 |
+| Folder | What You'll Find Inside |
+| :--- | :--- |
+| **[`data/`](./data/README.md)** | **Analytics & Training Hub** — Rating histograms, tier pie charts, monthly velocity graphs, spoiler-free challenge picks, featured sprints, plus [`problems.json`](./data/problems.json) and [`sprints.json`](./data/sprints.json). |
+| **[`ratings/`](./ratings/README.md)** | **Solutions by Difficulty** — Canonical source files sorted into difficulty tiers (`0800/`, `0900/`, …), each with its own `README.md` and topic-mix chart. |
+| **[`tags/`](./tags/README.md)** | **Solutions by Topic Tag** — All 37 official Codeforces tags with mastery charts, difficulty-sorted symlinks, and progressive 4-problem sprints per topic. |
 
-## Suggested Challenges
+## How It Works
 
-| Problem | Rating |
-| :--- | :---: |
-| [1917B - Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 |
-| [1857D - Strong Vertices](https://codeforces.com/contest/1857/problem/D) | 1300 |
-| [1915F - Greetings](https://codeforces.com/contest/1915/problem/F) | 1500 |
-| [1920C - Partitioning the Array](https://codeforces.com/contest/1920/problem/C) | 1600 |
+```mermaid
+flowchart LR
+    A["Drop solution in root<br/>(.cpp / .cc / .rs)"] --> B["organize.py<br/>(Local CLI or GitHub Actions)"]
+    B --> C["ratings/&lt;rating&gt;/<br/>Canonical source + tier charts"]
+    B --> D["tags/&lt;topic&gt;/<br/>Sorted symlinks + topic sprints"]
+    B --> E["data/<br/>Analytics hub + JSON manifests"]
+```
 
-## Suggested Sprints
+```text
+codeforces/
+├── README.md          # Repository overview & usage guide (you are here)
+├── organize.py        # Organizer, matcher, sprint engine & dashboard generator
+├── data/              # Overall progress charts, challenges, sprints & JSON state
+│   ├── README.md
+│   ├── problems.json
+│   └── sprints.json
+├── ratings/           # Canonical solution files & per-rating breakdowns
+│   ├── README.md
+│   └── <rating>/      # e.g. 0800/, 1100/, 1500/, unrated/
+└── tags/              # All 37 official CF tags with symlinks & per-tag sprints
+    ├── README.md
+    └── <tag-slug>/    # e.g. dp/, greedy/, binary-search/, trees/
+```
 
-Ordered progressions focusing on a specific subtopic or algorithm. Submitting solutions checks off steps automatically; finishing a sprint unlocks a new one in that tag. *(All 37 tag sprints in [All Tags](./tags/README.md).)*
+## Usage Guide
 
-### [dp](./tags/dp/) — Linear States & Decision Boundaries *(Sprint 1 · 3/4)*
+### 1. Adding New Solutions
 
-Define `dp[i]` around the minimal state needed at position `i` and isolate the exact boundary choice (skip, extend, or jump). Early steps use direct `O(1)` transitions; later problems require prefix extremes or refactoring states to drop an inner loop.
+1. Save your accepted solution (`.cpp`, `.cc`, or `.rs`) in the repository root (for example, `cardGame.cpp` or `2104C_cardGame.cpp`).
+2. *(Optional)* Add a completion date comment near the top of the file (otherwise Git commit date or today's date is used):
+   ```cpp
+   // Completed 12/24/26
+   // CF: 2104C
+   ```
+3. Run `python3 organize.py` locally **or** simply commit and push to `main` — the [Auto-Organize GitHub Action](./.github/workflows/organize.yml) automatically files the solution and updates every folder dashboard.
 
-1. [x] **1300** · [189A - Cut Ribbon](https://codeforces.com/contest/189/problem/A) — [cutRibbon.cpp](./ratings/1300/cutRibbon.cpp)
-2. [x] **1400** · [698A - Vacations](https://codeforces.com/contest/698/problem/A) — [vacations.cpp](./ratings/1400/vacations.cpp)
-3. [x] **1500** · [1842C - Tenzing and Balls](https://codeforces.com/contest/1842/problem/C) — [tenzingAndBalls.cpp](./ratings/1500/tenzingAndBalls.cpp)
-4. [ ] **1600** · [1875D - Jellyfish and Mex](https://codeforces.com/contest/1875/problem/D)
+### 2. Problem Matching & Duplicate-Title Protection
 
-### [bitmasks](./tags/bitmasks/) — Bitwise Column Independence (`AND` / `OR` / `XOR`) *(Sprint 1 · 2/4)*
+Multiple Codeforces problems sometimes share the exact same title (for example, `2104C` and `1999B` are both titled *Card Game*). `organize.py` resolves problem identity in strict priority order:
 
-Since bitwise operations never carry across positions, analyze the 30 bit columns independently and lock in decisions from MSB down to LSB. Later steps mix bitwise constraints with sums where carries reappear.
+1. **CLI Override:** `python3 organize.py --set cardGame.cpp=2104C` (also accepts paths like `ratings/1000/cardGame.cpp=2104C` or existing IDs like `1999B=2104C`).
+2. **Top-of-File Comment:** Problem URL (`https://codeforces.com/contest/2104/problem/C`) or ID tag (`// CF: 2104C`, `// Problem: 2104C`, or `// 2104C`).
+3. **Filename Prefix or Suffix:** `2104C.cpp`, `2104C_cardGame.cpp`, or `cardGame_2104C.cpp`.
+4. **Git Commit Message:** Commit subjects/bodies mentioning the problem ID (such as `git commit -m "completed 2104C: Card Game"`).
+5. **Normalized Title Match:** Matches camelCase or snake_case filenames against Codeforces titles, automatically skipping already-solved IDs and renaming colliding filenames to `<ID>_<name>.cpp` so two same-named problems never overwrite each other.
 
-1. [x] **1200** · [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) — [rockAndLever.cpp](./ratings/1200/rockAndLever.cpp)
-2. [x] **1300** · [1926D - Vlad and Division](https://codeforces.com/contest/1926/problem/D) — [vladAndDivision.cpp](./ratings/1300/vladAndDivision.cpp)
-3. [ ] **1400** · [1918C - XOR-distance](https://codeforces.com/contest/1918/problem/C)
-4. [ ] **1500** · [2203C - Test Generator](https://codeforces.com/contest/2203/problem/C)
+### 3. CLI Commands
 
-### [number theory](./tags/number-theory/) — GCD, LCM & Difference Invariance *(Sprint 1 · 0/4)*
-
-Use `gcd(a, b) = gcd(a, |a - b|)` whenever constants shift an array, and remember prefix GCDs can change at most `log2(V)` times because each drop divides by at least `2`.
-
-1. [ ] **1200** · [1736B - Playing with GCD](https://codeforces.com/contest/1736/problem/B)
-2. [ ] **1300** · [1881D - Divide and Equalize](https://codeforces.com/contest/1881/problem/D)
-3. [ ] **1400** · [762A - k-th divisor](https://codeforces.com/contest/762/problem/A)
-4. [ ] **1500** · [2007C - Dora and C++](https://codeforces.com/contest/2007/problem/C)
-
-### [combinatorics](./tags/combinatorics/) — Rule of Product, Complements & Pair Contributions *(Sprint 1 · 0/4)*
-
-Count invalid cases via the complement or sum how many valid configurations each individual element/pair contributes to. Later problems sort first so valid partner counts reduce to clean index arithmetic.
-
-1. [ ] **1100** · [1827A - Counting Orders](https://codeforces.com/contest/1827/problem/A)
-2. [ ] **1200** · [1922B - Forming Triangles](https://codeforces.com/contest/1922/problem/B)
-3. [ ] **1300** · [1931D - Divisible Pairs](https://codeforces.com/contest/1931/problem/D)
-4. [ ] **1400** · [2264C - Madamant's Skating Dynasty](https://codeforces.com/contest/2264/problem/C)
-
-## [All Tags](./tags/README.md)
-
-| Tag | Solved |
-| :--- | :---: |
-| [greedy](./tags/greedy/) | 27 |
-| [math](./tags/math/) | 26 |
-| [implementation](./tags/implementation/) | 17 |
-| [constructive algorithms](./tags/constructive-algorithms/) | 13 |
-| [dp](./tags/dp/) | 8 |
-| [sortings](./tags/sortings/) | 7 |
-| [two pointers](./tags/two-pointers/) | 6 |
-| [brute force](./tags/brute-force/) | 5 |
-| [binary search](./tags/binary-search/) | 4 |
-| [bitmasks](./tags/bitmasks/) | 4 |
-| [strings](./tags/strings/) | 4 |
-| [number theory](./tags/number-theory/) | 3 |
-| [data structures](./tags/data-structures/) | 2 |
-| [dfs and similar](./tags/dfs-and-similar/) | 2 |
-| [games](./tags/games/) | 2 |
-| [graphs](./tags/graphs/) | 2 |
-| [combinatorics](./tags/combinatorics/) | 1 |
-| [dsu](./tags/dsu/) | 1 |
-| [geometry](./tags/geometry/) | 1 |
-| [hashing](./tags/hashing/) | 1 |
-| [2-sat](./tags/2-sat/) | 0 |
-| [chinese remainder theorem](./tags/chinese-remainder-theorem/) | 0 |
-| [communication](./tags/communication/) | 0 |
-| [divide and conquer](./tags/divide-and-conquer/) | 0 |
-| [expression parsing](./tags/expression-parsing/) | 0 |
-| [fft](./tags/fft/) | 0 |
-| [flows](./tags/flows/) | 0 |
-| [graph matchings](./tags/graph-matchings/) | 0 |
-| [interactive](./tags/interactive/) | 0 |
-| [matrices](./tags/matrices/) | 0 |
-| [meet-in-the-middle](./tags/meet-in-the-middle/) | 0 |
-| [probabilities](./tags/probabilities/) | 0 |
-| [schedules](./tags/schedules/) | 0 |
-| [shortest paths](./tags/shortest-paths/) | 0 |
-| [string suffix structures](./tags/string-suffix-structures/) | 0 |
-| [ternary search](./tags/ternary-search/) | 0 |
-| [trees](./tags/trees/) | 0 |
-
----
-
-Add new solutions to the repo root and run `python3 organize.py` (or push to `main`). Run `python3 organize.py --challenge` for spoiler-free picks or `python3 organize.py --sprint` for active topic sprints.
+| Command | Description |
+| :--- | :--- |
+| `python3 organize.py` | Organize new solutions, sync sprints, and regenerate `data/`, `ratings/`, and `tags/` dashboards. |
+| `python3 organize.py --set FILE=ID` | Explicitly assign or remap a solution file to a Codeforces problem ID (e.g. `--set cardGame.cpp=2104C`). |
+| `python3 organize.py --reverify` | Re-verify all existing cataloged files against file comments, filenames, and Git commit history. |
+| `python3 organize.py --challenge` | Print 5 personalized, spoiler-free next-step challenge problems in the terminal. |
+| `python3 organize.py --challenge --tag dp --rating 1400` | Filter challenge recommendations by topic tag and/or difficulty rating. |
+| `python3 organize.py --sprint` | Display your active featured learning sprints and step checklists in the terminal. |
+| `python3 organize.py --sprint --tag trees` | Display the active progressive sprint for a specific topic tag. |
+| `python3 organize.py --refresh` | Force refresh the local 24-hour Codeforces problemset cache (`.cache/cf_problemset.json`). |

@@ -1,1 +1,0 @@
-../../ratings/0800/threePiles.cpp

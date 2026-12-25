@@ -1,14 +1,26 @@
 # number theory
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **3** solved · rating **1000–1200**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 1000 | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) |
-| 1200 | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) |
-| 1200 | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) |
+**Frequently paired with:** [math](../math/) (3), [constructive algorithms](../constructive-algorithms/) (1), [greedy](../greedy/) (1), [sortings](../sortings/) (1), [brute force](../brute-force/) (1)
+
+```mermaid
+xychart-beta
+    title "number theory — Solutions by Difficulty"
+    x-axis ["1000", "1100", "1200"]
+    y-axis "Solved" 0 --> 3
+    bar [1, 0, 2]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [1000](../../ratings/1000/) | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) | [math](../math/) | 2026-12-22 |
+| [1200](../../ratings/1200/) | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [math](../math/), [sortings](../sortings/) | 2026-04-17 |
+| [1200](../../ratings/1200/) | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) | [brute force](../brute-force/), [math](../math/) | 2026-04-15 |
 
 ## Suggested Sprint — GCD, LCM & Difference Invariance *(Sprint 1 · 0/4)*
 

@@ -50,20 +50,6 @@
     "completed": "2026-11-09"
   },
   {
-    "id": "2266B",
-    "contestId": 2266,
-    "index": "B",
-    "name": "Three Piles",
-    "rating": 800,
-    "tags": [
-      "games",
-      "greedy",
-      "math"
-    ],
-    "file": "threePiles.cpp",
-    "completed": "2026-11-14"
-  },
-  {
     "id": "2267A",
     "contestId": 2267,
     "index": "A",
@@ -357,20 +343,6 @@
     "completed": "2026-12-21"
   },
   {
-    "id": "1999B",
-    "contestId": 1999,
-    "index": "B",
-    "name": "Card Game",
-    "rating": 1000,
-    "tags": [
-      "brute force",
-      "constructive algorithms",
-      "implementation"
-    ],
-    "file": "cardGame.cpp",
-    "completed": "2026-12-24"
-  },
-  {
     "id": "2204C",
     "contestId": 2204,
     "index": "C",
@@ -479,6 +451,22 @@
       "math"
     ],
     "file": "viciousLabyrinth.cpp",
+    "completed": "2026-12-24"
+  },
+  {
+    "id": "2104C",
+    "contestId": 2104,
+    "index": "C",
+    "name": "Card Game",
+    "rating": 1100,
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "games",
+      "greedy",
+      "math"
+    ],
+    "file": "cardGame.cpp",
     "completed": "2026-12-24"
   },
   {
@@ -723,6 +711,19 @@
     ],
     "file": "blockSequence.cpp",
     "completed": "2026-11-07"
+  },
+  {
+    "id": "2290A",
+    "contestId": 2290,
+    "index": "A",
+    "name": "Three Piles",
+    "rating": null,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "file": "threePiles.cpp",
+    "completed": "2026-11-14"
   },
   {
     "id": "2290B",

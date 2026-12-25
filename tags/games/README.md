@@ -1,13 +1,25 @@
 # games
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**2** solved · rating **800–1000**
+**2** solved · rating **1000–1100**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 800 | [2266B - Three Piles](https://codeforces.com/contest/2266/problem/B) | [threePiles.cpp](../../ratings/0800/threePiles.cpp) |
-| 1000 | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) |
+**Frequently paired with:** [math](../math/) (2), [brute force](../brute-force/) (1), [constructive algorithms](../constructive-algorithms/) (1), [greedy](../greedy/) (1)
+
+```mermaid
+xychart-beta
+    title "games — Solutions by Difficulty"
+    x-axis ["1000", "1100", "1200"]
+    y-axis "Solved" 0 --> 2
+    bar [1, 1, 0]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [1000](../../ratings/1000/) | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) | [math](../math/) | 2026-12-08 |
+| [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [brute force](../brute-force/), [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [math](../math/) | 2026-12-24 |
 
 ## Suggested Sprint — Parity, Symmetry & First-Move Control *(Sprint 1 · 0/4)*
 

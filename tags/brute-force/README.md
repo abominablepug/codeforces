@@ -1,16 +1,28 @@
 # brute force
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **5** solved · rating **1000–1300**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 1000 | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) |
-| 1000 | [1999B - Card Game](https://codeforces.com/contest/1999/problem/B) | [cardGame.cpp](../../ratings/1000/cardGame.cpp) |
-| 1100 | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) |
-| 1200 | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) |
-| 1300 | [189A - Cut Ribbon](https://codeforces.com/contest/189/problem/A) | [cutRibbon.cpp](../../ratings/1300/cutRibbon.cpp) |
+**Frequently paired with:** [dp](../dp/) (3), [greedy](../greedy/) (3), [math](../math/) (3), [implementation](../implementation/) (1), [constructive algorithms](../constructive-algorithms/) (1)
+
+```mermaid
+xychart-beta
+    title "brute force — Solutions by Difficulty"
+    x-axis ["1000", "1100", "1200", "1300"]
+    y-axis "Solved" 0 --> 3
+    bar [1, 2, 1, 1]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [dp](../dp/), [greedy](../greedy/), [math](../math/) | 2026-12-21 |
+| [1100](../../ratings/1100/) | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) | [dp](../dp/), [greedy](../greedy/), [implementation](../implementation/) | 2025-11-01 |
+| [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [constructive algorithms](../constructive-algorithms/), [games](../games/), [greedy](../greedy/), [math](../math/) | 2026-12-24 |
+| [1200](../../ratings/1200/) | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) | [math](../math/), [number theory](../number-theory/) | 2026-04-15 |
+| [1300](../../ratings/1300/) | [189A - Cut Ribbon](https://codeforces.com/contest/189/problem/A) | [cutRibbon.cpp](../../ratings/1300/cutRibbon.cpp) | [dp](../dp/) | 2026-11-08 |
 
 ## Suggested Sprint — Fixing One Variable & Bounded Search *(Sprint 1 · 0/4)*
 

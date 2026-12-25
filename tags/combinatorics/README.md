@@ -1,12 +1,24 @@
 # combinatorics
 
-[← All Tags](../README.md) · [← Dashboard](../../README.md)
+[← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
 **1** solved · rating **1000**
 
-| Rating | Problem | Solution |
-| :---: | :--- | :--- |
-| 1000 | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](../../ratings/1000/skiResort.cpp) |
+**Frequently paired with:** [math](../math/) (1), [two pointers](../two-pointers/) (1)
+
+```mermaid
+xychart-beta
+    title "combinatorics — Solutions by Difficulty"
+    x-axis ["900", "1000", "1100"]
+    y-axis "Solved" 0 --> 2
+    bar [0, 1, 0]
+```
+
+## Solved Problems
+
+| Rating | Problem | Solution | Companion Tags | Completed |
+| :---: | :--- | :--- | :--- | :---: |
+| [1000](../../ratings/1000/) | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](../../ratings/1000/skiResort.cpp) | [math](../math/), [two pointers](../two-pointers/) | 2026-11-14 |
 
 ## Suggested Sprint — Rule of Product, Complements & Pair Contributions *(Sprint 1 · 0/4)*
 
