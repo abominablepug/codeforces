@@ -19,7 +19,7 @@ xychart-beta
 | Rating | Problem | Solution | Companion Tags | Completed |
 | :---: | :--- | :--- | :--- | :---: |
 | [1100](../../ratings/1100/) | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](../../ratings/1100/theLakes.cpp) | [dfs and similar](../dfs-and-similar/), [dsu](../dsu/), [implementation](../implementation/) | 2026-11-07 |
-| [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-24 |
+| [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-14 |
 
 ## Suggested Sprint — Connected Components, Degrees & Traversal *(Sprint 1 · 0/4)*
 
