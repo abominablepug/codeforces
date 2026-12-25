@@ -144,6 +144,20 @@
     "completed": "2026-11-10"
   },
   {
+    "id": "2278A",
+    "contestId": 2278,
+    "index": "A",
+    "name": "Fraction and Six",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings",
+      "strings"
+    ],
+    "file": "fractionAndSix.cpp",
+    "completed": "2026-12-25"
+  },
+  {
     "id": "1806B",
     "contestId": 1806,
     "index": "B",

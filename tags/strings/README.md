@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**4** solved · rating **800–1100**
+**5** solved · rating **800–1100**
 
-**Frequently paired with:** [greedy](../greedy/) (3), [implementation](../implementation/) (3)
+**Frequently paired with:** [implementation](../implementation/) (4), [greedy](../greedy/) (3), [sortings](../sortings/) (1)
 
 ```mermaid
 xychart-beta
     title "strings — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100"]
-    y-axis "Solved" 0 --> 2
-    bar [1, 1, 0, 1]
+    y-axis "Solved" 0 --> 3
+    bar [2, 1, 0, 1]
 ```
 
 ## Solved Problems
@@ -19,6 +19,7 @@ xychart-beta
 | Rating | Problem | Solution | Companion Tags | Completed |
 | :---: | :--- | :--- | :--- | :---: |
 | [800](../../ratings/0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) | [greedy](../greedy/) | 2026-11-14 |
+| [800](../../ratings/0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](../../ratings/0800/fractionAndSix.cpp) | [implementation](../implementation/), [sortings](../sortings/) | 2026-12-25 |
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-12-09 |
 | [1100](../../ratings/1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-11-07 |
 | [unrated](../../ratings/unrated/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/unrated/stubbornPen.cpp) | [implementation](../implementation/) | 2026-11-14 |

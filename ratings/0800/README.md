@@ -4,16 +4,16 @@
 
 **Rating 800** · [900 →](../0900/)
 
-**11** solved (**19.6%** of archive) · **11** distinct topics · active **2025-11-01 to 2026-11-14**
+**12** solved (**21.1%** of archive) · **11** distinct topics · active **2025-11-01 to 2026-12-25**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 800
     "math" : 6
-    "implementation" : 4
+    "implementation" : 5
     "greedy" : 4
-    "sortings" : 2
-    "strings" : 1
+    "sortings" : 3
+    "strings" : 2
     "constructive algorithms" : 1
     "dfs and similar" : 1
     "other topics" : 4
@@ -34,3 +34,4 @@ pie showData
 | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](./inSearchOfConvenience.cpp) | [geometry](../../tags/geometry/), [implementation](../../tags/implementation/) | 2026-11-10 |
 | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](./didNotGoToPrint.cpp) | [data structures](../../tags/data-structures/), [implementation](../../tags/implementation/) | 2026-11-10 |
 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](./perfectSandwiches.cpp) | [greedy](../../tags/greedy/), [math](../../tags/math/) | 2026-11-10 |
+| [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](./fractionAndSix.cpp) | [implementation](../../tags/implementation/), [sortings](../../tags/sortings/), [strings](../../tags/strings/) | 2026-12-25 |

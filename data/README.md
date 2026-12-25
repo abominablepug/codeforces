@@ -4,7 +4,7 @@
 
 | Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **56** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
+| **57** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
 
 ## Difficulty Progression & Tier Mix
 
@@ -13,13 +13,13 @@ xychart-beta
     title "Difficulty Distribution (800 to Target)"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
     y-axis "Problems Solved" 0 --> 14
-    bar [11, 12, 7, 8, 7, 5, 1, 2, 0]
+    bar [12, 12, 7, 8, 7, 5, 1, 2, 0]
 ```
 
 ```mermaid
 pie showData
     title Archive Share by Difficulty Tier
-    "800-900 Introductory" : 23
+    "800-900 Introductory" : 24
     "1000-1100 Foundation" : 15
     "1200-1300 Intermediate" : 12
     "1400-1500 Upper-Int" : 3
@@ -34,9 +34,9 @@ See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `
 xychart-beta
     title "Monthly Solves (Bar) & Cumulative Archive (Line)"
     x-axis ["2025-11", "2026-04", "2026-11", "2026-12"]
-    y-axis "Problems" 0 --> 65
-    bar [5, 6, 26, 19]
-    line [5, 11, 37, 56]
+    y-axis "Problems" 0 --> 66
+    bar [5, 6, 26, 20]
+    line [5, 11, 37, 57]
 ```
 
 | Month | Solved | Cumulative | Avg Rating | Peak Rating |
@@ -44,16 +44,16 @@ xychart-beta
 | `2025-11` | 5 | 5 | 1140 | 1300 |
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1026 | 1500 |
-| `2026-12` | 19 | 56 | 963 | 1100 |
+| `2026-12` | 20 | 57 | 955 | 1100 |
 
 ## Topic Coverage Snapshot
 
 ```mermaid
 xychart-beta
     title "Top 10 Practiced Topics"
-    x-axis ["greedy", "math", "impl", "constructive", "dp", "sortings", "2 pointers", "brute force", "bin search", "bitmasks"]
+    x-axis ["greedy", "math", "impl", "constructive", "dp", "sortings", "2 pointers", "brute force", "strings", "bin search"]
     y-axis "Problems Solved" 0 --> 32
-    bar [27, 27, 17, 13, 8, 7, 6, 5, 4, 4]
+    bar [27, 27, 18, 13, 8, 8, 6, 5, 5, 4]
 ```
 
 Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).

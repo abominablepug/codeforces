@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**17** solved · rating **800–1300**
+**18** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (6), [math](../math/) (5), [strings](../strings/) (3), [sortings](../sortings/) (2), [dfs and similar](../dfs-and-similar/) (2)
+**Frequently paired with:** [greedy](../greedy/) (6), [math](../math/) (5), [strings](../strings/) (4), [sortings](../sortings/) (3), [dfs and similar](../dfs-and-similar/) (2)
 
 ```mermaid
 xychart-beta
     title "implementation — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 6
-    bar [4, 4, 0, 5, 1, 1]
+    bar [5, 4, 0, 5, 1, 1]
 ```
 
 ## Solved Problems
@@ -22,6 +22,7 @@ xychart-beta
 | [800](../../ratings/0800/) | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) | [dfs and similar](../dfs-and-similar/), [dp](../dp/), [hashing](../hashing/), [math](../math/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) | [geometry](../geometry/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) | [data structures](../data-structures/) | 2026-11-10 |
+| [800](../../ratings/0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](../../ratings/0800/fractionAndSix.cpp) | [sortings](../sortings/), [strings](../strings/) | 2026-12-25 |
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [greedy](../greedy/), [strings](../strings/) | 2026-12-09 |
 | [900](../../ratings/0900/) | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) | [math](../math/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](../../ratings/0900/servalAndStringTheory.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-08 |

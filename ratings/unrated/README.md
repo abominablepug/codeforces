@@ -4,7 +4,7 @@
 
 [← 1500](../1500/) · **Unrated Problems**
 
-**3** solved (**5.4%** of archive) · **6** distinct topics · active **2026-11-14**
+**3** solved (**5.3%** of archive) · **6** distinct topics · active **2026-11-14**
 
 ```mermaid
 pie showData
