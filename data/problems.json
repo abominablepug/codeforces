@@ -523,6 +523,20 @@
     "completed": "2026-11-07"
   },
   {
+    "id": "2261B",
+    "contestId": 2261,
+    "index": "B",
+    "name": "What's the Capital of France?",
+    "rating": 1100,
+    "tags": [
+      "bitmasks",
+      "greedy",
+      "math"
+    ],
+    "file": "whatsTheCapitalOfFrance.cpp",
+    "completed": "2026-12-25"
+  },
+  {
     "id": "1420B",
     "contestId": 1420,
     "index": "B",

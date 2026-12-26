@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**27** solved · rating **800–1300**
+**28** solved · rating **800–1300**
 
-**Frequently paired with:** [math](../math/) (11), [constructive algorithms](../constructive-algorithms/) (9), [implementation](../implementation/) (6), [two pointers](../two-pointers/) (4), [strings](../strings/) (3)
+**Frequently paired with:** [math](../math/) (12), [constructive algorithms](../constructive-algorithms/) (9), [implementation](../implementation/) (6), [bitmasks](../bitmasks/) (4), [two pointers](../two-pointers/) (4)
 
 ```mermaid
 xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 7
-    bar [4, 6, 4, 5, 4, 3]
+    bar [4, 6, 4, 6, 4, 3]
 ```
 
 ## Solved Problems
@@ -37,6 +37,7 @@ xychart-beta
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [graphs](../graphs/), [implementation](../implementation/), [math](../math/) | 2026-12-14 |
 | [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [brute force](../brute-force/), [constructive algorithms](../constructive-algorithms/), [games](../games/), [math](../math/) | 2026-12-24 |
 | [1100](../../ratings/1100/) | [2169B - Drifting Away](https://codeforces.com/contest/2169/problem/B) | [driftingAway.cpp](../../ratings/1100/driftingAway.cpp) | [implementation](../implementation/) | 2026-04-16 |
+| [1100](../../ratings/1100/) | [2261B - What's the Capital of France?](https://codeforces.com/contest/2261/problem/B) | [whatsTheCapitalOfFrance.cpp](../../ratings/1100/whatsTheCapitalOfFrance.cpp) | [bitmasks](../bitmasks/), [math](../math/) | 2026-12-25 |
 | [1200](../../ratings/1200/) | [1832C - Contrast Value](https://codeforces.com/contest/1832/problem/C) | [contrastValue.cpp](../../ratings/1200/contrastValue.cpp) | [implementation](../implementation/) | 2025-11-02 |
 | [1200](../../ratings/1200/) | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) | [constructive algorithms](../constructive-algorithms/), [math](../math/), [number theory](../number-theory/), [sortings](../sortings/) | 2026-04-17 |
 | [1200](../../ratings/1200/) | [1982C - Boring Day](https://codeforces.com/contest/1982/problem/C) | [boringDay.cpp](../../ratings/1200/boringDay.cpp) | [binary search](../binary-search/), [data structures](../data-structures/), [dp](../dp/), [two pointers](../two-pointers/) | 2026-04-15 |

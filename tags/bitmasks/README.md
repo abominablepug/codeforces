@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**4** solved · rating **1000–1300**
+**5** solved · rating **1000–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (3), [math](../math/) (2), [two pointers](../two-pointers/) (1)
+**Frequently paired with:** [greedy](../greedy/) (4), [math](../math/) (3), [two pointers](../two-pointers/) (1)
 
 ```mermaid
 xychart-beta
     title "bitmasks — Solutions by Difficulty"
     x-axis ["1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 3
-    bar [1, 0, 1, 2]
+    bar [1, 1, 1, 2]
 ```
 
 ## Solved Problems
@@ -19,6 +19,7 @@ xychart-beta
 | Rating | Problem | Solution | Companion Tags | Completed |
 | :---: | :--- | :--- | :--- | :---: |
 | [1000](../../ratings/1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](../../ratings/1000/hamonOdyssey.cpp) | [greedy](../greedy/), [two pointers](../two-pointers/) | 2026-12-22 |
+| [1100](../../ratings/1100/) | [2261B - What's the Capital of France?](https://codeforces.com/contest/2261/problem/B) | [whatsTheCapitalOfFrance.cpp](../../ratings/1100/whatsTheCapitalOfFrance.cpp) | [greedy](../greedy/), [math](../math/) | 2026-12-25 |
 | [1200](../../ratings/1200/) | [1420B - Rock and Lever](https://codeforces.com/contest/1420/problem/B) | [rockAndLever.cpp](../../ratings/1200/rockAndLever.cpp) | [math](../math/) | 2026-11-14 |
 | [1300](../../ratings/1300/) | [1669H - Maximal AND](https://codeforces.com/contest/1669/problem/H) | [maximalAND.cpp](../../ratings/1300/maximalAND.cpp) | [greedy](../greedy/), [math](../math/) | 2026-11-07 |
 | [1300](../../ratings/1300/) | [1926D - Vlad and Division](https://codeforces.com/contest/1926/problem/D) | [vladAndDivision.cpp](../../ratings/1300/vladAndDivision.cpp) | [greedy](../greedy/) | 2026-11-14 |

@@ -4,19 +4,19 @@
 
 [← 1000](../1000/) · **Rating 1100** · [1200 →](../1200/)
 
-**8** solved (**14.0%** of archive) · **14** distinct topics · active **2025-11-01 to 2026-12-24**
+**9** solved (**15.5%** of archive) · **15** distinct topics · active **2025-11-01 to 2026-12-25**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 1100
+    "greedy" : 6
     "implementation" : 5
-    "greedy" : 5
-    "math" : 3
+    "math" : 4
     "graphs" : 2
     "brute force" : 2
     "constructive algorithms" : 2
     "dfs and similar" : 1
-    "other topics" : 7
+    "other topics" : 8
 ```
 
 ## Solved Problems
@@ -31,3 +31,4 @@ pie showData
 | [2169B - Drifting Away](https://codeforces.com/contest/2169/problem/B) | [driftingAway.cpp](./driftingAway.cpp) | [greedy](../../tags/greedy/), [implementation](../../tags/implementation/) | 2026-04-16 |
 | [2184B - Hourglass](https://codeforces.com/contest/2184/problem/B) | [hourglass.cpp](./hourglass.cpp) | [math](../../tags/math/) | 2026-12-23 |
 | [2193D - Monster Game](https://codeforces.com/contest/2193/problem/D) | [monsterGame.cpp](./monsterGame.cpp) | [binary search](../../tags/binary-search/), [sortings](../../tags/sortings/), [two pointers](../../tags/two-pointers/) | 2026-11-07 |
+| [2261B - What's the Capital of France?](https://codeforces.com/contest/2261/problem/B) | [whatsTheCapitalOfFrance.cpp](./whatsTheCapitalOfFrance.cpp) | [bitmasks](../../tags/bitmasks/), [greedy](../../tags/greedy/), [math](../../tags/math/) | 2026-12-25 |
