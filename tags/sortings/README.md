@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**8** solved · rating **800–1300**
+**9** solved · rating **800–1300**
 
-**Frequently paired with:** [implementation](../implementation/) (3), [constructive algorithms](../constructive-algorithms/) (3), [greedy](../greedy/) (3), [math](../math/) (2), [two pointers](../two-pointers/) (2)
+**Frequently paired with:** [implementation](../implementation/) (4), [greedy](../greedy/) (4), [constructive algorithms](../constructive-algorithms/) (3), [math](../math/) (2), [two pointers](../two-pointers/) (2)
 
 ```mermaid
 xychart-beta
@@ -26,6 +26,7 @@ xychart-beta
 | [1200](../../ratings/1200/) | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2026-04-14 |
 | [1300](../../ratings/1300/) | [2041A - The Bento Box Adventure](https://codeforces.com/contest/2041/problem/A) | [bentoBoxAdventure.cpp](../../ratings/1300/bentoBoxAdventure.cpp) | [implementation](../implementation/) | 2025-11-02 |
 | [unrated](../../ratings/unrated/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
 
 ## Suggested Sprint — Medians, Order Statistics & Adjacent Gaps *(Sprint 1 · 0/4)*
 

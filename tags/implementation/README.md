@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**18** solved · rating **800–1300**
+**21** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (6), [math](../math/) (5), [strings](../strings/) (4), [sortings](../sortings/) (3), [dfs and similar](../dfs-and-similar/) (2)
+**Frequently paired with:** [greedy](../greedy/) (8), [math](../math/) (6), [sortings](../sortings/) (4), [strings](../strings/) (4), [constructive algorithms](../constructive-algorithms/) (3)
 
 ```mermaid
 xychart-beta
@@ -36,6 +36,9 @@ xychart-beta
 | [1300](../../ratings/1300/) | [2041A - The Bento Box Adventure](https://codeforces.com/contest/2041/problem/A) | [bentoBoxAdventure.cpp](../../ratings/1300/bentoBoxAdventure.cpp) | [sortings](../sortings/) | 2025-11-02 |
 | [unrated](../../ratings/unrated/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/unrated/threePiles.cpp) | [math](../math/) | 2026-11-14 |
 | [unrated](../../ratings/unrated/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/unrated/stubbornPen.cpp) | [strings](../strings/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/unrated/quietHourAlarm.cpp) | [brute force](../brute-force/) | 2026-12-26 |
+| [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [greedy](../greedy/), [sortings](../sortings/) | 2026-12-26 |
+| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [math](../math/) | 2026-12-26 |
 
 ## Suggested Sprint — Clean State Simulation & Boundary Discipline *(Sprint 1 · 0/4)*
 

@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**2** solved · rating **800–1200**
+**3** solved · rating **800–1200**
 
-**Frequently paired with:** [implementation](../implementation/) (1), [binary search](../binary-search/) (1), [dp](../dp/) (1), [greedy](../greedy/) (1), [two pointers](../two-pointers/) (1)
+**Frequently paired with:** [greedy](../greedy/) (2), [implementation](../implementation/) (1), [binary search](../binary-search/) (1), [dp](../dp/) (1), [two pointers](../two-pointers/) (1)
 
 ```mermaid
 xychart-beta
@@ -20,6 +20,7 @@ xychart-beta
 | :---: | :--- | :--- | :--- | :---: |
 | [800](../../ratings/0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) | [implementation](../implementation/) | 2026-11-10 |
 | [1200](../../ratings/1200/) | [1982C - Boring Day](https://codeforces.com/contest/1982/problem/C) | [boringDay.cpp](../../ratings/1200/boringDay.cpp) | [binary search](../binary-search/), [dp](../dp/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2026-04-15 |
+| [unrated](../../ratings/unrated/) | [2305D - Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | [separateLilyPads.cpp](../../ratings/unrated/separateLilyPads.cpp) | [bitmasks](../bitmasks/), [greedy](../greedy/) | 2026-12-26 |
 
 ## Suggested Sprint — Ordered Sets, Frequency Maps & Heaps *(Sprint 1 · 0/4)*
 

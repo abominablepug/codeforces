@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**28** solved · rating **800–1300**
+**29** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (12), [constructive algorithms](../constructive-algorithms/) (6), [implementation](../implementation/) (5), [brute force](../brute-force/) (3), [number theory](../number-theory/) (3)
+**Frequently paired with:** [greedy](../greedy/) (13), [constructive algorithms](../constructive-algorithms/) (7), [implementation](../implementation/) (6), [brute force](../brute-force/) (3), [number theory](../number-theory/) (3)
 
 ```mermaid
 xychart-beta
@@ -46,6 +46,7 @@ xychart-beta
 | [1300](../../ratings/1300/) | [1669H - Maximal AND](https://codeforces.com/contest/1669/problem/H) | [maximalAND.cpp](../../ratings/1300/maximalAND.cpp) | [bitmasks](../bitmasks/), [greedy](../greedy/) | 2026-11-07 |
 | [1300](../../ratings/1300/) | [1794C - Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | [scoringSubsequences.cpp](../../ratings/1300/scoringSubsequences.cpp) | [binary search](../binary-search/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2025-11-02 |
 | [unrated](../../ratings/unrated/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/unrated/threePiles.cpp) | [implementation](../implementation/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
 
 ## Suggested Sprint — Parity, Ceilings & Closed-Form Bounds *(Sprint 1 · 0/4)*
 

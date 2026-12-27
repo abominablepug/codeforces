@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**5** solved · rating **1000–1300**
+**7** solved · rating **1000–1300**
 
-**Frequently paired with:** [dp](../dp/) (3), [greedy](../greedy/) (3), [math](../math/) (3), [implementation](../implementation/) (1), [constructive algorithms](../constructive-algorithms/) (1)
+**Frequently paired with:** [greedy](../greedy/) (4), [dp](../dp/) (3), [math](../math/) (3), [implementation](../implementation/) (3), [constructive algorithms](../constructive-algorithms/) (1)
 
 ```mermaid
 xychart-beta
@@ -23,6 +23,8 @@ xychart-beta
 | [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [constructive algorithms](../constructive-algorithms/), [games](../games/), [greedy](../greedy/), [math](../math/) | 2026-12-24 |
 | [1200](../../ratings/1200/) | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) | [math](../math/), [number theory](../number-theory/) | 2026-04-15 |
 | [1300](../../ratings/1300/) | [189A - Cut Ribbon](https://codeforces.com/contest/189/problem/A) | [cutRibbon.cpp](../../ratings/1300/cutRibbon.cpp) | [dp](../dp/) | 2026-11-08 |
+| [unrated](../../ratings/unrated/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/unrated/quietHourAlarm.cpp) | [implementation](../implementation/) | 2026-12-26 |
+| [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [greedy](../greedy/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
 
 ## Suggested Sprint — Fixing One Variable & Bounded Search *(Sprint 1 · 0/4)*
 

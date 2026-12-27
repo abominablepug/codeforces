@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**13** solved · rating **800–1200**
+**14** solved · rating **800–1200**
 
-**Frequently paired with:** [greedy](../greedy/) (9), [math](../math/) (6), [sortings](../sortings/) (3), [implementation](../implementation/) (2), [graphs](../graphs/) (1)
+**Frequently paired with:** [greedy](../greedy/) (10), [math](../math/) (7), [implementation](../implementation/) (3), [sortings](../sortings/) (3), [graphs](../graphs/) (1)
 
 ```mermaid
 xychart-beta
@@ -31,6 +31,7 @@ xychart-beta
 | [1200](../../ratings/1200/) | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) | [greedy](../greedy/), [math](../math/), [number theory](../number-theory/), [sortings](../sortings/) | 2026-04-17 |
 | [1200](../../ratings/1200/) | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) | [greedy](../greedy/), [sortings](../sortings/), [two pointers](../two-pointers/) | 2026-04-14 |
 | [unrated](../../ratings/unrated/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) | [greedy](../greedy/), [sortings](../sortings/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 
 ## Suggested Sprint — Permutations, Interleaving & Parity Checks *(Sprint 1 · 0/4)*
 

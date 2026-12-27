@@ -779,5 +779,63 @@
     ],
     "file": "booksOnAShelf.cpp",
     "completed": "2026-11-14"
+  },
+  {
+    "id": "2305A",
+    "contestId": 2305,
+    "index": "A",
+    "name": "Quiet-Hour Alarm",
+    "rating": null,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "file": "quietHourAlarm.cpp",
+    "completed": "2026-12-26"
+  },
+  {
+    "id": "2305B",
+    "contestId": 2305,
+    "index": "B",
+    "name": "Stable Wall",
+    "rating": null,
+    "tags": [
+      "bitmasks",
+      "brute force",
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "file": "stableWall.cpp",
+    "completed": "2026-12-26"
+  },
+  {
+    "id": "2305C",
+    "contestId": 2305,
+    "index": "C",
+    "name": "Who Clapped?",
+    "rating": null,
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "file": "whoClapped.cpp",
+    "completed": "2026-12-26"
+  },
+  {
+    "id": "2305D",
+    "contestId": 2305,
+    "index": "D",
+    "name": "Separate Lily Pads",
+    "rating": null,
+    "tags": [
+      "bitmasks",
+      "data structures",
+      "greedy"
+    ],
+    "file": "separateLilyPads.cpp",
+    "completed": "2026-12-26"
   }
 ]

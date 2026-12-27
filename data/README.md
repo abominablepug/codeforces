@@ -4,7 +4,7 @@
 
 | Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **58** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
+| **62** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
 
 ## Difficulty Progression & Tier Mix
 
@@ -23,7 +23,7 @@ pie showData
     "1000-1100 Foundation" : 16
     "1200-1300 Intermediate" : 12
     "1400-1500 Upper-Int" : 3
-    "Unrated" : 3
+    "Unrated" : 7
 ```
 
 See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `0900/`, …) and topic breakdowns at each rating.
@@ -34,9 +34,9 @@ See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `
 xychart-beta
     title "Monthly Solves (Bar) & Cumulative Archive (Line)"
     x-axis ["2025-11", "2026-04", "2026-11", "2026-12"]
-    y-axis "Problems" 0 --> 67
-    bar [5, 6, 26, 21]
-    line [5, 11, 37, 58]
+    y-axis "Problems" 0 --> 72
+    bar [5, 6, 26, 25]
+    line [5, 11, 37, 62]
 ```
 
 | Month | Solved | Cumulative | Avg Rating | Peak Rating |
@@ -44,16 +44,16 @@ xychart-beta
 | `2025-11` | 5 | 5 | 1140 | 1300 |
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1026 | 1500 |
-| `2026-12` | 21 | 58 | 962 | 1100 |
+| `2026-12` | 25 | 62 | 962 | 1100 |
 
 ## Topic Coverage Snapshot
 
 ```mermaid
 xychart-beta
     title "Top 10 Practiced Topics"
-    x-axis ["greedy", "math", "impl", "constructive", "dp", "sortings", "2 pointers", "bitmasks", "brute force", "strings"]
-    y-axis "Problems Solved" 0 --> 33
-    bar [28, 28, 18, 13, 8, 8, 6, 5, 5, 5]
+    x-axis ["greedy", "math", "impl", "constructive", "sortings", "dp", "bitmasks", "brute force", "2 pointers", "strings"]
+    y-axis "Problems Solved" 0 --> 36
+    bar [31, 29, 21, 14, 9, 8, 7, 7, 6, 5]
 ```
 
 Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).
@@ -89,14 +89,14 @@ Since bitwise operations never carry across positions, analyze the 30 bit column
 3. [ ] **1400** · [1918C - XOR-distance](https://codeforces.com/contest/1918/problem/C)
 4. [ ] **1500** · [2203C - Test Generator](https://codeforces.com/contest/2203/problem/C)
 
-### [number theory](../tags/number-theory/) — GCD, LCM & Difference Invariance *(Sprint 1 · 0/4)*
+### [data structures](../tags/data-structures/) — Ordered Sets, Frequency Maps & Heaps *(Sprint 1 · 0/4)*
 
-Use `gcd(a, b) = gcd(a, |a - b|)` whenever constants shift an array, and remember prefix GCDs can change at most `log2(V)` times because each drop divides by at least `2`.
+Maintain dynamic min/max, predecessor/successor (`set` / `multiset`), or active counts (`map` / `priority_queue`) during a single pass. Later steps pair greedy heap eviction with running prefix balances.
 
-1. [ ] **1200** · [1736B - Playing with GCD](https://codeforces.com/contest/1736/problem/B)
-2. [ ] **1300** · [1881D - Divide and Equalize](https://codeforces.com/contest/1881/problem/D)
-3. [ ] **1400** · [762A - k-th divisor](https://codeforces.com/contest/762/problem/A)
-4. [ ] **1500** · [2007C - Dora and C++](https://codeforces.com/contest/2007/problem/C)
+1. [ ] **1100** · [1800C2 - Powering the Hero (hard version)](https://codeforces.com/contest/1800/problem/C2)
+2. [ ] **1200** · [1790D - Matryoshkas](https://codeforces.com/contest/1790/problem/D)
+3. [ ] **1300** · [1915E - Romantic Glasses](https://codeforces.com/contest/1915/problem/E)
+4. [ ] **1400** · [2014D - Robert Hood and Mrs Hood](https://codeforces.com/contest/2014/problem/D)
 
 ### [combinatorics](../tags/combinatorics/) — Rule of Product, Complements & Pair Contributions *(Sprint 1 · 0/4)*
 
