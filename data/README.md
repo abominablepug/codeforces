@@ -4,7 +4,7 @@
 
 | Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **62** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
+| **63** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
 
 ## Difficulty Progression & Tier Mix
 
@@ -23,7 +23,7 @@ pie showData
     "1000-1100 Foundation" : 16
     "1200-1300 Intermediate" : 12
     "1400-1500 Upper-Int" : 3
-    "Unrated" : 7
+    "Unrated" : 8
 ```
 
 See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `0900/`, …) and topic breakdowns at each rating.
@@ -34,9 +34,9 @@ See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `
 xychart-beta
     title "Monthly Solves (Bar) & Cumulative Archive (Line)"
     x-axis ["2025-11", "2026-04", "2026-11", "2026-12"]
-    y-axis "Problems" 0 --> 72
-    bar [5, 6, 26, 25]
-    line [5, 11, 37, 62]
+    y-axis "Problems" 0 --> 73
+    bar [5, 6, 26, 26]
+    line [5, 11, 37, 63]
 ```
 
 | Month | Solved | Cumulative | Avg Rating | Peak Rating |
@@ -44,7 +44,7 @@ xychart-beta
 | `2025-11` | 5 | 5 | 1140 | 1300 |
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1026 | 1500 |
-| `2026-12` | 25 | 62 | 962 | 1100 |
+| `2026-12` | 26 | 63 | 962 | 1100 |
 
 ## Topic Coverage Snapshot
 
@@ -52,8 +52,8 @@ xychart-beta
 xychart-beta
     title "Top 10 Practiced Topics"
     x-axis ["greedy", "math", "impl", "constructive", "sortings", "dp", "bitmasks", "brute force", "2 pointers", "strings"]
-    y-axis "Problems Solved" 0 --> 36
-    bar [31, 29, 21, 14, 9, 8, 7, 7, 6, 5]
+    y-axis "Problems Solved" 0 --> 37
+    bar [32, 29, 22, 14, 9, 8, 7, 7, 6, 5]
 ```
 
 Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).

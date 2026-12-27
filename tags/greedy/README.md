@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**31** solved · rating **800–1300**
+**32** solved · rating **800–1300**
 
-**Frequently paired with:** [math](../math/) (13), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (8), [bitmasks](../bitmasks/) (6), [two pointers](../two-pointers/) (4)
+**Frequently paired with:** [math](../math/) (13), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [bitmasks](../bitmasks/) (6), [two pointers](../two-pointers/) (4)
 
 ```mermaid
 xychart-beta
@@ -46,6 +46,7 @@ xychart-beta
 | [1300](../../ratings/1300/) | [1794C - Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | [scoringSubsequences.cpp](../../ratings/1300/scoringSubsequences.cpp) | [binary search](../binary-search/), [math](../math/), [two pointers](../two-pointers/) | 2025-11-02 |
 | [1300](../../ratings/1300/) | [1926D - Vlad and Division](https://codeforces.com/contest/1926/problem/D) | [vladAndDivision.cpp](../../ratings/1300/vladAndDivision.cpp) | [bitmasks](../bitmasks/) | 2026-11-14 |
 | [unrated](../../ratings/unrated/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [sortings](../sortings/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/unrated/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305D - Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | [separateLilyPads.cpp](../../ratings/unrated/separateLilyPads.cpp) | [bitmasks](../bitmasks/), [data structures](../data-structures/) | 2026-12-26 |

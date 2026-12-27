@@ -781,6 +781,19 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "2304A",
+    "contestId": 2304,
+    "index": "A",
+    "name": "Tired Knights",
+    "rating": null,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "file": "tiredKnights.cpp",
+    "completed": "2026-12-26"
+  },
+  {
     "id": "2305A",
     "contestId": 2305,
     "index": "A",
