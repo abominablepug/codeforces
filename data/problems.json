@@ -781,6 +781,20 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "2303A",
+    "contestId": 2303,
+    "index": "A",
+    "name": "The Last Piece",
+    "rating": null,
+    "tags": [
+      "greedy",
+      "math",
+      "strings"
+    ],
+    "file": "theLastPiece.cpp",
+    "completed": "2026-12-27"
+  },
+  {
     "id": "2304A",
     "contestId": 2304,
     "index": "A",

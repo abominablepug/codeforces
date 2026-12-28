@@ -2,9 +2,9 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**5** solved · rating **800–1100**
+**6** solved · rating **800–1100**
 
-**Frequently paired with:** [implementation](../implementation/) (4), [greedy](../greedy/) (3), [sortings](../sortings/) (1)
+**Frequently paired with:** [greedy](../greedy/) (4), [implementation](../implementation/) (4), [sortings](../sortings/) (1), [math](../math/) (1)
 
 ```mermaid
 xychart-beta
@@ -23,6 +23,7 @@ xychart-beta
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-12-09 |
 | [1100](../../ratings/1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-11-07 |
 | [unrated](../../ratings/unrated/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/unrated/stubbornPen.cpp) | [implementation](../implementation/) | 2026-11-14 |
+| [unrated](../../ratings/unrated/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/unrated/theLastPiece.cpp) | [greedy](../greedy/), [math](../math/) | 2026-12-27 |
 
 ## Suggested Sprint — Run-Length Blocks, Palindromes & 26-Way Scans *(Sprint 1 · 0/4)*
 
