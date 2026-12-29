@@ -11,7 +11,7 @@ xychart-beta
     title "constructive algorithms — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200"]
     y-axis "Solved" 0 --> 9
-    bar [1, 7, 1, 2, 2]
+    bar [1, 7, 2, 2, 2]
 ```
 
 ## Solved Problems
@@ -27,11 +27,11 @@ xychart-beta
 | [900](../../ratings/0900/) | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](../../ratings/0900/minMatrices.cpp) | — | 2026-11-10 |
 | [900](../../ratings/0900/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/0900/booksOnAShelf.cpp) | [greedy](../greedy/), [sortings](../sortings/) | 2026-11-14 |
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [greedy](../greedy/) | 2026-12-23 |
+| [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [graphs](../graphs/), [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-14 |
 | [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [brute force](../brute-force/), [games](../games/), [greedy](../greedy/), [math](../math/) | 2026-12-24 |
 | [1200](../../ratings/1200/) | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) | [greedy](../greedy/), [math](../math/), [number theory](../number-theory/), [sortings](../sortings/) | 2026-04-17 |
 | [1200](../../ratings/1200/) | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) | [greedy](../greedy/), [sortings](../sortings/), [two pointers](../two-pointers/) | 2026-04-14 |
-| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [greedy](../greedy/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 
 ## Suggested Sprint — Permutations, Interleaving & Parity Checks *(Sprint 1 · 0/4)*
 

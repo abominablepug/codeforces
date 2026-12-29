@@ -1,1 +1,0 @@
-../../ratings/unrated/whoClapped.cpp

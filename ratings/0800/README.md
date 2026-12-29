@@ -4,19 +4,19 @@
 
 **Rating 800** · [900 →](../0900/)
 
-**14** solved (**21.5%** of archive) · **11** distinct topics · active **2025-11-01 to 2026-12-25**
+**18** solved (**27.7%** of archive) · **13** distinct topics · active **2025-11-01 to 2026-12-27**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 800
-    "math" : 7
-    "implementation" : 7
-    "greedy" : 4
-    "sortings" : 3
-    "strings" : 3
+    "implementation" : 10
+    "math" : 8
+    "greedy" : 7
+    "sortings" : 4
+    "strings" : 4
+    "brute force" : 2
     "constructive algorithms" : 1
-    "dfs and similar" : 1
-    "other topics" : 4
+    "other topics" : 6
 ```
 
 ## Solved Problems
@@ -37,3 +37,7 @@ pie showData
 | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](./fractionAndSix.cpp) | [implementation](../../tags/implementation/), [sortings](../../tags/sortings/), [strings](../../tags/strings/) | 2026-12-25 |
 | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](./threePiles.cpp) | [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-11-14 |
 | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](./stubbornPen.cpp) | [implementation](../../tags/implementation/), [strings](../../tags/strings/) | 2026-11-14 |
+| [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](./theLastPiece.cpp) | [greedy](../../tags/greedy/), [math](../../tags/math/), [strings](../../tags/strings/) | 2026-12-27 |
+| [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](./tiredKnights.cpp) | [greedy](../../tags/greedy/), [implementation](../../tags/implementation/) | 2026-12-26 |
+| [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](./quietHourAlarm.cpp) | [brute force](../../tags/brute-force/), [implementation](../../tags/implementation/) | 2026-12-26 |
+| [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](./stableWall.cpp) | [bitmasks](../../tags/bitmasks/), [brute force](../../tags/brute-force/), [greedy](../../tags/greedy/), [implementation](../../tags/implementation/), [sortings](../../tags/sortings/) | 2026-12-26 |

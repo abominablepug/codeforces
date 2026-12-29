@@ -12,18 +12,17 @@
 xychart-beta
     title "Difficulty Distribution (800 to Target)"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
-    y-axis "Problems Solved" 0 --> 17
-    bar [14, 14, 7, 9, 7, 5, 1, 2, 0]
+    y-axis "Problems Solved" 0 --> 21
+    bar [18, 14, 8, 9, 7, 6, 1, 2, 0]
 ```
 
 ```mermaid
 pie showData
     title Archive Share by Difficulty Tier
-    "800-900 Introductory" : 28
-    "1000-1100 Foundation" : 16
-    "1200-1300 Intermediate" : 12
+    "800-900 Introductory" : 32
+    "1000-1100 Foundation" : 17
+    "1200-1300 Intermediate" : 13
     "1400-1500 Upper-Int" : 3
-    "Unrated" : 6
 ```
 
 See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `0900/`, …) and topic breakdowns at each rating.
@@ -44,7 +43,7 @@ xychart-beta
 | `2025-11` | 5 | 5 | 1140 | 1300 |
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1004 | 1500 |
-| `2026-12` | 28 | 65 | 959 | 1100 |
+| `2026-12` | 28 | 65 | 950 | 1300 |
 
 ## Topic Coverage Snapshot
 

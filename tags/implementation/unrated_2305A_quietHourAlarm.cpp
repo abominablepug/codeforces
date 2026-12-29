@@ -1,1 +1,0 @@
-../../ratings/unrated/quietHourAlarm.cpp

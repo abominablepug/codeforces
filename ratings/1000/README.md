@@ -4,19 +4,19 @@
 
 [← 900](../0900/) · **Rating 1000** · [1100 →](../1100/)
 
-**7** solved (**10.8%** of archive) · **10** distinct topics · active **2026-11-14 to 2026-12-23**
+**8** solved (**12.3%** of archive) · **11** distinct topics · active **2026-11-14 to 2026-12-26**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 1000
-    "math" : 4
-    "greedy" : 4
+    "math" : 5
+    "greedy" : 5
     "two pointers" : 2
+    "constructive algorithms" : 2
     "combinatorics" : 1
     "bitmasks" : 1
     "brute force" : 1
-    "dp" : 1
-    "other topics" : 3
+    "other topics" : 4
 ```
 
 ## Solved Problems
@@ -30,3 +30,4 @@ pie showData
 | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](./iKnowAboutAMillionThings.cpp) | [games](../../tags/games/), [math](../../tags/math/) | 2026-12-08 |
 | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](./frogsJump.cpp) | [constructive algorithms](../../tags/constructive-algorithms/), [greedy](../../tags/greedy/) | 2026-12-23 |
 | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](./mathAndPhysics.cpp) | [greedy](../../tags/greedy/) | 2026-12-06 |
+| [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](./whoClapped.cpp) | [constructive algorithms](../../tags/constructive-algorithms/), [greedy](../../tags/greedy/), [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-12-26 |

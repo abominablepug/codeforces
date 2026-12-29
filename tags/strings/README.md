@@ -10,8 +10,8 @@
 xychart-beta
     title "strings — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100"]
-    y-axis "Solved" 0 --> 4
-    bar [3, 1, 0, 1]
+    y-axis "Solved" 0 --> 5
+    bar [4, 1, 0, 1]
 ```
 
 ## Solved Problems
@@ -21,9 +21,9 @@ xychart-beta
 | [800](../../ratings/0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) | [greedy](../greedy/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](../../ratings/0800/fractionAndSix.cpp) | [implementation](../implementation/), [sortings](../sortings/) | 2026-12-25 |
 | [800](../../ratings/0800/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/0800/stubbornPen.cpp) | [implementation](../implementation/) | 2026-11-14 |
+| [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [greedy](../greedy/), [math](../math/) | 2026-12-27 |
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-12-09 |
 | [1100](../../ratings/1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2026-11-07 |
-| [unrated](../../ratings/unrated/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/unrated/theLastPiece.cpp) | [greedy](../greedy/), [math](../math/) | 2026-12-27 |
 
 ## Suggested Sprint — Run-Length Blocks, Palindromes & 26-Way Scans *(Sprint 1 · 0/4)*
 

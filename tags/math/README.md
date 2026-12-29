@@ -11,7 +11,7 @@ xychart-beta
     title "math — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 10
-    bar [7, 8, 4, 4, 4, 2]
+    bar [8, 8, 5, 4, 4, 2]
 ```
 
 ## Solved Problems
@@ -25,6 +25,7 @@ xychart-beta
 | [800](../../ratings/0800/) | [2274A - The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | [theProjectionsOfPaco.cpp](../../ratings/0800/theProjectionsOfPaco.cpp) | [dfs and similar](../dfs-and-similar/), [dp](../dp/), [hashing](../hashing/), [implementation](../implementation/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) | [greedy](../greedy/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/0800/threePiles.cpp) | [implementation](../implementation/) | 2026-11-14 |
+| [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [greedy](../greedy/), [strings](../strings/) | 2026-12-27 |
 | [900](../../ratings/0900/) | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) | [greedy](../greedy/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/) | 2026-12-07 |
 | [900](../../ratings/0900/) | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) | [implementation](../implementation/) | 2026-12-06 |
@@ -37,6 +38,7 @@ xychart-beta
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [brute force](../brute-force/), [dp](../dp/), [greedy](../greedy/) | 2026-12-21 |
 | [1000](../../ratings/1000/) | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) | [number theory](../number-theory/) | 2026-12-22 |
 | [1000](../../ratings/1000/) | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) | [games](../games/) | 2026-12-08 |
+| [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [graphs](../graphs/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-14 |
 | [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [brute force](../brute-force/), [constructive algorithms](../constructive-algorithms/), [games](../games/), [greedy](../greedy/) | 2026-12-24 |
 | [1100](../../ratings/1100/) | [2184B - Hourglass](https://codeforces.com/contest/2184/problem/B) | [hourglass.cpp](../../ratings/1100/hourglass.cpp) | — | 2026-12-23 |
@@ -47,8 +49,6 @@ xychart-beta
 | [1200](../../ratings/1200/) | [2181H - Honey Cake](https://codeforces.com/contest/2181/problem/H) | [honeyCake.cpp](../../ratings/1200/honeyCake.cpp) | [brute force](../brute-force/), [number theory](../number-theory/) | 2026-04-15 |
 | [1300](../../ratings/1300/) | [1669H - Maximal AND](https://codeforces.com/contest/1669/problem/H) | [maximalAND.cpp](../../ratings/1300/maximalAND.cpp) | [bitmasks](../bitmasks/), [greedy](../greedy/) | 2026-11-07 |
 | [1300](../../ratings/1300/) | [1794C - Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | [scoringSubsequences.cpp](../../ratings/1300/scoringSubsequences.cpp) | [binary search](../binary-search/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2025-11-02 |
-| [unrated](../../ratings/unrated/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/unrated/theLastPiece.cpp) | [greedy](../greedy/), [strings](../strings/) | 2026-12-27 |
-| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
 
 ## Suggested Sprint — Parity, Ceilings & Closed-Form Bounds *(Sprint 1 · 0/4)*
 

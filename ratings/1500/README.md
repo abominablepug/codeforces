@@ -2,7 +2,7 @@
 
 [← All Ratings](../README.md) · [Analytics Hub](../../data/README.md) · [By Topic Tag](../../tags/README.md) · [Main Guide](../../README.md)
 
-[← 1400](../1400/) · **Rating 1500** · [Unrated →](../unrated/)
+[← 1400](../1400/) · **Rating 1500**
 
 **2** solved (**3.1%** of archive) · **1** distinct topics · active **2026-11-07 to 2026-11-08**
 

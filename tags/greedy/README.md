@@ -11,7 +11,7 @@ xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 9
-    bar [4, 7, 4, 6, 4, 3]
+    bar [7, 7, 5, 6, 4, 4]
 ```
 
 ## Solved Problems
@@ -22,6 +22,9 @@ xychart-beta
 | [800](../../ratings/0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) | [strings](../strings/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) | [math](../math/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) | [math](../math/) | 2026-11-10 |
+| [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [math](../math/), [strings](../strings/) | 2026-12-27 |
+| [800](../../ratings/0800/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/0800/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
+| [800](../../ratings/0800/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/0800/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
 | [900](../../ratings/0900/) | [1806B - Mex Master](https://codeforces.com/contest/1806/problem/B) | [mexMaster.cpp](../../ratings/0900/mexMaster.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-07 |
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [implementation](../implementation/), [strings](../strings/) | 2026-12-09 |
 | [900](../../ratings/0900/) | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) | [math](../math/) | 2026-12-06 |
@@ -33,6 +36,7 @@ xychart-beta
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [brute force](../brute-force/), [dp](../dp/), [math](../math/) | 2026-12-21 |
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-23 |
 | [1000](../../ratings/1000/) | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](../../ratings/1000/mathAndPhysics.cpp) | — | 2026-12-06 |
+| [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 | [1100](../../ratings/1100/) | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) | [brute force](../brute-force/), [dp](../dp/), [implementation](../implementation/) | 2025-11-01 |
 | [1100](../../ratings/1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) | [implementation](../implementation/), [strings](../strings/) | 2026-11-07 |
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [graphs](../graphs/), [implementation](../implementation/), [math](../math/) | 2026-12-14 |
@@ -46,11 +50,7 @@ xychart-beta
 | [1300](../../ratings/1300/) | [1669H - Maximal AND](https://codeforces.com/contest/1669/problem/H) | [maximalAND.cpp](../../ratings/1300/maximalAND.cpp) | [bitmasks](../bitmasks/), [math](../math/) | 2026-11-07 |
 | [1300](../../ratings/1300/) | [1794C - Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | [scoringSubsequences.cpp](../../ratings/1300/scoringSubsequences.cpp) | [binary search](../binary-search/), [math](../math/), [two pointers](../two-pointers/) | 2025-11-02 |
 | [1300](../../ratings/1300/) | [1926D - Vlad and Division](https://codeforces.com/contest/1926/problem/D) | [vladAndDivision.cpp](../../ratings/1300/vladAndDivision.cpp) | [bitmasks](../bitmasks/) | 2026-11-14 |
-| [unrated](../../ratings/unrated/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/unrated/theLastPiece.cpp) | [math](../math/), [strings](../strings/) | 2026-12-27 |
-| [unrated](../../ratings/unrated/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/unrated/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
-| [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
-| [unrated](../../ratings/unrated/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/unrated/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
-| [unrated](../../ratings/unrated/) | [2305D - Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | [separateLilyPads.cpp](../../ratings/unrated/separateLilyPads.cpp) | [bitmasks](../bitmasks/), [data structures](../data-structures/) | 2026-12-26 |
+| [1300](../../ratings/1300/) | [2305D - Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | [separateLilyPads.cpp](../../ratings/1300/separateLilyPads.cpp) | [bitmasks](../bitmasks/), [data structures](../data-structures/) | 2026-12-26 |
 
 ## Suggested Sprint — Sorting & Exchange Arguments *(Sprint 1 · 0/4)*
 
