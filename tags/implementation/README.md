@@ -10,8 +10,8 @@
 xychart-beta
     title "implementation — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 6
-    bar [5, 4, 0, 5, 1, 1]
+    y-axis "Solved" 0 --> 9
+    bar [7, 4, 0, 5, 1, 1]
 ```
 
 ## Solved Problems
@@ -23,6 +23,8 @@ xychart-beta
 | [800](../../ratings/0800/) | [2275A - In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | [inSearchOfConvenience.cpp](../../ratings/0800/inSearchOfConvenience.cpp) | [geometry](../geometry/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](../../ratings/0800/didNotGoToPrint.cpp) | [data structures](../data-structures/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](../../ratings/0800/fractionAndSix.cpp) | [sortings](../sortings/), [strings](../strings/) | 2026-12-25 |
+| [800](../../ratings/0800/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/0800/threePiles.cpp) | [math](../math/) | 2026-11-14 |
+| [800](../../ratings/0800/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/0800/stubbornPen.cpp) | [strings](../strings/) | 2026-11-14 |
 | [900](../../ratings/0900/) | [1915D - Unnatural Language Processing](https://codeforces.com/contest/1915/problem/D) | [unnaturalLanguageProcessing.cpp](../../ratings/0900/unnaturalLanguageProcessing.cpp) | [greedy](../greedy/), [strings](../strings/) | 2026-12-09 |
 | [900](../../ratings/0900/) | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) | [math](../math/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [2085A - Serval and String Theory](https://codeforces.com/contest/2085/problem/A) | [servalAndStringTheory.cpp](../../ratings/0900/servalAndStringTheory.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-08 |
@@ -34,8 +36,6 @@ xychart-beta
 | [1100](../../ratings/1100/) | [2169B - Drifting Away](https://codeforces.com/contest/2169/problem/B) | [driftingAway.cpp](../../ratings/1100/driftingAway.cpp) | [greedy](../greedy/) | 2026-04-16 |
 | [1200](../../ratings/1200/) | [1832C - Contrast Value](https://codeforces.com/contest/1832/problem/C) | [contrastValue.cpp](../../ratings/1200/contrastValue.cpp) | [greedy](../greedy/) | 2025-11-02 |
 | [1300](../../ratings/1300/) | [2041A - The Bento Box Adventure](https://codeforces.com/contest/2041/problem/A) | [bentoBoxAdventure.cpp](../../ratings/1300/bentoBoxAdventure.cpp) | [sortings](../sortings/) | 2025-11-02 |
-| [unrated](../../ratings/unrated/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/unrated/threePiles.cpp) | [math](../math/) | 2026-11-14 |
-| [unrated](../../ratings/unrated/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](../../ratings/unrated/stubbornPen.cpp) | [strings](../strings/) | 2026-11-14 |
 | [unrated](../../ratings/unrated/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/unrated/tiredKnights.cpp) | [greedy](../greedy/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/unrated/quietHourAlarm.cpp) | [brute force](../brute-force/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [greedy](../greedy/), [sortings](../sortings/) | 2026-12-26 |

@@ -11,7 +11,7 @@ xychart-beta
     title "sortings — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 4
-    bar [3, 0, 0, 1, 2, 1]
+    bar [3, 1, 0, 1, 2, 1]
 ```
 
 ## Solved Problems
@@ -21,11 +21,11 @@ xychart-beta
 | [800](../../ratings/0800/) | [2254A - Riptide](https://codeforces.com/contest/2254/problem/A) | [riptide.cpp](../../ratings/0800/riptide.cpp) | [implementation](../implementation/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2256A - Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | [threeNumbersOnTheBlackboard.cpp](../../ratings/0800/threeNumbersOnTheBlackboard.cpp) | [math](../math/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](../../ratings/0800/fractionAndSix.cpp) | [implementation](../implementation/), [strings](../strings/) | 2026-12-25 |
+| [900](../../ratings/0900/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/0900/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/) | 2026-11-14 |
 | [1100](../../ratings/1100/) | [2193D - Monster Game](https://codeforces.com/contest/2193/problem/D) | [monsterGame.cpp](../../ratings/1100/monsterGame.cpp) | [binary search](../binary-search/), [two pointers](../two-pointers/) | 2026-11-07 |
 | [1200](../../ratings/1200/) | [1933D - Turtle Tenacity: Continual Mods](https://codeforces.com/contest/1933/problem/D) | [turtleTenacityContinualMods.cpp](../../ratings/1200/turtleTenacityContinualMods.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [math](../math/), [number theory](../number-theory/) | 2026-04-17 |
 | [1200](../../ratings/1200/) | [2161C - Loyalty](https://codeforces.com/contest/2161/problem/C) | [loyalty.cpp](../../ratings/1200/loyalty.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [two pointers](../two-pointers/) | 2026-04-14 |
 | [1300](../../ratings/1300/) | [2041A - The Bento Box Adventure](https://codeforces.com/contest/2041/problem/A) | [bentoBoxAdventure.cpp](../../ratings/1300/bentoBoxAdventure.cpp) | [implementation](../implementation/) | 2025-11-02 |
-| [unrated](../../ratings/unrated/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/) | 2026-11-14 |
 | [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
 
 ## Suggested Sprint — Medians, Order Statistics & Adjacent Gaps *(Sprint 1 · 0/4)*

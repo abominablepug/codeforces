@@ -4,16 +4,16 @@
 
 **Rating 800** · [900 →](../0900/)
 
-**12** solved (**18.8%** of archive) · **11** distinct topics · active **2025-11-01 to 2026-12-25**
+**14** solved (**21.5%** of archive) · **11** distinct topics · active **2025-11-01 to 2026-12-25**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 800
-    "math" : 6
-    "implementation" : 5
+    "math" : 7
+    "implementation" : 7
     "greedy" : 4
     "sortings" : 3
-    "strings" : 2
+    "strings" : 3
     "constructive algorithms" : 1
     "dfs and similar" : 1
     "other topics" : 4
@@ -35,3 +35,5 @@ pie showData
 | [2275B - Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | [didNotGoToPrint.cpp](./didNotGoToPrint.cpp) | [data structures](../../tags/data-structures/), [implementation](../../tags/implementation/) | 2026-11-10 |
 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](./perfectSandwiches.cpp) | [greedy](../../tags/greedy/), [math](../../tags/math/) | 2026-11-10 |
 | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](./fractionAndSix.cpp) | [implementation](../../tags/implementation/), [sortings](../../tags/sortings/), [strings](../../tags/strings/) | 2026-12-25 |
+| [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](./threePiles.cpp) | [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-11-14 |
+| [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](./stubbornPen.cpp) | [implementation](../../tags/implementation/), [strings](../../tags/strings/) | 2026-11-14 |

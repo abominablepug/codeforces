@@ -10,8 +10,8 @@
 xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 7
-    bar [4, 6, 4, 6, 4, 3]
+    y-axis "Solved" 0 --> 9
+    bar [4, 7, 4, 6, 4, 3]
 ```
 
 ## Solved Problems
@@ -28,6 +28,7 @@ xychart-beta
 | [900](../../ratings/0900/) | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) | [constructive algorithms](../constructive-algorithms/), [math](../math/) | 2026-12-07 |
 | [900](../../ratings/0900/) | [2093B - Expensive Number](https://codeforces.com/contest/2093/problem/B) | [expensiveNumber.cpp](../../ratings/0900/expensiveNumber.cpp) | [math](../math/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-11-09 |
+| [900](../../ratings/0900/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/0900/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [sortings](../sortings/) | 2026-11-14 |
 | [1000](../../ratings/1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](../../ratings/1000/hamonOdyssey.cpp) | [bitmasks](../bitmasks/), [two pointers](../two-pointers/) | 2026-12-22 |
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [brute force](../brute-force/), [dp](../dp/), [math](../math/) | 2026-12-21 |
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-23 |
@@ -45,7 +46,6 @@ xychart-beta
 | [1300](../../ratings/1300/) | [1669H - Maximal AND](https://codeforces.com/contest/1669/problem/H) | [maximalAND.cpp](../../ratings/1300/maximalAND.cpp) | [bitmasks](../bitmasks/), [math](../math/) | 2026-11-07 |
 | [1300](../../ratings/1300/) | [1794C - Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | [scoringSubsequences.cpp](../../ratings/1300/scoringSubsequences.cpp) | [binary search](../binary-search/), [math](../math/), [two pointers](../two-pointers/) | 2025-11-02 |
 | [1300](../../ratings/1300/) | [1926D - Vlad and Division](https://codeforces.com/contest/1926/problem/D) | [vladAndDivision.cpp](../../ratings/1300/vladAndDivision.cpp) | [bitmasks](../bitmasks/) | 2026-11-14 |
-| [unrated](../../ratings/unrated/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/unrated/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [sortings](../sortings/) | 2026-11-14 |
 | [unrated](../../ratings/unrated/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/unrated/theLastPiece.cpp) | [math](../math/), [strings](../strings/) | 2026-12-27 |
 | [unrated](../../ratings/unrated/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/unrated/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
 | [unrated](../../ratings/unrated/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/unrated/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |

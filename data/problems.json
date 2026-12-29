@@ -158,6 +158,32 @@
     "completed": "2026-12-25"
   },
   {
+    "id": "2290A",
+    "contestId": 2290,
+    "index": "A",
+    "name": "Three Piles",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "file": "threePiles.cpp",
+    "completed": "2026-11-14"
+  },
+  {
+    "id": "2290B",
+    "contestId": 2290,
+    "index": "B",
+    "name": "Stubborn Pen",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "file": "stubbornPen.cpp",
+    "completed": "2026-11-14"
+  },
+  {
     "id": "1806B",
     "contestId": 1806,
     "index": "B",
@@ -302,6 +328,20 @@
     "completed": "2026-11-09"
   },
   {
+    "id": "2238B",
+    "contestId": 2238,
+    "index": "B",
+    "name": "Crimson Triples",
+    "rating": 900,
+    "tags": [
+      "dp",
+      "math",
+      "number theory"
+    ],
+    "file": "crimsonTriples.cpp",
+    "completed": "2026-12-28"
+  },
+  {
     "id": "2263B",
     "contestId": 2263,
     "index": "B",
@@ -312,6 +352,20 @@
     ],
     "file": "minMatrices.cpp",
     "completed": "2026-11-10"
+  },
+  {
+    "id": "2290C",
+    "contestId": 2290,
+    "index": "C",
+    "name": "Books on a Shelf",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "sortings"
+    ],
+    "file": "booksOnAShelf.cpp",
+    "completed": "2026-11-14"
   },
   {
     "id": "1840C",
@@ -739,46 +793,6 @@
     ],
     "file": "blockSequence.cpp",
     "completed": "2026-11-07"
-  },
-  {
-    "id": "2290A",
-    "contestId": 2290,
-    "index": "A",
-    "name": "Three Piles",
-    "rating": null,
-    "tags": [
-      "implementation",
-      "math"
-    ],
-    "file": "threePiles.cpp",
-    "completed": "2026-11-14"
-  },
-  {
-    "id": "2290B",
-    "contestId": 2290,
-    "index": "B",
-    "name": "Stubborn Pen",
-    "rating": null,
-    "tags": [
-      "implementation",
-      "strings"
-    ],
-    "file": "stubbornPen.cpp",
-    "completed": "2026-11-14"
-  },
-  {
-    "id": "2290C",
-    "contestId": 2290,
-    "index": "C",
-    "name": "Books on a Shelf",
-    "rating": null,
-    "tags": [
-      "constructive algorithms",
-      "greedy",
-      "sortings"
-    ],
-    "file": "booksOnAShelf.cpp",
-    "completed": "2026-11-14"
   },
   {
     "id": "2303A",

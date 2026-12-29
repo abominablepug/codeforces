@@ -4,16 +4,19 @@
 
 [← 800](../0800/) · **Rating 900** · [1000 →](../1000/)
 
-**12** solved (**18.8%** of archive) · **5** distinct topics · active **2026-11-09 to 2026-12-09**
+**14** solved (**21.5%** of archive) · **8** distinct topics · active **2026-11-09 to 2026-12-28**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 900
-    "math" : 7
-    "constructive algorithms" : 6
-    "greedy" : 6
+    "math" : 8
+    "constructive algorithms" : 7
+    "greedy" : 7
     "implementation" : 4
     "strings" : 1
+    "dp" : 1
+    "number theory" : 1
+    "sortings" : 1
 ```
 
 ## Solved Problems
@@ -31,4 +34,6 @@ pie showData
 | [2094C - Brr Brrr Patapim](https://codeforces.com/contest/2094/problem/C) | [brrBrrrPatapim.cpp](./brrBrrrPatapim.cpp) | [math](../../tags/math/) | 2026-12-04 |
 | [2157B - Expansion Plan 2](https://codeforces.com/contest/2157/problem/B) | [expansionPlan2.cpp](./expansionPlan2.cpp) | [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-12-06 |
 | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](./weBeFlippingEasyVersion.cpp) | [constructive algorithms](../../tags/constructive-algorithms/), [greedy](../../tags/greedy/) | 2026-11-09 |
+| [2238B - Crimson Triples](https://codeforces.com/contest/2238/problem/B) | [crimsonTriples.cpp](./crimsonTriples.cpp) | [dp](../../tags/dp/), [math](../../tags/math/), [number theory](../../tags/number-theory/) | 2026-12-28 |
 | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](./minMatrices.cpp) | [constructive algorithms](../../tags/constructive-algorithms/) | 2026-11-10 |
+| [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](./booksOnAShelf.cpp) | [constructive algorithms](../../tags/constructive-algorithms/), [greedy](../../tags/greedy/), [sortings](../../tags/sortings/) | 2026-11-14 |
