@@ -2,32 +2,32 @@
 
 [← Main Guide](../README.md) · [Analytics Hub](../data/README.md) · [By Topic Tag →](../tags/README.md)
 
-**68** solved (**68** rated · **0** unrated) · span **800–1500** · median **1000** · mean **1001** · target **1500–1600**
+**69** solved (**69** rated · **0** unrated) · span **800–1500** · median **1000** · mean **1003** · target **1500–1600**
 
 ```mermaid
 xychart-beta
     title "Solved Problems by Difficulty Rating"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
     y-axis "Problems Solved" 0 --> 23
-    bar [20, 14, 9, 9, 7, 6, 1, 2, 0]
+    bar [20, 14, 9, 10, 7, 6, 1, 2, 0]
 ```
 
 ## Difficulty Folders
 
 | Rating | Solved | Share | Distribution | Dominant Topics | Latest Solve |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| [800](./0800/) | 20 | 29.4% | `██████████` | [implementation](../tags/implementation/), [math](../tags/math/), [greedy](../tags/greedy/) | 2026-12-29 |
-| [900](./0900/) | 14 | 20.6% | `███████░░░` | [math](../tags/math/), [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/) | 2026-12-28 |
-| [1000](./1000/) | 9 | 13.2% | `████░░░░░░` | [greedy](../tags/greedy/), [math](../tags/math/), [brute force](../tags/brute-force/) | 2026-12-31 |
-| [1100](./1100/) | 9 | 13.2% | `████░░░░░░` | [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-25 |
-| [1200](./1200/) | 7 | 10.3% | `████░░░░░░` | [math](../tags/math/), [greedy](../tags/greedy/), [constructive algorithms](../tags/constructive-algorithms/) | 2026-11-14 |
-| [1300](./1300/) | 6 | 8.8% | `███░░░░░░░` | [greedy](../tags/greedy/), [bitmasks](../tags/bitmasks/), [math](../tags/math/) | 2026-12-26 |
-| [1400](./1400/) | 1 | 1.5% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
+| [800](./0800/) | 20 | 29.0% | `██████████` | [implementation](../tags/implementation/), [math](../tags/math/), [greedy](../tags/greedy/) | 2026-12-29 |
+| [900](./0900/) | 14 | 20.3% | `███████░░░` | [math](../tags/math/), [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/) | 2026-12-28 |
+| [1000](./1000/) | 9 | 13.0% | `████░░░░░░` | [greedy](../tags/greedy/), [math](../tags/math/), [brute force](../tags/brute-force/) | 2026-12-31 |
+| [1100](./1100/) | 10 | 14.5% | `█████░░░░░` | [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-31 |
+| [1200](./1200/) | 7 | 10.1% | `████░░░░░░` | [math](../tags/math/), [greedy](../tags/greedy/), [constructive algorithms](../tags/constructive-algorithms/) | 2026-11-14 |
+| [1300](./1300/) | 6 | 8.7% | `███░░░░░░░` | [greedy](../tags/greedy/), [bitmasks](../tags/bitmasks/), [math](../tags/math/) | 2026-12-26 |
+| [1400](./1400/) | 1 | 1.4% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
 | [1500](./1500/) | 2 | 2.9% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
 | **1600** *(goal)* | 0 | 0.0% | `░░░░░░░░░░` | *next milestone* | — |
 
 <details>
-<summary>Full Problem Index by Difficulty (68 solved)</summary>
+<summary>Full Problem Index by Difficulty (69 solved)</summary>
 
 | Rating | Problem | Solution | Topics | Completed |
 | :---: | :--- | :--- | :--- | :---: |
@@ -75,6 +75,7 @@ xychart-beta
 | [1000](./1000/) | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](./1000/mathAndPhysics.cpp) | [greedy](../tags/greedy/) | 2026-12-06 |
 | [1000](./1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](./1000/whoClapped.cpp) | [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-26 |
 | [1100](./1100/) | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](./1100/theLakes.cpp) | [dfs and similar](../tags/dfs-and-similar/), [dsu](../tags/dsu/), [graphs](../tags/graphs/), [implementation](../tags/implementation/) | 2026-11-07 |
+| [1100](./1100/) | [1914C - Quests](https://codeforces.com/contest/1914/problem/C) | [quests.cpp](./1100/quests.cpp) | [greedy](../tags/greedy/), [math](../tags/math/) | 2026-12-31 |
 | [1100](./1100/) | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](./1100/arrayFix.cpp) | [brute force](../tags/brute-force/), [dp](../tags/dp/), [greedy](../tags/greedy/), [implementation](../tags/implementation/) | 2025-11-01 |
 | [1100](./1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](./1100/slavicsExam.cpp) | [greedy](../tags/greedy/), [implementation](../tags/implementation/), [strings](../tags/strings/) | 2026-11-07 |
 | [1100](./1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](./1100/viciousLabyrinth.cpp) | [constructive algorithms](../tags/constructive-algorithms/), [graphs](../tags/graphs/), [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-14 |

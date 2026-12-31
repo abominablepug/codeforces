@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**35** solved · rating **800–1300**
+**36** solved · rating **800–1300**
 
-**Frequently paired with:** [math](../math/) (14), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [brute force](../brute-force/) (6), [sortings](../sortings/) (6)
+**Frequently paired with:** [math](../math/) (15), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [brute force](../brute-force/) (6), [sortings](../sortings/) (6)
 
 ```mermaid
 xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 10
-    bar [8, 7, 6, 6, 4, 4]
+    bar [8, 7, 6, 7, 4, 4]
 ```
 
 ## Solved Problems
@@ -39,6 +39,7 @@ xychart-beta
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-23 |
 | [1000](../../ratings/1000/) | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](../../ratings/1000/mathAndPhysics.cpp) | — | 2026-12-06 |
 | [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
+| [1100](../../ratings/1100/) | [1914C - Quests](https://codeforces.com/contest/1914/problem/C) | [quests.cpp](../../ratings/1100/quests.cpp) | [math](../math/) | 2026-12-31 |
 | [1100](../../ratings/1100/) | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](../../ratings/1100/arrayFix.cpp) | [brute force](../brute-force/), [dp](../dp/), [implementation](../implementation/) | 2025-11-01 |
 | [1100](../../ratings/1100/) | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](../../ratings/1100/slavicsExam.cpp) | [implementation](../implementation/), [strings](../strings/) | 2026-11-07 |
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [graphs](../graphs/), [implementation](../implementation/), [math](../math/) | 2026-12-14 |

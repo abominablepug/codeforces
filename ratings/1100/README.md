@@ -4,14 +4,14 @@
 
 [← 1000](../1000/) · **Rating 1100** · [1200 →](../1200/)
 
-**9** solved (**13.2%** of archive) · **15** distinct topics · active **2025-11-01 to 2026-12-25**
+**10** solved (**14.5%** of archive) · **15** distinct topics · active **2025-11-01 to 2026-12-31**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 1100
-    "greedy" : 6
+    "greedy" : 7
     "implementation" : 5
-    "math" : 4
+    "math" : 5
     "graphs" : 2
     "brute force" : 2
     "constructive algorithms" : 2
@@ -24,6 +24,7 @@ pie showData
 | Problem | Solution | Topics | Completed |
 | :--- | :--- | :--- | :---: |
 | [1829E - The Lakes](https://codeforces.com/contest/1829/problem/E) | [theLakes.cpp](./theLakes.cpp) | [dfs and similar](../../tags/dfs-and-similar/), [dsu](../../tags/dsu/), [graphs](../../tags/graphs/), [implementation](../../tags/implementation/) | 2026-11-07 |
+| [1914C - Quests](https://codeforces.com/contest/1914/problem/C) | [quests.cpp](./quests.cpp) | [greedy](../../tags/greedy/), [math](../../tags/math/) | 2026-12-31 |
 | [1948B - Array Fix](https://codeforces.com/contest/1948/problem/B) | [arrayFix.cpp](./arrayFix.cpp) | [brute force](../../tags/brute-force/), [dp](../../tags/dp/), [greedy](../../tags/greedy/), [implementation](../../tags/implementation/) | 2025-11-01 |
 | [1999D - Slavic's Exam](https://codeforces.com/contest/1999/problem/D) | [slavicsExam.cpp](./slavicsExam.cpp) | [greedy](../../tags/greedy/), [implementation](../../tags/implementation/), [strings](../../tags/strings/) | 2026-11-07 |
 | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](./viciousLabyrinth.cpp) | [constructive algorithms](../../tags/constructive-algorithms/), [graphs](../../tags/graphs/), [greedy](../../tags/greedy/), [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-12-14 |

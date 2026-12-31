@@ -17,8 +17,8 @@ pie showData
 xychart-beta
     title "Top Topics by Problems Solved"
     x-axis ["greedy", "math", "impl", "constructive", "sortings", "brute force", "dp", "bitmasks", "strings", "2 pointers", "bin search", "num theory", "data struct", "games"]
-    y-axis "Problems Solved" 0 --> 41
-    bar [35, 31, 22, 14, 11, 9, 9, 7, 6, 6, 4, 4, 3, 3]
+    y-axis "Problems Solved" 0 --> 42
+    bar [36, 32, 22, 14, 11, 9, 9, 7, 6, 6, 4, 4, 3, 3]
 ```
 
 ## Core Topic Blind Spots (0 Solved)
@@ -42,11 +42,11 @@ xychart-beta
 
 | Tag | Solved | Volume | Rating Range | Current Sprint |
 | :--- | :---: | :--- | :---: | :--- |
-| [greedy](./greedy/) | 35 | `████████` | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
-| [math](./math/) | 31 | `███████░` | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
+| [greedy](./greedy/) | 36 | `████████` | 800–1300 | [Sorting & Exchange Arguments](./greedy/) (0/4) |
+| [math](./math/) | 32 | `███████░` | 800–1300 | [Parity, Ceilings & Closed-Form Bounds](./math/) (0/4) |
 | [implementation](./implementation/) | 22 | `█████░░░` | 800–1300 | [Clean State Simulation & Boundary Discipline](./implementation/) (0/4) |
 | [constructive algorithms](./constructive-algorithms/) | 14 | `███░░░░░` | 800–1200 | [Permutations, Interleaving & Parity Checks](./constructive-algorithms/) (0/4) |
-| [sortings](./sortings/) | 11 | `███░░░░░` | 800–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |
+| [sortings](./sortings/) | 11 | `██░░░░░░` | 800–1300 | [Medians, Order Statistics & Adjacent Gaps](./sortings/) (0/4) |
 | [brute force](./brute-force/) | 9 | `██░░░░░░` | 800–1300 | [Fixing One Variable & Bounded Search](./brute-force/) (0/4) |
 | [dp](./dp/) | 9 | `██░░░░░░` | 800–1500 | [Linear States & Decision Boundaries](./dp/) (**3/4**) |
 | [bitmasks](./bitmasks/) | 7 | `██░░░░░░` | 800–1300 | [Bitwise Column Independence (`AND` / `OR` / `XOR`)](./bitmasks/) (**2/4**) |

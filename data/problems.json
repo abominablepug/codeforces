@@ -588,6 +588,19 @@
     "completed": "2026-11-07"
   },
   {
+    "id": "1914C",
+    "contestId": 1914,
+    "index": "C",
+    "name": "Quests",
+    "rating": 1100,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "file": "quests.cpp",
+    "completed": "2026-12-31"
+  },
+  {
     "id": "1948B",
     "contestId": 1948,
     "index": "B",

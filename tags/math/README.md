@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**31** solved · rating **800–1300**
+**32** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (14), [constructive algorithms](../constructive-algorithms/) (7), [implementation](../implementation/) (6), [number theory](../number-theory/) (4), [dp](../dp/) (3)
+**Frequently paired with:** [greedy](../greedy/) (15), [constructive algorithms](../constructive-algorithms/) (7), [implementation](../implementation/) (6), [number theory](../number-theory/) (4), [dp](../dp/) (3)
 
 ```mermaid
 xychart-beta
     title "math — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
     y-axis "Solved" 0 --> 10
-    bar [8, 8, 5, 4, 4, 2]
+    bar [8, 8, 5, 5, 4, 2]
 ```
 
 ## Solved Problems
@@ -39,6 +39,7 @@ xychart-beta
 | [1000](../../ratings/1000/) | [2204C - Spring](https://codeforces.com/contest/2204/problem/C) | [spring.cpp](../../ratings/1000/spring.cpp) | [number theory](../number-theory/) | 2026-12-22 |
 | [1000](../../ratings/1000/) | [2261C - I Know About a Million Things](https://codeforces.com/contest/2261/problem/C) | [iKnowAboutAMillionThings.cpp](../../ratings/1000/iKnowAboutAMillionThings.cpp) | [games](../games/) | 2026-12-08 |
 | [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-26 |
+| [1100](../../ratings/1100/) | [1914C - Quests](https://codeforces.com/contest/1914/problem/C) | [quests.cpp](../../ratings/1100/quests.cpp) | [greedy](../greedy/) | 2026-12-31 |
 | [1100](../../ratings/1100/) | [2078B - Vicious Labyrinth](https://codeforces.com/contest/2078/problem/B) | [viciousLabyrinth.cpp](../../ratings/1100/viciousLabyrinth.cpp) | [constructive algorithms](../constructive-algorithms/), [graphs](../graphs/), [greedy](../greedy/), [implementation](../implementation/) | 2026-12-14 |
 | [1100](../../ratings/1100/) | [2104C - Card Game](https://codeforces.com/contest/2104/problem/C) | [cardGame.cpp](../../ratings/1100/cardGame.cpp) | [brute force](../brute-force/), [constructive algorithms](../constructive-algorithms/), [games](../games/), [greedy](../greedy/) | 2026-12-24 |
 | [1100](../../ratings/1100/) | [2184B - Hourglass](https://codeforces.com/contest/2184/problem/B) | [hourglass.cpp](../../ratings/1100/hourglass.cpp) | — | 2026-12-23 |
