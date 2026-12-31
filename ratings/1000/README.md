@@ -4,25 +4,26 @@
 
 [← 900](../0900/) · **Rating 1000** · [1100 →](../1100/)
 
-**8** solved (**12.3%** of archive) · **11** distinct topics · active **2026-11-14 to 2026-12-26**
+**9** solved (**13.2%** of archive) · **12** distinct topics · active **2026-11-14 to 2026-12-31**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 1000
+    "greedy" : 6
     "math" : 5
-    "greedy" : 5
+    "brute force" : 2
     "two pointers" : 2
     "constructive algorithms" : 2
+    "sortings" : 1
     "combinatorics" : 1
-    "bitmasks" : 1
-    "brute force" : 1
-    "other topics" : 4
+    "other topics" : 5
 ```
 
 ## Solved Problems
 
 | Problem | Solution | Topics | Completed |
 | :--- | :--- | :--- | :---: |
+| [1781B - Going to the Cinema](https://codeforces.com/contest/1781/problem/B) | [goingToTheCinema.cpp](./goingToTheCinema.cpp) | [brute force](../../tags/brute-force/), [greedy](../../tags/greedy/), [sortings](../../tags/sortings/) | 2026-12-31 |
 | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](./skiResort.cpp) | [combinatorics](../../tags/combinatorics/), [math](../../tags/math/), [two pointers](../../tags/two-pointers/) | 2026-11-14 |
 | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](./hamonOdyssey.cpp) | [bitmasks](../../tags/bitmasks/), [greedy](../../tags/greedy/), [two pointers](../../tags/two-pointers/) | 2026-12-22 |
 | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](./rudolfAnd121.cpp) | [brute force](../../tags/brute-force/), [dp](../../tags/dp/), [greedy](../../tags/greedy/), [math](../../tags/math/) | 2026-12-21 |

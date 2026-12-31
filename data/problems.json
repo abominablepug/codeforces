@@ -184,6 +184,32 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "2301A",
+    "contestId": 2301,
+    "index": "A",
+    "name": "Deletion Game",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "sortings"
+    ],
+    "file": "deletionGame.cpp",
+    "completed": "2026-12-29"
+  },
+  {
+    "id": "2301B",
+    "contestId": 2301,
+    "index": "B",
+    "name": "Eating Contest",
+    "rating": 800,
+    "tags": [
+      "games"
+    ],
+    "file": "eatingContest.cpp",
+    "completed": "2026-12-29"
+  },
+  {
     "id": "2303A",
     "contestId": 2303,
     "index": "A",
@@ -422,6 +448,20 @@
     ],
     "file": "booksOnAShelf.cpp",
     "completed": "2026-11-14"
+  },
+  {
+    "id": "1781B",
+    "contestId": 1781,
+    "index": "B",
+    "name": "Going to the Cinema",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "greedy",
+      "sortings"
+    ],
+    "file": "goingToTheCinema.cpp",
+    "completed": "2026-12-31"
   },
   {
     "id": "1840C",

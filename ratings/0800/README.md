@@ -4,19 +4,19 @@
 
 **Rating 800** · [900 →](../0900/)
 
-**18** solved (**27.7%** of archive) · **13** distinct topics · active **2025-11-01 to 2026-12-27**
+**20** solved (**29.4%** of archive) · **14** distinct topics · active **2025-11-01 to 2026-12-29**
 
 ```mermaid
 pie showData
     title Topic Mix — Rating 800
     "implementation" : 10
     "math" : 8
-    "greedy" : 7
-    "sortings" : 4
+    "greedy" : 8
+    "sortings" : 5
     "strings" : 4
-    "brute force" : 2
+    "brute force" : 3
     "constructive algorithms" : 1
-    "other topics" : 6
+    "other topics" : 7
 ```
 
 ## Solved Problems
@@ -37,6 +37,8 @@ pie showData
 | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](./fractionAndSix.cpp) | [implementation](../../tags/implementation/), [sortings](../../tags/sortings/), [strings](../../tags/strings/) | 2026-12-25 |
 | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](./threePiles.cpp) | [implementation](../../tags/implementation/), [math](../../tags/math/) | 2026-11-14 |
 | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](./stubbornPen.cpp) | [implementation](../../tags/implementation/), [strings](../../tags/strings/) | 2026-11-14 |
+| [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | [deletionGame.cpp](./deletionGame.cpp) | [brute force](../../tags/brute-force/), [greedy](../../tags/greedy/), [sortings](../../tags/sortings/) | 2026-12-29 |
+| [2301B - Eating Contest](https://codeforces.com/contest/2301/problem/B) | [eatingContest.cpp](./eatingContest.cpp) | [games](../../tags/games/) | 2026-12-29 |
 | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](./theLastPiece.cpp) | [greedy](../../tags/greedy/), [math](../../tags/math/), [strings](../../tags/strings/) | 2026-12-27 |
 | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](./tiredKnights.cpp) | [greedy](../../tags/greedy/), [implementation](../../tags/implementation/) | 2026-12-26 |
 | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](./quietHourAlarm.cpp) | [brute force](../../tags/brute-force/), [implementation](../../tags/implementation/) | 2026-12-26 |

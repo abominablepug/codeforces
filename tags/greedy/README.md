@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**33** solved · rating **800–1300**
+**35** solved · rating **800–1300**
 
-**Frequently paired with:** [math](../math/) (14), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [bitmasks](../bitmasks/) (6), [strings](../strings/) (4)
+**Frequently paired with:** [math](../math/) (14), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [brute force](../brute-force/) (6), [sortings](../sortings/) (6)
 
 ```mermaid
 xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 9
-    bar [7, 7, 5, 6, 4, 4]
+    y-axis "Solved" 0 --> 10
+    bar [8, 7, 6, 6, 4, 4]
 ```
 
 ## Solved Problems
@@ -22,6 +22,7 @@ xychart-beta
 | [800](../../ratings/0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) | [strings](../strings/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) | [math](../math/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) | [math](../math/) | 2026-11-10 |
+| [800](../../ratings/0800/) | [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | [deletionGame.cpp](../../ratings/0800/deletionGame.cpp) | [brute force](../brute-force/), [sortings](../sortings/) | 2026-12-29 |
 | [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [math](../math/), [strings](../strings/) | 2026-12-27 |
 | [800](../../ratings/0800/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/0800/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
 | [800](../../ratings/0800/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/0800/stableWall.cpp) | [bitmasks](../bitmasks/), [brute force](../brute-force/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
@@ -32,6 +33,7 @@ xychart-beta
 | [900](../../ratings/0900/) | [2093B - Expensive Number](https://codeforces.com/contest/2093/problem/B) | [expensiveNumber.cpp](../../ratings/0900/expensiveNumber.cpp) | [math](../math/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [2229C1 - We Be Flipping (Easy Version)](https://codeforces.com/contest/2229/problem/C1) | [weBeFlippingEasyVersion.cpp](../../ratings/0900/weBeFlippingEasyVersion.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-11-09 |
 | [900](../../ratings/0900/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](../../ratings/0900/booksOnAShelf.cpp) | [constructive algorithms](../constructive-algorithms/), [sortings](../sortings/) | 2026-11-14 |
+| [1000](../../ratings/1000/) | [1781B - Going to the Cinema](https://codeforces.com/contest/1781/problem/B) | [goingToTheCinema.cpp](../../ratings/1000/goingToTheCinema.cpp) | [brute force](../brute-force/), [sortings](../sortings/) | 2026-12-31 |
 | [1000](../../ratings/1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](../../ratings/1000/hamonOdyssey.cpp) | [bitmasks](../bitmasks/), [two pointers](../two-pointers/) | 2026-12-22 |
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [brute force](../brute-force/), [dp](../dp/), [math](../math/) | 2026-12-21 |
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-23 |

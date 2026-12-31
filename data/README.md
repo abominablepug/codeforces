@@ -4,7 +4,7 @@
 
 | Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **65** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
+| **68** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
 
 ## Difficulty Progression & Tier Mix
 
@@ -12,15 +12,15 @@
 xychart-beta
     title "Difficulty Distribution (800 to Target)"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
-    y-axis "Problems Solved" 0 --> 21
-    bar [18, 14, 8, 9, 7, 6, 1, 2, 0]
+    y-axis "Problems Solved" 0 --> 23
+    bar [20, 14, 9, 9, 7, 6, 1, 2, 0]
 ```
 
 ```mermaid
 pie showData
     title Archive Share by Difficulty Tier
-    "800-900 Introductory" : 32
-    "1000-1100 Foundation" : 17
+    "800-900 Introductory" : 34
+    "1000-1100 Foundation" : 18
     "1200-1300 Intermediate" : 13
     "1400-1500 Upper-Int" : 3
 ```
@@ -33,9 +33,9 @@ See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `
 xychart-beta
     title "Monthly Solves (Bar) & Cumulative Archive (Line)"
     x-axis ["2025-11", "2026-04", "2026-11", "2026-12"]
-    y-axis "Problems" 0 --> 75
-    bar [5, 6, 26, 28]
-    line [5, 11, 37, 65]
+    y-axis "Problems" 0 --> 79
+    bar [5, 6, 26, 31]
+    line [5, 11, 37, 68]
 ```
 
 | Month | Solved | Cumulative | Avg Rating | Peak Rating |
@@ -43,16 +43,16 @@ xychart-beta
 | `2025-11` | 5 | 5 | 1140 | 1300 |
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1004 | 1500 |
-| `2026-12` | 28 | 65 | 950 | 1300 |
+| `2026-12` | 31 | 68 | 942 | 1300 |
 
 ## Topic Coverage Snapshot
 
 ```mermaid
 xychart-beta
     title "Top 10 Practiced Topics"
-    x-axis ["greedy", "math", "impl", "constructive", "dp", "sortings", "bitmasks", "brute force", "strings", "2 pointers"]
-    y-axis "Problems Solved" 0 --> 38
-    bar [33, 31, 22, 14, 9, 9, 7, 7, 6, 6]
+    x-axis ["greedy", "math", "impl", "constructive", "sortings", "brute force", "dp", "bitmasks", "strings", "2 pointers"]
+    y-axis "Problems Solved" 0 --> 41
+    bar [35, 31, 22, 14, 11, 9, 9, 7, 6, 6]
 ```
 
 Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).

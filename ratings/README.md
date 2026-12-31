@@ -2,32 +2,32 @@
 
 [← Main Guide](../README.md) · [Analytics Hub](../data/README.md) · [By Topic Tag →](../tags/README.md)
 
-**65** solved (**65** rated · **0** unrated) · span **800–1500** · median **1000** · mean **1008** · target **1500–1600**
+**68** solved (**68** rated · **0** unrated) · span **800–1500** · median **1000** · mean **1001** · target **1500–1600**
 
 ```mermaid
 xychart-beta
     title "Solved Problems by Difficulty Rating"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
-    y-axis "Problems Solved" 0 --> 21
-    bar [18, 14, 8, 9, 7, 6, 1, 2, 0]
+    y-axis "Problems Solved" 0 --> 23
+    bar [20, 14, 9, 9, 7, 6, 1, 2, 0]
 ```
 
 ## Difficulty Folders
 
 | Rating | Solved | Share | Distribution | Dominant Topics | Latest Solve |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| [800](./0800/) | 18 | 27.7% | `██████████` | [implementation](../tags/implementation/), [math](../tags/math/), [greedy](../tags/greedy/) | 2026-12-27 |
-| [900](./0900/) | 14 | 21.5% | `████████░░` | [math](../tags/math/), [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/) | 2026-12-28 |
-| [1000](./1000/) | 8 | 12.3% | `████░░░░░░` | [math](../tags/math/), [greedy](../tags/greedy/), [two pointers](../tags/two-pointers/) | 2026-12-26 |
-| [1100](./1100/) | 9 | 13.8% | `█████░░░░░` | [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-25 |
-| [1200](./1200/) | 7 | 10.8% | `████░░░░░░` | [math](../tags/math/), [greedy](../tags/greedy/), [constructive algorithms](../tags/constructive-algorithms/) | 2026-11-14 |
-| [1300](./1300/) | 6 | 9.2% | `███░░░░░░░` | [greedy](../tags/greedy/), [bitmasks](../tags/bitmasks/), [math](../tags/math/) | 2026-12-26 |
+| [800](./0800/) | 20 | 29.4% | `██████████` | [implementation](../tags/implementation/), [math](../tags/math/), [greedy](../tags/greedy/) | 2026-12-29 |
+| [900](./0900/) | 14 | 20.6% | `███████░░░` | [math](../tags/math/), [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/) | 2026-12-28 |
+| [1000](./1000/) | 9 | 13.2% | `████░░░░░░` | [greedy](../tags/greedy/), [math](../tags/math/), [brute force](../tags/brute-force/) | 2026-12-31 |
+| [1100](./1100/) | 9 | 13.2% | `████░░░░░░` | [greedy](../tags/greedy/), [implementation](../tags/implementation/), [math](../tags/math/) | 2026-12-25 |
+| [1200](./1200/) | 7 | 10.3% | `████░░░░░░` | [math](../tags/math/), [greedy](../tags/greedy/), [constructive algorithms](../tags/constructive-algorithms/) | 2026-11-14 |
+| [1300](./1300/) | 6 | 8.8% | `███░░░░░░░` | [greedy](../tags/greedy/), [bitmasks](../tags/bitmasks/), [math](../tags/math/) | 2026-12-26 |
 | [1400](./1400/) | 1 | 1.5% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
-| [1500](./1500/) | 2 | 3.1% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
+| [1500](./1500/) | 2 | 2.9% | `█░░░░░░░░░` | [dp](../tags/dp/) | 2026-11-08 |
 | **1600** *(goal)* | 0 | 0.0% | `░░░░░░░░░░` | *next milestone* | — |
 
 <details>
-<summary>Full Problem Index by Difficulty (65 solved)</summary>
+<summary>Full Problem Index by Difficulty (68 solved)</summary>
 
 | Rating | Problem | Solution | Topics | Completed |
 | :---: | :--- | :--- | :--- | :---: |
@@ -45,6 +45,8 @@ xychart-beta
 | [800](./0800/) | [2278A - Fraction and Six](https://codeforces.com/contest/2278/problem/A) | [fractionAndSix.cpp](./0800/fractionAndSix.cpp) | [implementation](../tags/implementation/), [sortings](../tags/sortings/), [strings](../tags/strings/) | 2026-12-25 |
 | [800](./0800/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](./0800/threePiles.cpp) | [implementation](../tags/implementation/), [math](../tags/math/) | 2026-11-14 |
 | [800](./0800/) | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | [stubbornPen.cpp](./0800/stubbornPen.cpp) | [implementation](../tags/implementation/), [strings](../tags/strings/) | 2026-11-14 |
+| [800](./0800/) | [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | [deletionGame.cpp](./0800/deletionGame.cpp) | [brute force](../tags/brute-force/), [greedy](../tags/greedy/), [sortings](../tags/sortings/) | 2026-12-29 |
+| [800](./0800/) | [2301B - Eating Contest](https://codeforces.com/contest/2301/problem/B) | [eatingContest.cpp](./0800/eatingContest.cpp) | [games](../tags/games/) | 2026-12-29 |
 | [800](./0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](./0800/theLastPiece.cpp) | [greedy](../tags/greedy/), [math](../tags/math/), [strings](../tags/strings/) | 2026-12-27 |
 | [800](./0800/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](./0800/tiredKnights.cpp) | [greedy](../tags/greedy/), [implementation](../tags/implementation/) | 2026-12-26 |
 | [800](./0800/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](./0800/quietHourAlarm.cpp) | [brute force](../tags/brute-force/), [implementation](../tags/implementation/) | 2026-12-26 |
@@ -63,6 +65,7 @@ xychart-beta
 | [900](./0900/) | [2238B - Crimson Triples](https://codeforces.com/contest/2238/problem/B) | [crimsonTriples.cpp](./0900/crimsonTriples.cpp) | [dp](../tags/dp/), [math](../tags/math/), [number theory](../tags/number-theory/) | 2026-12-28 |
 | [900](./0900/) | [2263B - Min Matrices](https://codeforces.com/contest/2263/problem/B) | [minMatrices.cpp](./0900/minMatrices.cpp) | [constructive algorithms](../tags/constructive-algorithms/) | 2026-11-10 |
 | [900](./0900/) | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | [booksOnAShelf.cpp](./0900/booksOnAShelf.cpp) | [constructive algorithms](../tags/constructive-algorithms/), [greedy](../tags/greedy/), [sortings](../tags/sortings/) | 2026-11-14 |
+| [1000](./1000/) | [1781B - Going to the Cinema](https://codeforces.com/contest/1781/problem/B) | [goingToTheCinema.cpp](./1000/goingToTheCinema.cpp) | [brute force](../tags/brute-force/), [greedy](../tags/greedy/), [sortings](../tags/sortings/) | 2026-12-31 |
 | [1000](./1000/) | [1840C - Ski Resort](https://codeforces.com/contest/1840/problem/C) | [skiResort.cpp](./1000/skiResort.cpp) | [combinatorics](../tags/combinatorics/), [math](../tags/math/), [two pointers](../tags/two-pointers/) | 2026-11-14 |
 | [1000](./1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](./1000/hamonOdyssey.cpp) | [bitmasks](../tags/bitmasks/), [greedy](../tags/greedy/), [two pointers](../tags/two-pointers/) | 2026-12-22 |
 | [1000](./1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](./1000/rudolfAnd121.cpp) | [brute force](../tags/brute-force/), [dp](../tags/dp/), [greedy](../tags/greedy/), [math](../tags/math/) | 2026-12-21 |
