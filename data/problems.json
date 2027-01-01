@@ -184,6 +184,20 @@
     "completed": "2026-11-14"
   },
   {
+    "id": "2300A",
+    "contestId": 2300,
+    "index": "A",
+    "name": "Blue Candies Only",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation"
+    ],
+    "file": "blueCandiesOnly.cpp",
+    "completed": "2027-01-01"
+  },
+  {
     "id": "2301A",
     "contestId": 2301,
     "index": "A",
@@ -244,7 +258,8 @@
     "rating": 800,
     "tags": [
       "brute force",
-      "implementation"
+      "implementation",
+      "math"
     ],
     "file": "quietHourAlarm.cpp",
     "completed": "2026-12-26"
@@ -505,6 +520,21 @@
     ],
     "file": "rudolfAnd121.cpp",
     "completed": "2026-12-21"
+  },
+  {
+    "id": "2034B",
+    "contestId": 2034,
+    "index": "B",
+    "name": "Rakhsh's Revival",
+    "rating": 1000,
+    "tags": [
+      "data structures",
+      "greedy",
+      "implementation",
+      "two pointers"
+    ],
+    "file": "rakhshsRevival.cpp",
+    "completed": "2027-01-01"
   },
   {
     "id": "2204C",

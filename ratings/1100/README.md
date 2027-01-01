@@ -4,7 +4,7 @@
 
 [← 1000](../1000/) · **Rating 1100** · [1200 →](../1200/)
 
-**10** solved (**14.5%** of archive) · **15** distinct topics · active **2025-11-01 to 2026-12-31**
+**10** solved (**14.1%** of archive) · **15** distinct topics · active **2025-11-01 to 2026-12-31**
 
 ```mermaid
 pie showData

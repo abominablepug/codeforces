@@ -4,7 +4,7 @@
 
 | Total Solved | Rating Span | Comfort Zone | Next Target | Topics Practiced | Sprints (Active / Done) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **69** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
+| **71** | **800–1500** | **1000** | **1500–1600** | **20 / 37** | **2 / 0** |
 
 ## Difficulty Progression & Tier Mix
 
@@ -12,15 +12,15 @@
 xychart-beta
     title "Difficulty Distribution (800 to Target)"
     x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500", "1600"]
-    y-axis "Problems Solved" 0 --> 23
-    bar [20, 14, 9, 10, 7, 6, 1, 2, 0]
+    y-axis "Problems Solved" 0 --> 25
+    bar [21, 14, 10, 10, 7, 6, 1, 2, 0]
 ```
 
 ```mermaid
 pie showData
     title Archive Share by Difficulty Tier
-    "800-900 Introductory" : 34
-    "1000-1100 Foundation" : 19
+    "800-900 Introductory" : 35
+    "1000-1100 Foundation" : 20
     "1200-1300 Intermediate" : 13
     "1400-1500 Upper-Int" : 3
 ```
@@ -32,10 +32,10 @@ See [`ratings/README.md`](../ratings/README.md) for per-tier folders (`0800/`, `
 ```mermaid
 xychart-beta
     title "Monthly Solves (Bar) & Cumulative Archive (Line)"
-    x-axis ["2025-11", "2026-04", "2026-11", "2026-12"]
-    y-axis "Problems" 0 --> 80
-    bar [5, 6, 26, 32]
-    line [5, 11, 37, 69]
+    x-axis ["2025-11", "2026-04", "2026-11", "2026-12", "2027-01"]
+    y-axis "Problems" 0 --> 82
+    bar [5, 6, 26, 32, 2]
+    line [5, 11, 37, 69, 71]
 ```
 
 | Month | Solved | Cumulative | Avg Rating | Peak Rating |
@@ -44,15 +44,16 @@ xychart-beta
 | `2026-04` | 6 | 11 | 1183 | 1200 |
 | `2026-11` | 26 | 37 | 1004 | 1500 |
 | `2026-12` | 32 | 69 | 947 | 1300 |
+| `2027-01` | 2 | 71 | 900 | 1000 |
 
 ## Topic Coverage Snapshot
 
 ```mermaid
 xychart-beta
     title "Top 10 Practiced Topics"
-    x-axis ["greedy", "math", "impl", "constructive", "sortings", "brute force", "dp", "bitmasks", "strings", "2 pointers"]
-    y-axis "Problems Solved" 0 --> 42
-    bar [36, 32, 22, 14, 11, 9, 9, 7, 6, 6]
+    x-axis ["greedy", "math", "impl", "constructive", "sortings", "brute force", "dp", "bitmasks", "2 pointers", "strings"]
+    y-axis "Problems Solved" 0 --> 44
+    bar [38, 33, 24, 14, 11, 10, 9, 7, 7, 6]
 ```
 
 Full 37-topic mastery breakdown, core blind spots, and per-tag difficulty charts live in [`tags/README.md`](../tags/README.md).
@@ -88,14 +89,14 @@ Since bitwise operations never carry across positions, analyze the 30 bit column
 3. [ ] **1400** · [1918C - XOR-distance](https://codeforces.com/contest/1918/problem/C)
 4. [ ] **1500** · [2203C - Test Generator](https://codeforces.com/contest/2203/problem/C)
 
-### [data structures](../tags/data-structures/) — Ordered Sets, Frequency Maps & Heaps *(Sprint 1 · 0/4)*
+### [games](../tags/games/) — Parity, Symmetry & First-Move Control *(Sprint 1 · 0/4)*
 
-Maintain dynamic min/max, predecessor/successor (`set` / `multiset`), or active counts (`map` / `priority_queue`) during a single pass. Later steps pair greedy heap eviction with running prefix balances.
+Test small cases (`n ≤ 5`) by hand to spot an invariant—total move parity, mirror copying, or an immediate winning grab—instead of simulating turns when the outcome is predetermined.
 
-1. [ ] **1100** · [1800C2 - Powering the Hero (hard version)](https://codeforces.com/contest/1800/problem/C2)
-2. [ ] **1200** · [1790D - Matryoshkas](https://codeforces.com/contest/1790/problem/D)
-3. [ ] **1300** · [1915E - Romantic Glasses](https://codeforces.com/contest/1915/problem/E)
-4. [ ] **1400** · [2014D - Robert Hood and Mrs Hood](https://codeforces.com/contest/2014/problem/D)
+1. [ ] **1100** · [2107B - Apples in Boxes](https://codeforces.com/contest/2107/problem/B)
+2. [ ] **1200** · [2196A - Game with a Fraction](https://codeforces.com/contest/2196/problem/A)
+3. [ ] **1300** · [1943A - MEX Game 1](https://codeforces.com/contest/1943/problem/A)
+4. [ ] **1400** · [1931E - Anna and the Valentine's Day Gift](https://codeforces.com/contest/1931/problem/E)
 
 ### [combinatorics](../tags/combinatorics/) — Rule of Product, Complements & Pair Contributions *(Sprint 1 · 0/4)*
 

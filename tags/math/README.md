@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**32** solved · rating **800–1300**
+**33** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (15), [constructive algorithms](../constructive-algorithms/) (7), [implementation](../implementation/) (6), [number theory](../number-theory/) (4), [dp](../dp/) (3)
+**Frequently paired with:** [greedy](../greedy/) (15), [constructive algorithms](../constructive-algorithms/) (7), [implementation](../implementation/) (7), [brute force](../brute-force/) (4), [number theory](../number-theory/) (4)
 
 ```mermaid
 xychart-beta
     title "math — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 10
-    bar [8, 8, 5, 5, 4, 2]
+    y-axis "Solved" 0 --> 11
+    bar [9, 8, 5, 5, 4, 2]
 ```
 
 ## Solved Problems
@@ -26,6 +26,7 @@ xychart-beta
 | [800](../../ratings/0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) | [greedy](../greedy/) | 2026-11-10 |
 | [800](../../ratings/0800/) | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | [threePiles.cpp](../../ratings/0800/threePiles.cpp) | [implementation](../implementation/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [greedy](../greedy/), [strings](../strings/) | 2026-12-27 |
+| [800](../../ratings/0800/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/0800/quietHourAlarm.cpp) | [brute force](../brute-force/), [implementation](../implementation/) | 2026-12-26 |
 | [900](../../ratings/0900/) | [1921C - Sending Messages](https://codeforces.com/contest/1921/problem/C) | [sendingMessages.cpp](../../ratings/0900/sendingMessages.cpp) | [greedy](../greedy/) | 2026-12-06 |
 | [900](../../ratings/0900/) | [1951A - Dual Trigger](https://codeforces.com/contest/1951/problem/A) | [dualTrigger.cpp](../../ratings/0900/dualTrigger.cpp) | [constructive algorithms](../constructive-algorithms/), [greedy](../greedy/) | 2026-12-07 |
 | [900](../../ratings/0900/) | [1985D - Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | [manhattanCircle.cpp](../../ratings/0900/manhattanCircle.cpp) | [implementation](../implementation/) | 2026-12-06 |

@@ -2,24 +2,25 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**9** solved · rating **800–1300**
+**10** solved · rating **800–1300**
 
-**Frequently paired with:** [greedy](../greedy/) (6), [sortings](../sortings/) (3), [implementation](../implementation/) (3), [dp](../dp/) (3), [math](../math/) (3)
+**Frequently paired with:** [greedy](../greedy/) (7), [implementation](../implementation/) (4), [math](../math/) (4), [sortings](../sortings/) (3), [dp](../dp/) (3)
 
 ```mermaid
 xychart-beta
     title "brute force — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 4
-    bar [3, 0, 2, 2, 1, 1]
+    y-axis "Solved" 0 --> 5
+    bar [4, 0, 2, 2, 1, 1]
 ```
 
 ## Solved Problems
 
 | Rating | Problem | Solution | Companion Tags | Completed |
 | :---: | :--- | :--- | :--- | :---: |
+| [800](../../ratings/0800/) | [2300A - Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | [blueCandiesOnly.cpp](../../ratings/0800/blueCandiesOnly.cpp) | [greedy](../greedy/), [implementation](../implementation/) | 2027-01-01 |
 | [800](../../ratings/0800/) | [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | [deletionGame.cpp](../../ratings/0800/deletionGame.cpp) | [greedy](../greedy/), [sortings](../sortings/) | 2026-12-29 |
-| [800](../../ratings/0800/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/0800/quietHourAlarm.cpp) | [implementation](../implementation/) | 2026-12-26 |
+| [800](../../ratings/0800/) | [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | [quietHourAlarm.cpp](../../ratings/0800/quietHourAlarm.cpp) | [implementation](../implementation/), [math](../math/) | 2026-12-26 |
 | [800](../../ratings/0800/) | [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | [stableWall.cpp](../../ratings/0800/stableWall.cpp) | [bitmasks](../bitmasks/), [greedy](../greedy/), [implementation](../implementation/), [sortings](../sortings/) | 2026-12-26 |
 | [1000](../../ratings/1000/) | [1781B - Going to the Cinema](https://codeforces.com/contest/1781/problem/B) | [goingToTheCinema.cpp](../../ratings/1000/goingToTheCinema.cpp) | [greedy](../greedy/), [sortings](../sortings/) | 2026-12-31 |
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [dp](../dp/), [greedy](../greedy/), [math](../math/) | 2026-12-21 |

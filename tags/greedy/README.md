@@ -2,16 +2,16 @@
 
 [← All Tags](../README.md) · [Analytics Hub](../../data/README.md) · [By Difficulty](../../ratings/README.md) · [Main Guide](../../README.md)
 
-**36** solved · rating **800–1300**
+**38** solved · rating **800–1300**
 
-**Frequently paired with:** [math](../math/) (15), [constructive algorithms](../constructive-algorithms/) (10), [implementation](../implementation/) (9), [brute force](../brute-force/) (6), [sortings](../sortings/) (6)
+**Frequently paired with:** [math](../math/) (15), [implementation](../implementation/) (11), [constructive algorithms](../constructive-algorithms/) (10), [brute force](../brute-force/) (7), [sortings](../sortings/) (6)
 
 ```mermaid
 xychart-beta
     title "greedy — Solutions by Difficulty"
     x-axis ["800", "900", "1000", "1100", "1200", "1300"]
-    y-axis "Solved" 0 --> 10
-    bar [8, 7, 6, 7, 4, 4]
+    y-axis "Solved" 0 --> 11
+    bar [9, 7, 7, 7, 4, 4]
 ```
 
 ## Solved Problems
@@ -22,6 +22,7 @@ xychart-beta
 | [800](../../ratings/0800/) | [2267A - Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | [turnIntoAPalindrome.cpp](../../ratings/0800/turnIntoAPalindrome.cpp) | [strings](../strings/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2269A - SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | [sauSaGeBank.cpp](../../ratings/0800/sauSaGeBank.cpp) | [math](../math/) | 2026-11-14 |
 | [800](../../ratings/0800/) | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | [perfectSandwiches.cpp](../../ratings/0800/perfectSandwiches.cpp) | [math](../math/) | 2026-11-10 |
+| [800](../../ratings/0800/) | [2300A - Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | [blueCandiesOnly.cpp](../../ratings/0800/blueCandiesOnly.cpp) | [brute force](../brute-force/), [implementation](../implementation/) | 2027-01-01 |
 | [800](../../ratings/0800/) | [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | [deletionGame.cpp](../../ratings/0800/deletionGame.cpp) | [brute force](../brute-force/), [sortings](../sortings/) | 2026-12-29 |
 | [800](../../ratings/0800/) | [2303A - The Last Piece](https://codeforces.com/contest/2303/problem/A) | [theLastPiece.cpp](../../ratings/0800/theLastPiece.cpp) | [math](../math/), [strings](../strings/) | 2026-12-27 |
 | [800](../../ratings/0800/) | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | [tiredKnights.cpp](../../ratings/0800/tiredKnights.cpp) | [implementation](../implementation/) | 2026-12-26 |
@@ -36,6 +37,7 @@ xychart-beta
 | [1000](../../ratings/1000/) | [1781B - Going to the Cinema](https://codeforces.com/contest/1781/problem/B) | [goingToTheCinema.cpp](../../ratings/1000/goingToTheCinema.cpp) | [brute force](../brute-force/), [sortings](../sortings/) | 2026-12-31 |
 | [1000](../../ratings/1000/) | [1847B - Hamon Odyssey](https://codeforces.com/contest/1847/problem/B) | [hamonOdyssey.cpp](../../ratings/1000/hamonOdyssey.cpp) | [bitmasks](../bitmasks/), [two pointers](../two-pointers/) | 2026-12-22 |
 | [1000](../../ratings/1000/) | [1941B - Rudolf and 121](https://codeforces.com/contest/1941/problem/B) | [rudolfAnd121.cpp](../../ratings/1000/rudolfAnd121.cpp) | [brute force](../brute-force/), [dp](../dp/), [math](../math/) | 2026-12-21 |
+| [1000](../../ratings/1000/) | [2034B - Rakhsh's Revival](https://codeforces.com/contest/2034/problem/B) | [rakhshsRevival.cpp](../../ratings/1000/rakhshsRevival.cpp) | [data structures](../data-structures/), [implementation](../implementation/), [two pointers](../two-pointers/) | 2027-01-01 |
 | [1000](../../ratings/1000/) | [2272B - Frogs Jump](https://codeforces.com/contest/2272/problem/B) | [frogsJump.cpp](../../ratings/1000/frogsJump.cpp) | [constructive algorithms](../constructive-algorithms/) | 2026-12-23 |
 | [1000](../../ratings/1000/) | [2278C - Math and Physics](https://codeforces.com/contest/2278/problem/C) | [mathAndPhysics.cpp](../../ratings/1000/mathAndPhysics.cpp) | — | 2026-12-06 |
 | [1000](../../ratings/1000/) | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | [whoClapped.cpp](../../ratings/1000/whoClapped.cpp) | [constructive algorithms](../constructive-algorithms/), [implementation](../implementation/), [math](../math/) | 2026-12-26 |
